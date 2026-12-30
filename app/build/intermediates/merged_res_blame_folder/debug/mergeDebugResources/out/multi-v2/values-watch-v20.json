@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "pl.albion.marketscanner.app-mergeDebugResources-59:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "/data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/dc62694bd2dab23681ce4ce22a3c867e/transformed/appcompat-1.6.1/res/values-watch-v20/values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,5,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,214,385",
+                        "endLines": "4,7,10",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "209,380,553"
+                    }
+                }
+            ]
+        }
+    ]
+}

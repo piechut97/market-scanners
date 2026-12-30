@@ -1,0 +1,776 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:1:1-16:12
+INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:1:1-16:12
+INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:1:1-16:12
+INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:1:1-16:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b36964f1d18b16bdb997f98017a0b210/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c32a6b31a84833c84f27344024e0af31/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d6fb1a46efb6c9716664434387a377c3/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8af8ebc0cf3408de78bca2ea462f4036/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/7401408de0fbfa61b4430a2ea3c64a34/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/dac6e938775b4c343c2a391e1e0345c8/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/ba394ef13d498e324be694924da2a206/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fabad2a48dd9a6865e56d64359a1c955/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e7c82e0579a4de5f14a8dae5137c23f4/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/7d9ef4d3e20f00d042d7b32fdd056fc6/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/9977bf459042e92799f1697b5c085e5f/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0fdff7077e3bf9ce496a97a6d7a5ceab/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8d974ef064112f73783d96cf2b94e5de/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4a8409075ee13df3aeb33e78aa8a79b7/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/efc5a16e7dff4220cb53f0314a2da2ce/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:text-recognition:16.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d35e86e1c6a8fa51cdb6094d7cfda8fb/transformed/text-recognition-16.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2874ca9cbf2a6b1be4f992c698701671/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b5ad1c6c4ce5d7c77c2c17b2571d24af/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/6e2d017a0013394d109ecabe67a200b9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/dc62694bd2dab23681ce4ce22a3c867e/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/cd5652e4960f15a681265c7352ded1e8/transformed/vision-interfaces-16.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/125b40158a99c352e3b6a6f562d8788a/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.3.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4831908acb1ce2c519443dbba1e628a9/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c3be55b9470b0f31d26ff3fb5fb83a84/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0d6277433b75fabf0e4b49fd5f94b572/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0102ba5edaf5dbfc2275bbe13ea8ba7e/transformed/activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/327b4697a7607a20bbf0c14c5f93f587/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.autofill:autofill:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/5d61d34894f863add2ceddb8476944d2/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/10298f078b59982f6ea8547f7c687c48/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/3406de38b1de895366cd7b9aaf45464d/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b22ee2e7a776f2d3540f703a58d82027/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/adc658ee9530cb3669f84d64f8104dc4/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/be0e2e6b5ecbc11e07ff00f27724cb67/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b3bc57f011ed0a4605ee7dd2d9209933/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/bb0dadf797ae52a85d3764de069b12f2/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/636799691e3ef99558af31c798f2f4e7/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/f848bf044a6dc067ac9fc5f21af09988/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c7f43d115eba9aabd11fea2dea97fa30/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b7d665c0c6eaa2a7dee9a1a1134efa6a/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/47722dfc9a2ede9890335be3773cd989/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/366607635919b87907e15d837ddba105/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8e9683a27a6856df149cf3df3928ad8b/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/48780aeafe58f19ea48480a0f3357d50/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/47a08447c8e2b0811a854bab3c1bc5f1/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e7394f00943d1ec334ecda758b2a36fc/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/61653f55de6c2a8e402fb0be76ad1044/transformed/lifecycle-service-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/378d766b9df2cbb00353413c342f3a54/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/39fc4280ad68e1acca6350b09b9e8131/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b4f5ccc1892d7c8a42cac385f1275b8d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1e003f3335ca6796af405b6d884db3de/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/ae2b19d53d6db734ba68a4387252fb3b/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8d19154fd5ead5fccf7a0433ad94c6bf/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/6d8e5370deb1c0ee8408a4997b90c573/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e651a61a52a856d652b194a47b3f77ad/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0efe190a1fb8207d7f670036a80cd3ef/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a28db184745f6d5995c1198c9daed8d5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/31f66fec1855b4b7b9fc5b51ec2f6cf8/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/f3b819ab79e9626c09b2837b586e8c3a/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1b195d0d1a3df1193ad5308af8e7828f/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/690c4936f6bb90e24630622d7f8b0069/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1004c268db7ff5d44aa6c96c14606e69/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2c801936bb41f16827c25fdc2288823c/transformed/transport-api-2.2.1/AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-components:16.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/79742dff5d89f72420dcb8fcb03351e9/transformed/firebase-components-16.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/5cedf274f28df32a70cad2779a53ac1f/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/af226e22e42c4fa132c183bc2124abb4/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/985ee411b82ad992ad95044d07d11178/transformed/exifinterface-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d02e1e112bb95914723fcce3f0e2bc5b/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d0ecbf1c74220fa2d6a8a71ae2e389a7/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/977db3803279639ba57402d2cb9d78e9/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2340f785c3cb569d5ac3a6ac88b54694/transformed/image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:2:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:2:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:3:5-79
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:3:22-76
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:4:5-77
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:4:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:5:5-77
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:5-77
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:5:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:6:5-94
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:6:22-91
+application
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:7:5-15:19
+INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/125b40158a99c352e3b6a6f562d8788a/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/125b40158a99c352e3b6a6f562d8788a/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a28db184745f6d5995c1198c9daed8d5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a28db184745f6d5995c1198c9daed8d5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1004c268db7ff5d44aa6c96c14606e69/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1004c268db7ff5d44aa6c96c14606e69/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2340f785c3cb569d5ac3a6ac88b54694/transformed/image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2340f785c3cb569d5ac3a6ac88b54694/transformed/image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:7:45-82
+	android:allowBackup
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:7:18-44
+	android:theme
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:7:83-146
+	android:usesCleartextTraffic
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:7:147-183
+service#pl.albion.marketscanner.ocr.MarketCaptureService
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:8:9-134
+	android:exported
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:8:59-83
+	android:foregroundServiceType
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:8:84-131
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:8:18-58
+activity#pl.albion.marketscanner.MainActivity
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:9:9-14:20
+	android:exported
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:9:48-71
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:9:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:10:13-13:29
+action#android.intent.action.MAIN
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:11:17-69
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:11:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:12:17-77
+	android:name
+		ADDED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml:12:27-74
+uses-sdk
+INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b36964f1d18b16bdb997f98017a0b210/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b36964f1d18b16bdb997f98017a0b210/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c32a6b31a84833c84f27344024e0af31/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c32a6b31a84833c84f27344024e0af31/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d6fb1a46efb6c9716664434387a377c3/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d6fb1a46efb6c9716664434387a377c3/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8af8ebc0cf3408de78bca2ea462f4036/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8af8ebc0cf3408de78bca2ea462f4036/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/7401408de0fbfa61b4430a2ea3c64a34/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/7401408de0fbfa61b4430a2ea3c64a34/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/dac6e938775b4c343c2a391e1e0345c8/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/dac6e938775b4c343c2a391e1e0345c8/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/ba394ef13d498e324be694924da2a206/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/ba394ef13d498e324be694924da2a206/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fabad2a48dd9a6865e56d64359a1c955/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fabad2a48dd9a6865e56d64359a1c955/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e7c82e0579a4de5f14a8dae5137c23f4/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e7c82e0579a4de5f14a8dae5137c23f4/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/7d9ef4d3e20f00d042d7b32fdd056fc6/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/7d9ef4d3e20f00d042d7b32fdd056fc6/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/9977bf459042e92799f1697b5c085e5f/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/9977bf459042e92799f1697b5c085e5f/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0fdff7077e3bf9ce496a97a6d7a5ceab/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0fdff7077e3bf9ce496a97a6d7a5ceab/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8d974ef064112f73783d96cf2b94e5de/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8d974ef064112f73783d96cf2b94e5de/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4a8409075ee13df3aeb33e78aa8a79b7/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4a8409075ee13df3aeb33e78aa8a79b7/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/efc5a16e7dff4220cb53f0314a2da2ce/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/efc5a16e7dff4220cb53f0314a2da2ce/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition:16.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d35e86e1c6a8fa51cdb6094d7cfda8fb/transformed/text-recognition-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition:16.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d35e86e1c6a8fa51cdb6094d7cfda8fb/transformed/text-recognition-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2874ca9cbf2a6b1be4f992c698701671/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2874ca9cbf2a6b1be4f992c698701671/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b5ad1c6c4ce5d7c77c2c17b2571d24af/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b5ad1c6c4ce5d7c77c2c17b2571d24af/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/6e2d017a0013394d109ecabe67a200b9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/6e2d017a0013394d109ecabe67a200b9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/dc62694bd2dab23681ce4ce22a3c867e/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/dc62694bd2dab23681ce4ce22a3c867e/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/cd5652e4960f15a681265c7352ded1e8/transformed/vision-interfaces-16.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/cd5652e4960f15a681265c7352ded1e8/transformed/vision-interfaces-16.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/125b40158a99c352e3b6a6f562d8788a/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/125b40158a99c352e3b6a6f562d8788a/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4831908acb1ce2c519443dbba1e628a9/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4831908acb1ce2c519443dbba1e628a9/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c3be55b9470b0f31d26ff3fb5fb83a84/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c3be55b9470b0f31d26ff3fb5fb83a84/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0d6277433b75fabf0e4b49fd5f94b572/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0d6277433b75fabf0e4b49fd5f94b572/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0102ba5edaf5dbfc2275bbe13ea8ba7e/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0102ba5edaf5dbfc2275bbe13ea8ba7e/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/327b4697a7607a20bbf0c14c5f93f587/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/327b4697a7607a20bbf0c14c5f93f587/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/5d61d34894f863add2ceddb8476944d2/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/5d61d34894f863add2ceddb8476944d2/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/10298f078b59982f6ea8547f7c687c48/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/10298f078b59982f6ea8547f7c687c48/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/3406de38b1de895366cd7b9aaf45464d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/3406de38b1de895366cd7b9aaf45464d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b22ee2e7a776f2d3540f703a58d82027/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b22ee2e7a776f2d3540f703a58d82027/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/adc658ee9530cb3669f84d64f8104dc4/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/adc658ee9530cb3669f84d64f8104dc4/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/be0e2e6b5ecbc11e07ff00f27724cb67/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/be0e2e6b5ecbc11e07ff00f27724cb67/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b3bc57f011ed0a4605ee7dd2d9209933/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b3bc57f011ed0a4605ee7dd2d9209933/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/bb0dadf797ae52a85d3764de069b12f2/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/bb0dadf797ae52a85d3764de069b12f2/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/636799691e3ef99558af31c798f2f4e7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/636799691e3ef99558af31c798f2f4e7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/f848bf044a6dc067ac9fc5f21af09988/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/f848bf044a6dc067ac9fc5f21af09988/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c7f43d115eba9aabd11fea2dea97fa30/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/c7f43d115eba9aabd11fea2dea97fa30/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b7d665c0c6eaa2a7dee9a1a1134efa6a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b7d665c0c6eaa2a7dee9a1a1134efa6a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/47722dfc9a2ede9890335be3773cd989/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/47722dfc9a2ede9890335be3773cd989/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/366607635919b87907e15d837ddba105/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/366607635919b87907e15d837ddba105/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8e9683a27a6856df149cf3df3928ad8b/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8e9683a27a6856df149cf3df3928ad8b/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/48780aeafe58f19ea48480a0f3357d50/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/48780aeafe58f19ea48480a0f3357d50/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/47a08447c8e2b0811a854bab3c1bc5f1/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/47a08447c8e2b0811a854bab3c1bc5f1/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e7394f00943d1ec334ecda758b2a36fc/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e7394f00943d1ec334ecda758b2a36fc/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/61653f55de6c2a8e402fb0be76ad1044/transformed/lifecycle-service-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/61653f55de6c2a8e402fb0be76ad1044/transformed/lifecycle-service-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/378d766b9df2cbb00353413c342f3a54/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/378d766b9df2cbb00353413c342f3a54/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/39fc4280ad68e1acca6350b09b9e8131/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/39fc4280ad68e1acca6350b09b9e8131/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b4f5ccc1892d7c8a42cac385f1275b8d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/b4f5ccc1892d7c8a42cac385f1275b8d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1e003f3335ca6796af405b6d884db3de/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1e003f3335ca6796af405b6d884db3de/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/ae2b19d53d6db734ba68a4387252fb3b/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/ae2b19d53d6db734ba68a4387252fb3b/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8d19154fd5ead5fccf7a0433ad94c6bf/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/8d19154fd5ead5fccf7a0433ad94c6bf/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/6d8e5370deb1c0ee8408a4997b90c573/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/6d8e5370deb1c0ee8408a4997b90c573/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e651a61a52a856d652b194a47b3f77ad/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e651a61a52a856d652b194a47b3f77ad/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0efe190a1fb8207d7f670036a80cd3ef/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0efe190a1fb8207d7f670036a80cd3ef/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a28db184745f6d5995c1198c9daed8d5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a28db184745f6d5995c1198c9daed8d5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/31f66fec1855b4b7b9fc5b51ec2f6cf8/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/31f66fec1855b4b7b9fc5b51ec2f6cf8/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/f3b819ab79e9626c09b2837b586e8c3a/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/f3b819ab79e9626c09b2837b586e8c3a/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1b195d0d1a3df1193ad5308af8e7828f/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1b195d0d1a3df1193ad5308af8e7828f/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/690c4936f6bb90e24630622d7f8b0069/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/690c4936f6bb90e24630622d7f8b0069/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1004c268db7ff5d44aa6c96c14606e69/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/1004c268db7ff5d44aa6c96c14606e69/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2c801936bb41f16827c25fdc2288823c/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2c801936bb41f16827c25fdc2288823c/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/79742dff5d89f72420dcb8fcb03351e9/transformed/firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/79742dff5d89f72420dcb8fcb03351e9/transformed/firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/5cedf274f28df32a70cad2779a53ac1f/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/5cedf274f28df32a70cad2779a53ac1f/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/af226e22e42c4fa132c183bc2124abb4/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/af226e22e42c4fa132c183bc2124abb4/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/985ee411b82ad992ad95044d07d11178/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/985ee411b82ad992ad95044d07d11178/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d02e1e112bb95914723fcce3f0e2bc5b/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d02e1e112bb95914723fcce3f0e2bc5b/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d0ecbf1c74220fa2d6a8a71ae2e389a7/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/d0ecbf1c74220fa2d6a8a71ae2e389a7/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/977db3803279639ba57402d2cb9d78e9/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/977db3803279639ba57402d2cb9d78e9/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2340f785c3cb569d5ac3a6ac88b54694/transformed/image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/2340f785c3cb569d5ac3a6ac88b54694/transformed/image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /storage/emulated/0/Download/market-scanners/app/src/main/AndroidManifest.xml
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/68c7fc103516e2502ce71365ed44b98b/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:13:17-114
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a142a9f12095b6ba1bb17611bafeb7a4/transformed/vision-common-17.3.0/AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0664b457c47e46e730a07e4285319234/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fac670afae0efeb76e71425dbb8e60d0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/e78d3e6155792daa7f87b0d598ebe0a6/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:22-78
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a28db184745f6d5995c1198c9daed8d5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/a28db184745f6d5995c1198c9daed8d5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:33:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:31:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/df4da3782eeadb264a409e08b22a0a8b/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:25-85
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/75809b029ee7fd9dc4009db03adf1e35/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+permission#pl.albion.marketscanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+uses-permission#pl.albion.marketscanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fdd097d5a9d0318925d30da736b8d097/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/fcef56340b59a1e374a1cd5942f5b20d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/49a364568ff9a8c3e26d36f14e2d421f/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/0aa3eecd1741fcec0b81c780a075dbcd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/96288f0f0841f83c519dadbdc83ecc85/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /data/data/com.qamar.ide.java/files/home/.gradle/caches/9.9.2/transforms/4f730a67cf1dd8b70527fe8febc9ce2b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132
