@@ -625,8 +625,13 @@ object MarketOcrParser {
             it.box.centerX < priceRight
         }
 
-        // Każdy token ceny analizujemy niezależnie — bez scalania i deduplikacji.
-        val priceHits = priceTokens
+        // OCR może zwrócić tę samą cenę z kilku nakładających się bloków.
+        // Najpierw usuwamy wyłącznie duplikaty geometryczne, nie identyczne oferty.
+        // Następnie łączymy sąsiadujące fragmenty jednej ceny (np. "2,123,45" + "1").
+        val uniquePriceTokens = deduplicateOverlappingTokens(priceTokens)
+        val mergedPriceTokens = mergeAdjacentNumericTokens(uniquePriceTokens)
+
+        val priceHits = mergedPriceTokens
             .mapNotNull { token ->
 
                 val number = extractNumber(
@@ -856,7 +861,7 @@ val nameLines = dataLines.filter {
             .trim()
 
         val regex = Regex(
-            """[OQDSIl|#]?\s*(\d[\d ,.]*\d|\d)"""
+            """[OQDSIl|#]?\s(\d[\d ,.]\d|\d)"""
         )
 
         val match = regex.find(normalized) ?: return null
