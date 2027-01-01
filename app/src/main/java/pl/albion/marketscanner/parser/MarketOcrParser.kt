@@ -1,4 +1,3 @@
-
 package pl.albion.marketscanner.parser
 
 import org.json.JSONArray
@@ -619,17 +618,17 @@ object MarketOcrParser {
             !isUiLabel(it.text)
         }
 
-        // Ograniczamy elementy do kolumny ceny.
-        val priceTokens = dataTokens.filter {
+        // Najpierw deduplikujemy i łączymy tokeny w obszarze danych.
+        // Dzięki temu końcowy fragment ceny nie wypadnie poza granicę kolumny
+        // zanim zdążymy połączyć go z pozostałymi cyframi.
+        val uniqueDataTokens = deduplicateOverlappingTokens(dataTokens)
+        val mergedDataTokens = mergeAdjacentNumericTokens(uniqueDataTokens)
+
+        // Dopiero po scaleniu ograniczamy wynik do kolumny ceny.
+        val mergedPriceTokens = mergedDataTokens.filter {
             it.box.centerX >= priceColumnX - 0.025f &&
             it.box.centerX < priceRight
         }
-
-        // OCR może zwrócić tę samą cenę z kilku nakładających się bloków.
-        // Najpierw usuwamy wyłącznie duplikaty geometryczne, nie identyczne oferty.
-        // Następnie łączymy sąsiadujące fragmenty jednej ceny (np. "2,123,45" + "1").
-        val uniquePriceTokens = deduplicateOverlappingTokens(priceTokens)
-        val mergedPriceTokens = mergeAdjacentNumericTokens(uniquePriceTokens)
 
         val priceHits = mergedPriceTokens
             .mapNotNull { token ->
