@@ -1,11 +1,11 @@
 {
-  "id": 2993,
-  "capturedAt": 1798820155570,
+  "id": 2992,
+  "capturedAt": 1798820152961,
   "source": "android_mediaprojection",
-  "rawText": "Caerleontraderr\n1200\/ 1200\n1201 120\nItem\nSearch...\nBuy from Market\n(1\nWeapons\nExpert's Infinity Blade\nExpert's Infinity Blade\nExpert's Infinity Blade\nExpert's Light Crossbow\nExpert's Astral Staff\nExpert's Fire Staff\nTier 5\nDuration\n24d 7 h\n24d 19 h\n17 d 20 h\n26 d 4 h\n29 d 15 h\n29 d 17h\n1\nEnc...\nPrice - Lowest\n1,449,996\n1,449,996\n,449,997\n1,999,999\n2,123,45 1\n2,200,000\n13.9 m\nQuality\nBuy\nBuy\nBuy\nBuy\nBuy\nBuy\n3d\nW\nMartlock Market\nO84\n16:15\nWIERSZ 1: 1,449,996\nWIERSZ 2: 1,449,996\nWIERSZ 3: 1,449,997",
+  "rawText": "Caerleontraderr\n1200\/1200\n120 120\nItem\nSearch...\nBuy from Market\n(1\nWeapons\nExpert's Infinity Blade\nExpert's Infinity Blade\nExpert's Infinity Blade\nExpert's Light Crossbow\nExpert's Astral Staff\nExpert's Fire Staff\nTier 5\nDuration\n24d 7 h\n24d 19 h\n17 d 20 h\n26 d 4 h\n29 d 15 h\n29 d 17h\n1\nEnc...\nPrice - Lowest\n1,449,996\n1,449,996\n,449,997\n1,999,999\n2,123,45 1\n2,200,000\n13.9 m\nQuality\nBuy\nBuy\nBuy\nBuy\nBuy\nBuy\n3d\nMartlock Market\nO84\n16:15\nWIERSZ 1: 1,449,996\nWIERSZ 2: 1,449,996\nWIERSZ 3: 1,449,997\nWIERSZ 4: 1,999,999\nWIERSZ 5: 2,123,451\nWIERSZ 6: 2,200, 000",
   "numericCandidates": [
     "1200",
-    "1201 120",
+    "120 120",
     "19",
     "17",
     "20",
@@ -19,28 +19,30 @@
     "2,200,000",
     "13.9",
     "16",
-    "1,449,997"
+    "1,449,997",
+    "2,123,451",
+    "2,200, 000"
   ],
   "screenWidth": 2856,
   "screenHeight": 1280,
   "ocrGeometry": {
     "coordinateSystem": "source_bitmap_pixels",
-    "blockCount": 44,
-    "lineCount": 47,
-    "elementCount": 84,
+    "blockCount": 45,
+    "lineCount": 49,
+    "elementCount": 86,
     "emptyTextCount": 0,
     "missingBoxCount": 0,
     "blocks": [
       {
         "index": 0,
-        "text": "Caerleontraderr",
+        "text": "Caerleontraderr\n1200\/1200\n120 120",
         "box": {
           "left": 127,
-          "top": 39,
-          "right": 287,
-          "bottom": 55,
-          "width": 160,
-          "height": 16
+          "top": 38,
+          "right": 286,
+          "bottom": 109,
+          "width": 159,
+          "height": 71
         },
         "lines": [
           {
@@ -68,81 +70,55 @@
                 }
               }
             ]
-          }
-        ]
-      },
-      {
-        "index": 1,
-        "text": "1200\/ 1200\n1201 120",
-        "box": {
-          "left": 164,
-          "top": 69,
-          "right": 267,
-          "bottom": 108,
-          "width": 103,
-          "height": 39
-        },
-        "lines": [
+          },
           {
-            "index": 0,
-            "text": "1200\/ 1200",
+            "index": 1,
+            "text": "1200\/1200",
             "box": {
-              "left": 164,
-              "top": 69,
+              "left": 173,
+              "top": 68,
               "right": 267,
               "bottom": 86,
-              "width": 103,
-              "height": 17
+              "width": 94,
+              "height": 18
             },
             "elements": [
               {
                 "index": 0,
-                "text": "1200\/",
+                "text": "1200\/1200",
                 "box": {
-                  "left": 164,
-                  "top": 70,
-                  "right": 216,
-                  "bottom": 86,
-                  "width": 52,
-                  "height": 16
-                }
-              },
-              {
-                "index": 1,
-                "text": "1200",
-                "box": {
-                  "left": 224,
-                  "top": 69,
+                  "left": 173,
+                  "top": 68,
                   "right": 267,
-                  "bottom": 85,
-                  "width": 43,
-                  "height": 16
+                  "bottom": 86,
+                  "width": 94,
+                  "height": 18
                 }
               }
             ]
           },
           {
-            "index": 1,
-            "text": "1201 120",
+            "index": 2,
+            "text": "120 120",
             "box": {
-              "left": 176,
-              "top": 93,
+              "left": 183,
+              "top": 92,
               "right": 257,
-              "bottom": 108,
-              "width": 81,
-              "height": 15
+              "bottom": 110,
+              "width": 74,
+              "height": 18
             },
             "elements": [
               {
                 "index": 0,
-                "text": "1201",
+                "text": "120",
                 "box": {
-                  "left": 176,
-                  "top": 93,
-                  "right": 217,
-                  "bottom": 108,
-                  "width": 41,
-                  "height": 15
+                  "left": 183,
+                  "top": 92,
+                  "right": 215,
+                  "bottom": 110,
+                  "width": 32,
+                  "height": 18
                 }
               },
               {
@@ -150,11 +126,11 @@
                 "text": "120",
                 "box": {
                   "left": 225,
-                  "top": 93,
+                  "top": 92,
                   "right": 257,
-                  "bottom": 108,
+                  "bottom": 110,
                   "width": 32,
-                  "height": 15
+                  "height": 18
                 }
               }
             ]
@@ -162,7 +138,7 @@
         ]
       },
       {
-        "index": 2,
+        "index": 1,
         "text": "Item",
         "box": {
           "left": 844,
@@ -202,7 +178,7 @@
         ]
       },
       {
-        "index": 3,
+        "index": 2,
         "text": "Search...",
         "box": {
           "left": 999,
@@ -242,7 +218,7 @@
         ]
       },
       {
-        "index": 4,
+        "index": 3,
         "text": "Buy from Market",
         "box": {
           "left": 827,
@@ -306,15 +282,15 @@
         ]
       },
       {
-        "index": 5,
+        "index": 4,
         "text": "(1",
         "box": {
           "left": 923,
-          "top": 825,
+          "top": 824,
           "right": 940,
           "bottom": 846,
           "width": 17,
-          "height": 21
+          "height": 22
         },
         "lines": [
           {
@@ -322,11 +298,11 @@
             "text": "(1",
             "box": {
               "left": 923,
-              "top": 825,
+              "top": 824,
               "right": 940,
               "bottom": 846,
               "width": 17,
-              "height": 21
+              "height": 22
             },
             "elements": [
               {
@@ -334,11 +310,11 @@
                 "text": "(1",
                 "box": {
                   "left": 923,
-                  "top": 825,
+                  "top": 824,
                   "right": 940,
                   "bottom": 846,
                   "width": 17,
-                  "height": 21
+                  "height": 22
                 }
               }
             ]
@@ -346,13 +322,13 @@
         ]
       },
       {
-        "index": 6,
+        "index": 5,
         "text": "Weapons",
         "box": {
           "left": 992,
-          "top": 115,
+          "top": 114,
           "right": 1123,
-          "bottom": 143,
+          "bottom": 142,
           "width": 131,
           "height": 28
         },
@@ -362,9 +338,9 @@
             "text": "Weapons",
             "box": {
               "left": 992,
-              "top": 115,
+              "top": 114,
               "right": 1123,
-              "bottom": 143,
+              "bottom": 142,
               "width": 131,
               "height": 28
             },
@@ -374,9 +350,9 @@
                 "text": "Weapons",
                 "box": {
                   "left": 992,
-                  "top": 115,
+                  "top": 114,
                   "right": 1123,
-                  "bottom": 143,
+                  "bottom": 142,
                   "width": 131,
                   "height": 28
                 }
@@ -386,15 +362,15 @@
         ]
       },
       {
-        "index": 7,
+        "index": 6,
         "text": "Expert's Infinity Blade",
         "box": {
           "left": 973,
           "top": 376,
           "right": 1217,
-          "bottom": 398,
+          "bottom": 397,
           "width": 244,
-          "height": 22
+          "height": 21
         },
         "lines": [
           {
@@ -404,9 +380,9 @@
               "left": 973,
               "top": 376,
               "right": 1217,
-              "bottom": 398,
+              "bottom": 397,
               "width": 244,
-              "height": 22
+              "height": 21
             },
             "elements": [
               {
@@ -416,9 +392,9 @@
                   "left": 973,
                   "top": 376,
                   "right": 1060,
-                  "bottom": 398,
+                  "bottom": 397,
                   "width": 87,
-                  "height": 22
+                  "height": 21
                 }
               },
               {
@@ -428,9 +404,9 @@
                   "left": 1067,
                   "top": 376,
                   "right": 1149,
-                  "bottom": 398,
+                  "bottom": 397,
                   "width": 82,
-                  "height": 22
+                  "height": 21
                 }
               },
               {
@@ -440,9 +416,9 @@
                   "left": 1156,
                   "top": 376,
                   "right": 1217,
-                  "bottom": 398,
+                  "bottom": 397,
                   "width": 61,
-                  "height": 22
+                  "height": 21
                 }
               }
             ]
@@ -450,7 +426,7 @@
         ]
       },
       {
-        "index": 8,
+        "index": 7,
         "text": "Expert's Infinity Blade",
         "box": {
           "left": 973,
@@ -514,7 +490,7 @@
         ]
       },
       {
-        "index": 9,
+        "index": 8,
         "text": "Expert's Infinity Blade",
         "box": {
           "left": 973,
@@ -578,7 +554,7 @@
         ]
       },
       {
-        "index": 10,
+        "index": 9,
         "text": "Expert's Light Crossbow",
         "box": {
           "left": 973,
@@ -642,15 +618,15 @@
         ]
       },
       {
-        "index": 11,
+        "index": 10,
         "text": "Expert's Astral Staff",
         "box": {
           "left": 973,
-          "top": 931,
+          "top": 933,
           "right": 1188,
-          "bottom": 959,
+          "bottom": 958,
           "width": 215,
-          "height": 28
+          "height": 25
         },
         "lines": [
           {
@@ -658,11 +634,11 @@
             "text": "Expert's Astral Staff",
             "box": {
               "left": 973,
-              "top": 931,
+              "top": 933,
               "right": 1188,
-              "bottom": 959,
+              "bottom": 958,
               "width": 215,
-              "height": 28
+              "height": 25
             },
             "elements": [
               {
@@ -670,11 +646,11 @@
                 "text": "Expert's",
                 "box": {
                   "left": 973,
-                  "top": 934,
-                  "right": 1059,
-                  "bottom": 959,
-                  "width": 86,
-                  "height": 25
+                  "top": 935,
+                  "right": 1060,
+                  "bottom": 958,
+                  "width": 87,
+                  "height": 23
                 }
               },
               {
@@ -682,11 +658,11 @@
                 "text": "Astral",
                 "box": {
                   "left": 1065,
-                  "top": 932,
+                  "top": 933,
                   "right": 1130,
-                  "bottom": 957,
+                  "bottom": 956,
                   "width": 65,
-                  "height": 25
+                  "height": 23
                 }
               },
               {
@@ -694,74 +670,10 @@
                 "text": "Staff",
                 "box": {
                   "left": 1137,
-                  "top": 931,
+                  "top": 933,
                   "right": 1188,
                   "bottom": 955,
                   "width": 51,
-                  "height": 24
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 12,
-        "text": "Expert's Fire Staff",
-        "box": {
-          "left": 973,
-          "top": 1075,
-          "right": 1163,
-          "bottom": 1099,
-          "width": 190,
-          "height": 24
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "Expert's Fire Staff",
-            "box": {
-              "left": 973,
-              "top": 1075,
-              "right": 1163,
-              "bottom": 1099,
-              "width": 190,
-              "height": 24
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "Expert's",
-                "box": {
-                  "left": 973,
-                  "top": 1076,
-                  "right": 1058,
-                  "bottom": 1099,
-                  "width": 85,
-                  "height": 23
-                }
-              },
-              {
-                "index": 1,
-                "text": "Fire",
-                "box": {
-                  "left": 1066,
-                  "top": 1075,
-                  "right": 1105,
-                  "bottom": 1098,
-                  "width": 39,
-                  "height": 23
-                }
-              },
-              {
-                "index": 2,
-                "text": "Staff",
-                "box": {
-                  "left": 1113,
-                  "top": 1075,
-                  "right": 1163,
-                  "bottom": 1097,
-                  "width": 50,
                   "height": 22
                 }
               }
@@ -770,7 +682,71 @@
         ]
       },
       {
-        "index": 13,
+        "index": 11,
+        "text": "Expert's Fire Staff",
+        "box": {
+          "left": 973,
+          "top": 1078,
+          "right": 1166,
+          "bottom": 1100,
+          "width": 193,
+          "height": 22
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "Expert's Fire Staff",
+            "box": {
+              "left": 973,
+              "top": 1078,
+              "right": 1166,
+              "bottom": 1100,
+              "width": 193,
+              "height": 22
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "Expert's",
+                "box": {
+                  "left": 973,
+                  "top": 1078,
+                  "right": 1060,
+                  "bottom": 1100,
+                  "width": 87,
+                  "height": 22
+                }
+              },
+              {
+                "index": 1,
+                "text": "Fire",
+                "box": {
+                  "left": 1067,
+                  "top": 1078,
+                  "right": 1107,
+                  "bottom": 1100,
+                  "width": 40,
+                  "height": 22
+                }
+              },
+              {
+                "index": 2,
+                "text": "Staff",
+                "box": {
+                  "left": 1114,
+                  "top": 1078,
+                  "right": 1166,
+                  "bottom": 1100,
+                  "width": 52,
+                  "height": 22
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 12,
         "text": "Tier 5",
         "box": {
           "left": 1308,
@@ -822,7 +798,7 @@
         ]
       },
       {
-        "index": 14,
+        "index": 13,
         "text": "Duration",
         "box": {
           "left": 1355,
@@ -862,7 +838,7 @@
         ]
       },
       {
-        "index": 15,
+        "index": 14,
         "text": "24d 7 h",
         "box": {
           "left": 1352,
@@ -926,7 +902,7 @@
         ]
       },
       {
-        "index": 16,
+        "index": 15,
         "text": "24d 19 h",
         "box": {
           "left": 1352,
@@ -990,7 +966,7 @@
         ]
       },
       {
-        "index": 17,
+        "index": 16,
         "text": "17 d 20 h",
         "box": {
           "left": 1355,
@@ -1066,7 +1042,7 @@
         ]
       },
       {
-        "index": 18,
+        "index": 17,
         "text": "26 d 4 h",
         "box": {
           "left": 1352,
@@ -1142,7 +1118,7 @@
         ]
       },
       {
-        "index": 19,
+        "index": 18,
         "text": "29 d 15 h",
         "box": {
           "left": 1352,
@@ -1218,7 +1194,7 @@
         ]
       },
       {
-        "index": 20,
+        "index": 19,
         "text": "29 d 17h",
         "box": {
           "left": 1359,
@@ -1282,7 +1258,7 @@
         ]
       },
       {
-        "index": 21,
+        "index": 20,
         "text": "1",
         "box": {
           "left": 1424,
@@ -1322,14 +1298,14 @@
         ]
       },
       {
-        "index": 22,
+        "index": 21,
         "text": "Enc...",
         "box": {
-          "left": 1548,
+          "left": 1547,
           "top": 116,
           "right": 1615,
           "bottom": 138,
-          "width": 67,
+          "width": 68,
           "height": 22
         },
         "lines": [
@@ -1337,11 +1313,11 @@
             "index": 0,
             "text": "Enc...",
             "box": {
-              "left": 1548,
+              "left": 1547,
               "top": 116,
               "right": 1615,
               "bottom": 138,
-              "width": 67,
+              "width": 68,
               "height": 22
             },
             "elements": [
@@ -1349,11 +1325,11 @@
                 "index": 0,
                 "text": "Enc...",
                 "box": {
-                  "left": 1548,
+                  "left": 1547,
                   "top": 116,
                   "right": 1615,
                   "bottom": 138,
-                  "width": 67,
+                  "width": 68,
                   "height": 22
                 }
               }
@@ -1362,7 +1338,7 @@
         ]
       },
       {
-        "index": 23,
+        "index": 22,
         "text": "Price - Lowest",
         "box": {
           "left": 1566,
@@ -1426,7 +1402,7 @@
         ]
       },
       {
-        "index": 24,
+        "index": 23,
         "text": "1,449,996",
         "box": {
           "left": 1600,
@@ -1466,7 +1442,7 @@
         ]
       },
       {
-        "index": 25,
+        "index": 24,
         "text": "1,449,996",
         "box": {
           "left": 1601,
@@ -1506,7 +1482,7 @@
         ]
       },
       {
-        "index": 26,
+        "index": 25,
         "text": ",449,997",
         "box": {
           "left": 1612,
@@ -1546,7 +1522,7 @@
         ]
       },
       {
-        "index": 27,
+        "index": 26,
         "text": "1,999,999",
         "box": {
           "left": 1600,
@@ -1586,7 +1562,7 @@
         ]
       },
       {
-        "index": 28,
+        "index": 27,
         "text": "2,123,45 1",
         "box": {
           "left": 1604,
@@ -1638,7 +1614,7 @@
         ]
       },
       {
-        "index": 29,
+        "index": 28,
         "text": "2,200,000",
         "box": {
           "left": 1598,
@@ -1678,14 +1654,14 @@
         ]
       },
       {
-        "index": 30,
+        "index": 29,
         "text": "13.9 m",
         "box": {
-          "left": 1841,
-          "top": 27,
-          "right": 1963,
-          "bottom": 68,
-          "width": 122,
+          "left": 1843,
+          "top": 26,
+          "right": 1962,
+          "bottom": 67,
+          "width": 119,
           "height": 41
         },
         "lines": [
@@ -1693,11 +1669,11 @@
             "index": 0,
             "text": "13.9 m",
             "box": {
-              "left": 1841,
-              "top": 27,
-              "right": 1963,
-              "bottom": 68,
-              "width": 122,
+              "left": 1843,
+              "top": 26,
+              "right": 1962,
+              "bottom": 67,
+              "width": 119,
               "height": 41
             },
             "elements": [
@@ -1705,11 +1681,11 @@
                 "index": 0,
                 "text": "13.9",
                 "box": {
-                  "left": 1841,
-                  "top": 27,
-                  "right": 1922,
-                  "bottom": 67,
-                  "width": 81,
+                  "left": 1843,
+                  "top": 26,
+                  "right": 1918,
+                  "bottom": 66,
+                  "width": 75,
                   "height": 40
                 }
               },
@@ -1718,11 +1694,11 @@
                 "text": "m",
                 "box": {
                   "left": 1929,
-                  "top": 29,
-                  "right": 1963,
+                  "top": 28,
+                  "right": 1962,
                   "bottom": 67,
-                  "width": 34,
-                  "height": 38
+                  "width": 33,
+                  "height": 39
                 }
               }
             ]
@@ -1730,7 +1706,7 @@
         ]
       },
       {
-        "index": 31,
+        "index": 30,
         "text": "Quality",
         "box": {
           "left": 1784,
@@ -1770,7 +1746,7 @@
         ]
       },
       {
-        "index": 32,
+        "index": 31,
         "text": "Buy",
         "box": {
           "left": 1897,
@@ -1810,7 +1786,7 @@
         ]
       },
       {
-        "index": 33,
+        "index": 32,
         "text": "Buy",
         "box": {
           "left": 1897,
@@ -1850,7 +1826,7 @@
         ]
       },
       {
-        "index": 34,
+        "index": 33,
         "text": "Buy",
         "box": {
           "left": 1897,
@@ -1890,7 +1866,7 @@
         ]
       },
       {
-        "index": 35,
+        "index": 34,
         "text": "Buy",
         "box": {
           "left": 1897,
@@ -1930,15 +1906,15 @@
         ]
       },
       {
-        "index": 36,
+        "index": 35,
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 934,
-          "right": 1938,
-          "bottom": 959,
-          "width": 41,
-          "height": 25
+          "top": 932,
+          "right": 1940,
+          "bottom": 958,
+          "width": 43,
+          "height": 26
         },
         "lines": [
           {
@@ -1946,11 +1922,11 @@
             "text": "Buy",
             "box": {
               "left": 1897,
-              "top": 934,
-              "right": 1938,
-              "bottom": 959,
-              "width": 41,
-              "height": 25
+              "top": 932,
+              "right": 1940,
+              "bottom": 958,
+              "width": 43,
+              "height": 26
             },
             "elements": [
               {
@@ -1958,11 +1934,51 @@
                 "text": "Buy",
                 "box": {
                   "left": 1897,
-                  "top": 934,
+                  "top": 932,
+                  "right": 1940,
+                  "bottom": 958,
+                  "width": 43,
+                  "height": 26
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 36,
+        "text": "Buy",
+        "box": {
+          "left": 1898,
+          "top": 1073,
+          "right": 1938,
+          "bottom": 1100,
+          "width": 40,
+          "height": 27
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "Buy",
+            "box": {
+              "left": 1898,
+              "top": 1073,
+              "right": 1938,
+              "bottom": 1100,
+              "width": 40,
+              "height": 27
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "Buy",
+                "box": {
+                  "left": 1898,
+                  "top": 1073,
                   "right": 1938,
-                  "bottom": 959,
-                  "width": 41,
-                  "height": 25
+                  "bottom": 1100,
+                  "width": 40,
+                  "height": 27
                 }
               }
             ]
@@ -1971,38 +1987,38 @@
       },
       {
         "index": 37,
-        "text": "Buy",
+        "text": "3d",
         "box": {
-          "left": 1892,
-          "top": 1072,
-          "right": 1938,
-          "bottom": 1100,
-          "width": 46,
-          "height": 28
+          "left": 2369,
+          "top": 95,
+          "right": 2396,
+          "bottom": 114,
+          "width": 27,
+          "height": 19
         },
         "lines": [
           {
             "index": 0,
-            "text": "Buy",
+            "text": "3d",
             "box": {
-              "left": 1892,
-              "top": 1072,
-              "right": 1938,
-              "bottom": 1100,
-              "width": 46,
-              "height": 28
+              "left": 2369,
+              "top": 95,
+              "right": 2396,
+              "bottom": 114,
+              "width": 27,
+              "height": 19
             },
             "elements": [
               {
                 "index": 0,
-                "text": "Buy",
+                "text": "3d",
                 "box": {
-                  "left": 1892,
-                  "top": 1072,
-                  "right": 1938,
-                  "bottom": 1100,
-                  "width": 46,
-                  "height": 28
+                  "left": 2369,
+                  "top": 95,
+                  "right": 2396,
+                  "bottom": 114,
+                  "width": 27,
+                  "height": 19
                 }
               }
             ]
@@ -2011,94 +2027,14 @@
       },
       {
         "index": 38,
-        "text": "3d",
-        "box": {
-          "left": 2369,
-          "top": 96,
-          "right": 2396,
-          "bottom": 114,
-          "width": 27,
-          "height": 18
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "3d",
-            "box": {
-              "left": 2369,
-              "top": 96,
-              "right": 2396,
-              "bottom": 114,
-              "width": 27,
-              "height": 18
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "3d",
-                "box": {
-                  "left": 2369,
-                  "top": 96,
-                  "right": 2396,
-                  "bottom": 114,
-                  "width": 27,
-                  "height": 18
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 39,
-        "text": "W",
-        "box": {
-          "left": 2336,
-          "top": 236,
-          "right": 2384,
-          "bottom": 273,
-          "width": 48,
-          "height": 37
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "W",
-            "box": {
-              "left": 2336,
-              "top": 236,
-              "right": 2384,
-              "bottom": 273,
-              "width": 48,
-              "height": 37
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "W",
-                "box": {
-                  "left": 2336,
-                  "top": 236,
-                  "right": 2384,
-                  "bottom": 273,
-                  "width": 48,
-                  "height": 37
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 40,
         "text": "Martlock Market\nO84\n16:15",
         "box": {
           "left": 2454,
           "top": 30,
           "right": 2719,
-          "bottom": 93,
+          "bottom": 94,
           "width": 265,
-          "height": 63
+          "height": 64
         },
         "lines": [
           {
@@ -2146,9 +2082,9 @@
               "left": 2454,
               "top": 68,
               "right": 2521,
-              "bottom": 93,
+              "bottom": 94,
               "width": 67,
-              "height": 25
+              "height": 26
             },
             "elements": [
               {
@@ -2158,9 +2094,9 @@
                   "left": 2454,
                   "top": 68,
                   "right": 2521,
-                  "bottom": 93,
+                  "bottom": 94,
                   "width": 67,
-                  "height": 25
+                  "height": 26
                 }
               }
             ]
@@ -2170,11 +2106,11 @@
             "text": "16:15",
             "box": {
               "left": 2652,
-              "top": 72,
+              "top": 73,
               "right": 2719,
               "bottom": 92,
               "width": 67,
-              "height": 20
+              "height": 19
             },
             "elements": [
               {
@@ -2182,11 +2118,11 @@
                 "text": "16:15",
                 "box": {
                   "left": 2652,
-                  "top": 72,
+                  "top": 73,
                   "right": 2719,
                   "bottom": 92,
                   "width": 67,
-                  "height": 20
+                  "height": 19
                 }
               }
             ]
@@ -2194,7 +2130,7 @@
         ]
       },
       {
-        "index": 41,
+        "index": 39,
         "text": "1,449,996",
         "box": {
           "left": 1601,
@@ -2234,7 +2170,7 @@
         ]
       },
       {
-        "index": 42,
+        "index": 40,
         "text": "1,449,996",
         "box": {
           "left": 1601,
@@ -2274,7 +2210,7 @@
         ]
       },
       {
-        "index": 43,
+        "index": 41,
         "text": "1,449,997",
         "box": {
           "left": 1601,
@@ -2312,6 +2248,138 @@
             ]
           }
         ]
+      },
+      {
+        "index": 42,
+        "text": "1,999,999",
+        "box": {
+          "left": 1601,
+          "top": 796.25,
+          "right": 1713.5,
+          "bottom": 817.5,
+          "width": 112.5,
+          "height": 21.25
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "1,999,999",
+            "box": {
+              "left": 1601,
+              "top": 796.25,
+              "right": 1713.5,
+              "bottom": 817.5,
+              "width": 112.5,
+              "height": 21.25
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "1,999,999",
+                "box": {
+                  "left": 1601,
+                  "top": 796.25,
+                  "right": 1713.5,
+                  "bottom": 817.5,
+                  "width": 112.5,
+                  "height": 21.25
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 43,
+        "text": "2,123,451",
+        "box": {
+          "left": 1605.25,
+          "top": 933,
+          "right": 1720,
+          "bottom": 958.5,
+          "width": 114.75,
+          "height": 25.5
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "2,123,451",
+            "box": {
+              "left": 1605.25,
+              "top": 933,
+              "right": 1720,
+              "bottom": 958.5,
+              "width": 114.75,
+              "height": 25.5
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "2,123,451",
+                "box": {
+                  "left": 1605.25,
+                  "top": 933,
+                  "right": 1720,
+                  "bottom": 958.5,
+                  "width": 114.75,
+                  "height": 25.5
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 44,
+        "text": "2,200, 000",
+        "box": {
+          "left": 1606.25,
+          "top": 1074.25,
+          "right": 1721.5,
+          "bottom": 1099.75,
+          "width": 115.25,
+          "height": 25.5
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "2,200, 000",
+            "box": {
+              "left": 1606.25,
+              "top": 1074.25,
+              "right": 1721.5,
+              "bottom": 1099.75,
+              "width": 115.25,
+              "height": 25.5
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "2,200,",
+                "box": {
+                  "left": 1606.25,
+                  "top": 1074.75,
+                  "right": 1671.75,
+                  "bottom": 1099.75,
+                  "width": 65.5,
+                  "height": 25
+                }
+              },
+              {
+                "index": 1,
+                "text": "000",
+                "box": {
+                  "left": 1678.25,
+                  "top": 1074.5,
+                  "right": 1721.5,
+                  "bottom": 1099,
+                  "width": 43.25,
+                  "height": 24.5
+                }
+              }
+            ]
+          }
+        ]
       }
     ],
     "lines": [
@@ -2329,33 +2397,33 @@
         }
       },
       {
-        "blockIndex": 1,
-        "lineIndex": 0,
-        "text": "1200\/ 1200",
+        "blockIndex": 0,
+        "lineIndex": 1,
+        "text": "1200\/1200",
         "box": {
-          "left": 164,
-          "top": 69,
+          "left": 173,
+          "top": 68,
           "right": 267,
           "bottom": 86,
-          "width": 103,
-          "height": 17
+          "width": 94,
+          "height": 18
+        }
+      },
+      {
+        "blockIndex": 0,
+        "lineIndex": 2,
+        "text": "120 120",
+        "box": {
+          "left": 183,
+          "top": 92,
+          "right": 257,
+          "bottom": 110,
+          "width": 74,
+          "height": 18
         }
       },
       {
         "blockIndex": 1,
-        "lineIndex": 1,
-        "text": "1201 120",
-        "box": {
-          "left": 176,
-          "top": 93,
-          "right": 257,
-          "bottom": 108,
-          "width": 81,
-          "height": 15
-        }
-      },
-      {
-        "blockIndex": 2,
         "lineIndex": 0,
         "text": "Item",
         "box": {
@@ -2368,7 +2436,7 @@
         }
       },
       {
-        "blockIndex": 3,
+        "blockIndex": 2,
         "lineIndex": 0,
         "text": "Search...",
         "box": {
@@ -2381,7 +2449,7 @@
         }
       },
       {
-        "blockIndex": 4,
+        "blockIndex": 3,
         "lineIndex": 0,
         "text": "Buy from Market",
         "box": {
@@ -2394,46 +2462,46 @@
         }
       },
       {
-        "blockIndex": 5,
+        "blockIndex": 4,
         "lineIndex": 0,
         "text": "(1",
         "box": {
           "left": 923,
-          "top": 825,
+          "top": 824,
           "right": 940,
           "bottom": 846,
           "width": 17,
-          "height": 21
+          "height": 22
         }
       },
       {
-        "blockIndex": 6,
+        "blockIndex": 5,
         "lineIndex": 0,
         "text": "Weapons",
         "box": {
           "left": 992,
-          "top": 115,
+          "top": 114,
           "right": 1123,
-          "bottom": 143,
+          "bottom": 142,
           "width": 131,
           "height": 28
         }
       },
       {
-        "blockIndex": 7,
+        "blockIndex": 6,
         "lineIndex": 0,
         "text": "Expert's Infinity Blade",
         "box": {
           "left": 973,
           "top": 376,
           "right": 1217,
-          "bottom": 398,
+          "bottom": 397,
           "width": 244,
-          "height": 22
+          "height": 21
         }
       },
       {
-        "blockIndex": 8,
+        "blockIndex": 7,
         "lineIndex": 0,
         "text": "Expert's Infinity Blade",
         "box": {
@@ -2446,7 +2514,7 @@
         }
       },
       {
-        "blockIndex": 9,
+        "blockIndex": 8,
         "lineIndex": 0,
         "text": "Expert's Infinity Blade",
         "box": {
@@ -2459,7 +2527,7 @@
         }
       },
       {
-        "blockIndex": 10,
+        "blockIndex": 9,
         "lineIndex": 0,
         "text": "Expert's Light Crossbow",
         "box": {
@@ -2472,33 +2540,33 @@
         }
       },
       {
-        "blockIndex": 11,
+        "blockIndex": 10,
         "lineIndex": 0,
         "text": "Expert's Astral Staff",
         "box": {
           "left": 973,
-          "top": 931,
+          "top": 933,
           "right": 1188,
-          "bottom": 959,
+          "bottom": 958,
           "width": 215,
-          "height": 28
+          "height": 25
         }
       },
       {
-        "blockIndex": 12,
+        "blockIndex": 11,
         "lineIndex": 0,
         "text": "Expert's Fire Staff",
         "box": {
           "left": 973,
-          "top": 1075,
-          "right": 1163,
-          "bottom": 1099,
-          "width": 190,
-          "height": 24
+          "top": 1078,
+          "right": 1166,
+          "bottom": 1100,
+          "width": 193,
+          "height": 22
         }
       },
       {
-        "blockIndex": 13,
+        "blockIndex": 12,
         "lineIndex": 0,
         "text": "Tier 5",
         "box": {
@@ -2511,7 +2579,7 @@
         }
       },
       {
-        "blockIndex": 14,
+        "blockIndex": 13,
         "lineIndex": 0,
         "text": "Duration",
         "box": {
@@ -2524,7 +2592,7 @@
         }
       },
       {
-        "blockIndex": 15,
+        "blockIndex": 14,
         "lineIndex": 0,
         "text": "24d 7 h",
         "box": {
@@ -2537,7 +2605,7 @@
         }
       },
       {
-        "blockIndex": 16,
+        "blockIndex": 15,
         "lineIndex": 0,
         "text": "24d 19 h",
         "box": {
@@ -2550,7 +2618,7 @@
         }
       },
       {
-        "blockIndex": 17,
+        "blockIndex": 16,
         "lineIndex": 0,
         "text": "17 d 20 h",
         "box": {
@@ -2563,7 +2631,7 @@
         }
       },
       {
-        "blockIndex": 18,
+        "blockIndex": 17,
         "lineIndex": 0,
         "text": "26 d 4 h",
         "box": {
@@ -2576,7 +2644,7 @@
         }
       },
       {
-        "blockIndex": 19,
+        "blockIndex": 18,
         "lineIndex": 0,
         "text": "29 d 15 h",
         "box": {
@@ -2589,7 +2657,7 @@
         }
       },
       {
-        "blockIndex": 20,
+        "blockIndex": 19,
         "lineIndex": 0,
         "text": "29 d 17h",
         "box": {
@@ -2602,7 +2670,7 @@
         }
       },
       {
-        "blockIndex": 21,
+        "blockIndex": 20,
         "lineIndex": 0,
         "text": "1",
         "box": {
@@ -2615,20 +2683,20 @@
         }
       },
       {
-        "blockIndex": 22,
+        "blockIndex": 21,
         "lineIndex": 0,
         "text": "Enc...",
         "box": {
-          "left": 1548,
+          "left": 1547,
           "top": 116,
           "right": 1615,
           "bottom": 138,
-          "width": 67,
+          "width": 68,
           "height": 22
         }
       },
       {
-        "blockIndex": 23,
+        "blockIndex": 22,
         "lineIndex": 0,
         "text": "Price - Lowest",
         "box": {
@@ -2641,7 +2709,7 @@
         }
       },
       {
-        "blockIndex": 24,
+        "blockIndex": 23,
         "lineIndex": 0,
         "text": "1,449,996",
         "box": {
@@ -2654,7 +2722,7 @@
         }
       },
       {
-        "blockIndex": 25,
+        "blockIndex": 24,
         "lineIndex": 0,
         "text": "1,449,996",
         "box": {
@@ -2667,7 +2735,7 @@
         }
       },
       {
-        "blockIndex": 26,
+        "blockIndex": 25,
         "lineIndex": 0,
         "text": ",449,997",
         "box": {
@@ -2680,7 +2748,7 @@
         }
       },
       {
-        "blockIndex": 27,
+        "blockIndex": 26,
         "lineIndex": 0,
         "text": "1,999,999",
         "box": {
@@ -2693,7 +2761,7 @@
         }
       },
       {
-        "blockIndex": 28,
+        "blockIndex": 27,
         "lineIndex": 0,
         "text": "2,123,45 1",
         "box": {
@@ -2706,7 +2774,7 @@
         }
       },
       {
-        "blockIndex": 29,
+        "blockIndex": 28,
         "lineIndex": 0,
         "text": "2,200,000",
         "box": {
@@ -2719,20 +2787,20 @@
         }
       },
       {
-        "blockIndex": 30,
+        "blockIndex": 29,
         "lineIndex": 0,
         "text": "13.9 m",
         "box": {
-          "left": 1841,
-          "top": 27,
-          "right": 1963,
-          "bottom": 68,
-          "width": 122,
+          "left": 1843,
+          "top": 26,
+          "right": 1962,
+          "bottom": 67,
+          "width": 119,
           "height": 41
         }
       },
       {
-        "blockIndex": 31,
+        "blockIndex": 30,
         "lineIndex": 0,
         "text": "Quality",
         "box": {
@@ -2745,7 +2813,7 @@
         }
       },
       {
-        "blockIndex": 32,
+        "blockIndex": 31,
         "lineIndex": 0,
         "text": "Buy",
         "box": {
@@ -2758,7 +2826,7 @@
         }
       },
       {
-        "blockIndex": 33,
+        "blockIndex": 32,
         "lineIndex": 0,
         "text": "Buy",
         "box": {
@@ -2771,7 +2839,7 @@
         }
       },
       {
-        "blockIndex": 34,
+        "blockIndex": 33,
         "lineIndex": 0,
         "text": "Buy",
         "box": {
@@ -2784,7 +2852,7 @@
         }
       },
       {
-        "blockIndex": 35,
+        "blockIndex": 34,
         "lineIndex": 0,
         "text": "Buy",
         "box": {
@@ -2797,59 +2865,46 @@
         }
       },
       {
-        "blockIndex": 36,
+        "blockIndex": 35,
         "lineIndex": 0,
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 934,
+          "top": 932,
+          "right": 1940,
+          "bottom": 958,
+          "width": 43,
+          "height": 26
+        }
+      },
+      {
+        "blockIndex": 36,
+        "lineIndex": 0,
+        "text": "Buy",
+        "box": {
+          "left": 1898,
+          "top": 1073,
           "right": 1938,
-          "bottom": 959,
-          "width": 41,
-          "height": 25
+          "bottom": 1100,
+          "width": 40,
+          "height": 27
         }
       },
       {
         "blockIndex": 37,
         "lineIndex": 0,
-        "text": "Buy",
+        "text": "3d",
         "box": {
-          "left": 1892,
-          "top": 1072,
-          "right": 1938,
-          "bottom": 1100,
-          "width": 46,
-          "height": 28
+          "left": 2369,
+          "top": 95,
+          "right": 2396,
+          "bottom": 114,
+          "width": 27,
+          "height": 19
         }
       },
       {
         "blockIndex": 38,
-        "lineIndex": 0,
-        "text": "3d",
-        "box": {
-          "left": 2369,
-          "top": 96,
-          "right": 2396,
-          "bottom": 114,
-          "width": 27,
-          "height": 18
-        }
-      },
-      {
-        "blockIndex": 39,
-        "lineIndex": 0,
-        "text": "W",
-        "box": {
-          "left": 2336,
-          "top": 236,
-          "right": 2384,
-          "bottom": 273,
-          "width": 48,
-          "height": 37
-        }
-      },
-      {
-        "blockIndex": 40,
         "lineIndex": 0,
         "text": "Martlock Market",
         "box": {
@@ -2862,33 +2917,33 @@
         }
       },
       {
-        "blockIndex": 40,
+        "blockIndex": 38,
         "lineIndex": 1,
         "text": "O84",
         "box": {
           "left": 2454,
           "top": 68,
           "right": 2521,
-          "bottom": 93,
+          "bottom": 94,
           "width": 67,
-          "height": 25
+          "height": 26
         }
       },
       {
-        "blockIndex": 40,
+        "blockIndex": 38,
         "lineIndex": 2,
         "text": "16:15",
         "box": {
           "left": 2652,
-          "top": 72,
+          "top": 73,
           "right": 2719,
           "bottom": 92,
           "width": 67,
-          "height": 20
+          "height": 19
         }
       },
       {
-        "blockIndex": 41,
+        "blockIndex": 39,
         "lineIndex": 0,
         "text": "1,449,996",
         "box": {
@@ -2901,7 +2956,7 @@
         }
       },
       {
-        "blockIndex": 42,
+        "blockIndex": 40,
         "lineIndex": 0,
         "text": "1,449,996",
         "box": {
@@ -2914,7 +2969,7 @@
         }
       },
       {
-        "blockIndex": 43,
+        "blockIndex": 41,
         "lineIndex": 0,
         "text": "1,449,997",
         "box": {
@@ -2924,6 +2979,45 @@
           "bottom": 677.5,
           "width": 112.75,
           "height": 22.5
+        }
+      },
+      {
+        "blockIndex": 42,
+        "lineIndex": 0,
+        "text": "1,999,999",
+        "box": {
+          "left": 1601,
+          "top": 796.25,
+          "right": 1713.5,
+          "bottom": 817.5,
+          "width": 112.5,
+          "height": 21.25
+        }
+      },
+      {
+        "blockIndex": 43,
+        "lineIndex": 0,
+        "text": "2,123,451",
+        "box": {
+          "left": 1605.25,
+          "top": 933,
+          "right": 1720,
+          "bottom": 958.5,
+          "width": 114.75,
+          "height": 25.5
+        }
+      },
+      {
+        "blockIndex": 44,
+        "lineIndex": 0,
+        "text": "2,200, 000",
+        "box": {
+          "left": 1606.25,
+          "top": 1074.25,
+          "right": 1721.5,
+          "bottom": 1099.75,
+          "width": 115.25,
+          "height": 25.5
         }
       }
     ]
