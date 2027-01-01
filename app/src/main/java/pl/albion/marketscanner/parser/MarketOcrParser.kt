@@ -861,7 +861,7 @@ val nameLines = dataLines.filter {
             .trim()
 
         val regex = Regex(
-            """[OQDSIl|#]?\s(\d[\d ,.]\d|\d)"""
+            """[OQDSIl|#]?\s*(\d[\d ,.]*\d|\d)"""
         )
 
         val match = regex.find(normalized) ?: return null
