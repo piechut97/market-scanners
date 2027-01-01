@@ -1,3 +1,4 @@
+
 package pl.albion.marketscanner.parser
 
 import org.json.JSONArray
@@ -480,8 +481,12 @@ object MarketOcrParser {
                 !isUiLabel(it.text)
             }
 
-            // Każdy token ceny analizujemy niezależnie — bez scalania i deduplikacji.
-            val priceHits = priceTokens
+            // Usuwamy powtórzone odczyty OCR na podstawie nakładających się ramek.
+            // Następnie łączymy fragmenty jednej ceny rozbite na sąsiednie elementy.
+            val uniquePriceTokens = deduplicateOverlappingTokens(priceTokens)
+            val mergedPriceTokens = mergeAdjacentNumericTokens(uniquePriceTokens)
+
+            val priceHits = mergedPriceTokens
                 .mapNotNull { token ->
 
                     val number = extractNumber(
@@ -710,6 +715,133 @@ val nameLines = dataLines.filter {
     }
 
     // =========================================================
+    // KOREKTA POWTÓRZEŃ I FRAGMENTÓW OCR
+    // =========================================================
+
+    private fun deduplicateOverlappingTokens(tokens: List<Line>): List<Line> {
+
+        val result = mutableListOf<Line>()
+        val sorted = tokens.sortedWith(
+            compareBy<Line> { it.box.centerY }.thenBy { it.box.left }
+        )
+
+        for (token in sorted) {
+
+            val duplicateIndex = result.indexOfFirst { existing ->
+
+                val verticalOverlap = (
+                    minOf(existing.box.bottom, token.box.bottom) -
+                    maxOf(existing.box.top, token.box.top)
+                ).coerceAtLeast(0f)
+
+                val horizontalOverlap = (
+                    minOf(existing.box.right, token.box.right) -
+                    maxOf(existing.box.left, token.box.left)
+                ).coerceAtLeast(0f)
+
+                val minHeight = minOf(
+                    existing.box.bottom - existing.box.top,
+                    token.box.bottom - token.box.top
+                )
+
+                val minWidth = minOf(
+                    existing.box.right - existing.box.left,
+                    token.box.right - token.box.left
+                )
+
+                minHeight > 0f &&
+                    minWidth > 0f &&
+                    verticalOverlap / minHeight >= 0.65f &&
+                    horizontalOverlap / minWidth >= 0.65f
+            }
+
+            if (duplicateIndex >= 0) {
+
+                val existing = result[duplicateIndex]
+                val existingDigits = existing.text.count { it.isDigit() }
+                val newDigits = token.text.count { it.isDigit() }
+
+                // Zachowujemy pełniejszy odczyt, np. 1,449,997 zamiast ,449,997.
+                if (
+                    newDigits > existingDigits ||
+                    (newDigits == existingDigits && token.text.length > existing.text.length)
+                ) {
+                    result[duplicateIndex] = token
+                }
+
+            } else {
+                result += token
+            }
+        }
+
+        return result.sortedWith(
+            compareBy<Line> { it.box.centerY }.thenBy { it.box.left }
+        )
+    }
+
+    private fun mergeAdjacentNumericTokens(tokens: List<Line>): List<Line> {
+
+        val sorted = tokens.sortedWith(
+            compareBy<Line> { it.box.centerY }.thenBy { it.box.left }
+        )
+
+        val result = mutableListOf<Line>()
+
+        for (token in sorted) {
+
+            val previous = result.lastOrNull()
+
+            if (previous == null) {
+                result += token
+                continue
+            }
+
+            val verticalDistance = abs(
+                previous.box.centerY - token.box.centerY
+            )
+
+            val horizontalGap = token.box.left - previous.box.right
+
+            val sameRow = verticalDistance <= 0.0125f
+            val closeHorizontally =
+                horizontalGap >= -0.003f && horizontalGap <= 0.012f
+
+            val bothNumeric = isNumericToken(previous.text) &&
+                isNumericToken(token.text)
+
+            if (sameRow && closeHorizontally && bothNumeric) {
+
+                result[result.lastIndex] = Line(
+                    text = previous.text.trim() + token.text.trim(),
+                    box = Box(
+                        left = minOf(previous.box.left, token.box.left),
+                        top = minOf(previous.box.top, token.box.top),
+                        right = maxOf(previous.box.right, token.box.right),
+                        bottom = maxOf(previous.box.bottom, token.box.bottom)
+                    )
+                )
+
+            } else {
+                result += token
+            }
+        }
+
+        return result
+    }
+
+    private fun isNumericToken(text: String): Boolean {
+
+        val value = text.trim()
+        if (value.isEmpty()) return false
+
+        return value.all { character ->
+            character.isDigit() ||
+                character in ",. " ||
+                character in "OQDSIl|#"
+        }
+    }
+
+    // =========================================================
     // ODCZYT LICZB
     // =========================================================
 
@@ -724,7 +856,7 @@ val nameLines = dataLines.filter {
             .trim()
 
         val regex = Regex(
-            """[OQDSIl|#]?\s(\d[\d ,.]\d|\d)"""
+            """[OQDSIl|#]?\s*(\d[\d ,.]*\d|\d)"""
         )
 
         val match = regex.find(normalized) ?: return null
