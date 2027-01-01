@@ -1,3 +1,4 @@
+
 package pl.albion.marketscanner.parser
 
 import org.json.JSONArray
@@ -785,9 +786,33 @@ val nameLines = dataLines.filter {
 
     private fun mergeAdjacentNumericTokens(tokens: List<Line>): List<Line> {
 
-        val sorted = tokens.sortedWith(
-            compareBy<Line> { it.box.centerY }.thenBy { it.box.left }
-        )
+        // OCR może nadać elementom z tego samego wiersza nieco różne środki Y.
+        // Najpierw grupujemy je w wiersze, a dopiero potem sortujemy poziomo.
+        val rows = mutableListOf<MutableList<Line>>()
+
+        for (token in tokens.sortedBy { it.box.centerY }) {
+
+            val currentRow = rows.lastOrNull()
+            val rowCenterY = currentRow
+                ?.map { it.box.centerY }
+                ?.average()
+                ?.toFloat()
+
+            if (
+                currentRow != null &&
+                rowCenterY != null &&
+                abs(token.box.centerY - rowCenterY) <= 0.0125f
+            ) {
+                currentRow += token
+            } else {
+                rows += mutableListOf(token)
+            }
+        }
+
+        // W obrębie każdego wiersza kolejność musi być od lewej do prawej.
+        val sorted = rows.flatMap { row ->
+            row.sortedBy { it.box.left }
+        }
 
         val result = mutableListOf<Line>()
 
@@ -938,3 +963,4 @@ val nameLines = dataLines.filter {
             value.startsWith("market history")
     }
 }
+
