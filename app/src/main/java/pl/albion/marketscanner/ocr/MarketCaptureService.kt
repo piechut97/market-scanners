@@ -733,8 +733,8 @@ class MarketCaptureService : Service() {
             return
         }
 
-        // Wycinek zaczyna się nieco przed tekstem ceny, aby nie ucinać
-        // lewej krawędzi cyfry. Prawy margines obejmuje całe wartości.
+        // Wycinek obejmuje kolumnę cen. OCR dla tego obszaru wykonujemy
+        // wyłącznie po konwersji do skali szarości i zwiększeniu kontrastu.
         val cropLeft = (headerBox.left + 10).coerceAtLeast(0)
         val cropRight = (headerBox.right + 80).coerceAtMost(bitmap.width)
 
@@ -752,7 +752,7 @@ class MarketCaptureService : Service() {
         val additionalTexts = mutableListOf<String>()
 
         setStatus(
-            "Lista rynku | diagnostyka dwóch przebiegów OCR | " +
+            "Lista rynku | OCR cen tylko w trybie kontrastowym | " +
                 "wiersze: " + rowAnchors.size
         )
 
@@ -775,7 +775,7 @@ class MarketCaptureService : Service() {
                 )
 
                 setStatus(
-                    "Lista rynku | zakończono dwa przebiegi OCR | " +
+                    "Lista rynku | zakończono OCR kontrastowy | " +
                         "wiersze: " + rowAnchors.size
                 )
                 finishFrame(bitmap)
@@ -792,7 +792,8 @@ class MarketCaptureService : Service() {
 
             if (cropRect.width() < 30 || cropRect.height() < 20) {
                 additionalTexts.add(
-                    "WIERSZ " + (index + 1) + ": pominięty — zbyt mały wycinek"
+                    "WIERSZ " + (index + 1) +
+                        " KONTRAST: pominięty — zbyt mały wycinek"
                 )
                 processRow(index + 1)
                 return
@@ -824,17 +825,20 @@ class MarketCaptureService : Service() {
                 contrastCrop = createHighContrastBitmap(enlargedCrop!!)
 
                 setStatus(
-                    "OCR ceny | wiersz " + (index + 1) + "/" +
-                        rowAnchors.size + " | przebieg standardowy"
+                    "OCR kontrastowy | wiersz " + (index + 1) + "/" +
+                        rowAnchors.size
                 )
 
+                val contrastBitmap = contrastCrop
+                    ?: throw IllegalStateException("Brak obrazu kontrastowego")
+
                 recognizer.process(
-                    InputImage.fromBitmap(enlargedCrop!!, 0)
+                    InputImage.fromBitmap(contrastBitmap, 0)
                 )
                     .addOnSuccessListener { result ->
                         val cropText = result.text.trim()
                         additionalTexts.add(
-                            "WIERSZ " + (index + 1) + " STANDARD: " +
+                            "WIERSZ " + (index + 1) + " KONTRAST: " +
                                 if (cropText.isBlank()) "(brak odczytu)" else cropText
                         )
 
@@ -853,67 +857,18 @@ class MarketCaptureService : Service() {
                     }
                     .addOnFailureListener { error ->
                         additionalTexts.add(
-                            "WIERSZ " + (index + 1) + " STANDARD BLAD: " +
+                            "WIERSZ " + (index + 1) + " KONTRAST BLAD: " +
                                 (error.message ?: "nieznany błąd")
                         )
                     }
                     .addOnCompleteListener {
-                        setStatus(
-                            "OCR ceny | wiersz " + (index + 1) + "/" +
-                                rowAnchors.size + " | przebieg kontrastowy"
-                        )
-
-                        val contrastBitmap = contrastCrop
-                        if (contrastBitmap == null || contrastBitmap.isRecycled) {
-                            additionalTexts.add(
-                                "WIERSZ " + (index + 1) +
-                                    " KONTRAST BLAD: brak obrazu"
-                            )
-                            enlargedCrop?.let {
-                                if (!it.isRecycled) it.recycle()
-                            }
-                            processRow(index + 1)
-                            return@addOnCompleteListener
+                        contrastCrop?.let {
+                            if (!it.isRecycled) it.recycle()
                         }
-
-                        recognizer.process(
-                            InputImage.fromBitmap(contrastBitmap, 0)
-                        )
-                            .addOnSuccessListener { result ->
-                                val cropText = result.text.trim()
-                                additionalTexts.add(
-                                    "WIERSZ " + (index + 1) + " KONTRAST: " +
-                                        if (cropText.isBlank()) "(brak odczytu)" else cropText
-                                )
-
-                                if (cropText.isNotBlank()) {
-                                    val geometry = serializeGeometry(
-                                        result = result,
-                                        offsetX = cropRect.left,
-                                        offsetY = cropRect.top,
-                                        scale = marketPriceCropScale
-                                    )
-                                    combinedGeometry = mergeOcrGeometries(
-                                        primaryJson = combinedGeometry,
-                                        additionalJson = geometry
-                                    )
-                                }
-                            }
-                            .addOnFailureListener { error ->
-                                additionalTexts.add(
-                                    "WIERSZ " + (index + 1) + " KONTRAST BLAD: " +
-                                        (error.message ?: "nieznany błąd")
-                                )
-                            }
-                            .addOnCompleteListener {
-                                contrastCrop?.let {
-                                    if (!it.isRecycled) it.recycle()
-                                }
-                                enlargedCrop?.let {
-                                    if (!it.isRecycled) it.recycle()
-                                }
-                                processRow(index + 1)
-                            }
+                        enlargedCrop?.let {
+                            if (!it.isRecycled) it.recycle()
+                        }
+                        processRow(index + 1)
                     }
             } catch (e: Exception) {
                 contrastCrop?.let {
@@ -923,7 +878,7 @@ class MarketCaptureService : Service() {
                     if (!it.isRecycled) it.recycle()
                 }
                 additionalTexts.add(
-                    "WIERSZ " + (index + 1) + " BLAD: " +
+                    "WIERSZ " + (index + 1) + " KONTRAST BLAD: " +
                         (e.message ?: "nieznany błąd")
                 )
                 processRow(index + 1)
