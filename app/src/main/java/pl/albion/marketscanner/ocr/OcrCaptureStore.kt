@@ -1,4 +1,3 @@
-
 package pl.albion.marketscanner.ocr
 
 import android.content.ContentValues
@@ -6,6 +5,8 @@ import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 import org.json.JSONArray
+import pl.albion.marketscanner.parser.MarketOcrParser
+import java.security.MessageDigest
 import java.io.File
 
 data class OcrRecord(
@@ -18,6 +19,8 @@ data class OcrRecord(
     val screenHeight: Int = 0,
     val ocrGeometry: String = "{}"
 )
+
+data class MarketOfferRecord(val id: Long, val observationId: Long, val capturedAt: Long, val screenKind: String, val city: String?, val section: String, val itemName: String?, val priceSilver: Long?, val amount: Long?, val confidence: Float, val sourceText: String)
 
 class OcrCaptureStore(context: Context) :
     SQLiteOpenHelper(
@@ -46,6 +49,7 @@ class OcrCaptureStore(context: Context) :
         db.execSQL(
             "CREATE INDEX idx_ocr_observations_time ON ocr_observations(captured_at)"
         )
+        createMarketOffersTable(db)
     }
 
     override fun onUpgrade(
@@ -66,6 +70,20 @@ class OcrCaptureStore(context: Context) :
                 "ALTER TABLE ocr_observations ADD COLUMN ocr_geometry TEXT NOT NULL DEFAULT '{}'"
             )
         }
+        if (oldVersion < 3) createMarketOffersTable(db)
+    }
+
+    private fun createMarketOffersTable(db: SQLiteDatabase) {
+        db.execSQL("""CREATE TABLE IF NOT EXISTS market_offers (
+            id INTEGER PRIMARY KEY AUTOINCREMENT, observation_id INTEGER NOT NULL,
+            captured_at INTEGER NOT NULL, snapshot_key TEXT NOT NULL,
+            screen_kind TEXT NOT NULL, city TEXT, section TEXT NOT NULL,
+            item_name TEXT, price_silver INTEGER, amount INTEGER,
+            confidence REAL NOT NULL, source_text TEXT NOT NULL
+        )""".trimIndent())
+        db.execSQL("CREATE INDEX IF NOT EXISTS idx_market_offers_time ON market_offers(captured_at)")
+        db.execSQL("CREATE INDEX IF NOT EXISTS idx_market_offers_item_time ON market_offers(item_name, captured_at)")
+        db.execSQL("CREATE INDEX IF NOT EXISTS idx_market_offers_snapshot ON market_offers(snapshot_key, captured_at)")
     }
 
     fun insert(
@@ -87,11 +105,103 @@ class OcrCaptureStore(context: Context) :
             put("ocr_geometry", geometryJson)
         }
 
-        return writableDatabase.insert(
-            "ocr_observations",
-            null,
-            values
+        val observationId = writableDatabase.insert("ocr_observations", null, values)
+        if (observationId > 0L) saveParsedOffers(observationId, capturedAt, rawText, geometryJson, screenWidth, screenHeight)
+        return observationId
+    }
+
+    private fun detectCityFromGeometry(geometryJson: String, screenWidth: Int, screenHeight: Int): String? {
+        if (screenWidth <= 0 || screenHeight <= 0) return null
+
+        val validCities = listOf(
+            "Bridgewatch", "Martlock", "Thetford", "Fort Sterling",
+            "Lymhurst", "Caerleon", "Brecilien", "Black Market"
         )
+
+        return try {
+            val root = org.json.JSONObject(geometryJson)
+            val lines = root.optJSONArray("lines") ?: return null
+
+            for (index in 0 until lines.length()) {
+                val line = lines.optJSONObject(index) ?: continue
+                val text = line.optString("text").trim()
+                val box = line.optJSONObject("box") ?: continue
+                if (text.isBlank()) continue
+
+                val left = box.optDouble("left", -1.0)
+                val top = box.optDouble("top", -1.0)
+                val right = box.optDouble("right", -1.0)
+                val bottom = box.optDouble("bottom", -1.0)
+                if (left < 0.0 || top < 0.0 || right <= left || bottom <= top) continue
+
+                val normalizedLeft = left / screenWidth.toDouble()
+                val normalizedTop = top / screenHeight.toDouble()
+                val normalizedRight = right / screenWidth.toDouble()
+                if (normalizedLeft < 0.70 || normalizedTop > 0.15 || normalizedRight > 1.02) continue
+
+                val normalizedText = text.replace(Regex("\\s+"), " ").trim()
+                val match = validCities.firstOrNull { city ->
+                    normalizedText.equals(city, ignoreCase = true) ||
+                        (city != "Black Market" && normalizedText.equals("$city Market", ignoreCase = true))
+                }
+                if (match != null) return match
+            }
+            null
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    private fun saveParsedOffers(observationId: Long, capturedAt: Long, rawText: String, geometryJson: String, screenWidth: Int, screenHeight: Int) {
+        val parsed = MarketOcrParser.parse(geometryJson, screenWidth, screenHeight, rawText)
+        if (parsed.rows.isEmpty()) return
+        val city = detectCityFromGeometry(geometryJson, screenWidth, screenHeight)
+        val rows = parsed.rows.map { row ->
+            Triple(row, row.price?.filter { it.isDigit() }?.toLongOrNull(), row.amount?.filter { it.isDigit() }?.toLongOrNull())
+        }.filter { (_, price, _) -> price != null && price > 0L }
+        if (rows.isEmpty()) return
+        val snapshot = buildString {
+            append(parsed.screenKind.name).append('|').append(city.orEmpty())
+            rows.forEach { (row, price, amount) ->
+                append('|').append(row.section).append('|').append(row.name.orEmpty().trim().lowercase())
+                    .append('|').append(price).append('|').append(amount ?: "").append('|').append((row.y * 10000).toInt())
+            }
+        }
+        val key = MessageDigest.getInstance("SHA-256").digest(snapshot.toByteArray(Charsets.UTF_8)).joinToString("") { "%02x".format(it) }
+        val db = writableDatabase
+        val cutoff = capturedAt - 60_000L
+        val duplicate = db.rawQuery("SELECT 1 FROM market_offers WHERE snapshot_key = ? AND captured_at >= ? LIMIT 1", arrayOf(key, cutoff.toString())).use { it.moveToFirst() }
+        if (duplicate) return
+        db.beginTransaction()
+        try {
+            rows.forEach { (row, price, amount) ->
+                val v = ContentValues().apply {
+                    put("observation_id", observationId); put("captured_at", capturedAt); put("snapshot_key", key)
+                    put("screen_kind", parsed.screenKind.name); if (city == null) putNull("city") else put("city", city)
+                    put("section", row.section); if (row.name.isNullOrBlank()) putNull("item_name") else put("item_name", row.name.trim())
+                    put("price_silver", price); if (amount == null) putNull("amount") else put("amount", amount)
+                    put("confidence", row.confidence); put("source_text", row.sourceText.joinToString(" | "))
+                }
+                db.insert("market_offers", null, v)
+            }
+            db.setTransactionSuccessful()
+        } finally { db.endTransaction() }
+    }
+
+    fun getMarketOffers(limit: Int = 100, offset: Int = 0, search: String = ""): List<MarketOfferRecord> {
+        val out = mutableListOf<MarketOfferRecord>()
+        val where = if (search.isBlank()) null else "(item_name LIKE ? OR city LIKE ? OR section LIKE ? OR source_text LIKE ?)"
+        val args = if (search.isBlank()) null else arrayOf("%$search%", "%$search%", "%$search%", "%$search%")
+        readableDatabase.query("market_offers",
+            arrayOf("id","observation_id","captured_at","screen_kind","city","section","item_name","price_silver","amount","confidence","source_text"),
+            where,args,null,null,"captured_at DESC, id DESC","$limit OFFSET $offset").use { c ->
+            while (c.moveToNext()) out += MarketOfferRecord(c.getLong(0),c.getLong(1),c.getLong(2),c.getString(3),c.getString(4),c.getString(5),c.getString(6),if(c.isNull(7)) null else c.getLong(7),if(c.isNull(8)) null else c.getLong(8),c.getFloat(9),c.getString(10))
+        }
+        return out
+    }
+
+    fun getMarketOfferCount(): Long {
+        readableDatabase.rawQuery("SELECT COUNT(*) FROM market_offers", null).use { c -> return if(c.moveToFirst()) c.getLong(0) else 0L }
     }
 
     fun getRecords(
@@ -171,19 +281,25 @@ class OcrCaptureStore(context: Context) :
         return 0L
     }
 
-    fun deleteRecord(id: Long): Int =
-        writableDatabase.delete(
-            "ocr_observations",
-            "id = ?",
-            arrayOf(id.toString())
-        )
+    fun deleteRecord(id: Long): Int {
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            db.delete("market_offers", "observation_id = ?", arrayOf(id.toString()))
+            val count = db.delete("ocr_observations", "id = ?", arrayOf(id.toString()))
+            db.setTransactionSuccessful()
+            return count
+        } finally { db.endTransaction() }
+    }
 
     fun deleteAll() {
-        writableDatabase.delete(
-            "ocr_observations",
-            null,
-            null
-        )
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            db.delete("market_offers", null, null)
+            db.delete("ocr_observations", null, null)
+            db.setTransactionSuccessful()
+        } finally { db.endTransaction() }
     }
 
     fun getDatabaseSizeBytes(): Long {
@@ -201,29 +317,38 @@ class OcrCaptureStore(context: Context) :
 
     fun cleanup(
         retentionDays: Int = 30,
-        maxSizeBytes: Long = 100L * 1024L * 1024L
+        maxSizeBytes: Long = 100L.times(1024L).times(1024L)
     ): Int {
 
         val db = writableDatabase
 
         val cutoff = System.currentTimeMillis() -
-            retentionDays.toLong() * 24L * 60L * 60L * 1000L
+            retentionDays.toLong().times(24L).times(60L).times(60L).times(1000L)
 
-        var deleted = db.delete(
-            "ocr_observations",
-            "captured_at < ?",
-            arrayOf(cutoff.toString())
-        )
+        db.beginTransaction()
+        var deleted = 0
+        try {
+            db.delete("market_offers", "captured_at < ?", arrayOf(cutoff.toString()))
+            deleted += db.delete("ocr_observations", "captured_at < ?", arrayOf(cutoff.toString()))
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
 
         fun logicalBytes(): Long {
 
             db.rawQuery(
-                """SELECT COALESCE(SUM(
-                    LENGTH(raw_text) +
-                    LENGTH(numeric_candidates) +
-                    LENGTH(ocr_geometry) +
-                    LENGTH(source) + 96
-                ), 0) FROM ocr_observations""",
+                """SELECT
+                    COALESCE((SELECT SUM(
+                        LENGTH(raw_text) + LENGTH(numeric_candidates) +
+                        LENGTH(ocr_geometry) + LENGTH(source) + 96
+                    ) FROM ocr_observations), 0) +
+                    COALESCE((SELECT SUM(
+                        LENGTH(snapshot_key) + LENGTH(screen_kind) +
+                        LENGTH(COALESCE(city, '')) + LENGTH(section) +
+                        LENGTH(COALESCE(item_name, '')) +
+                        LENGTH(COALESCE(source_text, '')) + 96
+                    ) FROM market_offers), 0)""",
                 null
             ).use { cursor ->
 
@@ -253,6 +378,7 @@ class OcrCaptureStore(context: Context) :
                     }
                 } ?: break
 
+                db.delete("market_offers", "observation_id = ?", arrayOf(oldestId.toString()))
                 deleted += db.delete(
                     "ocr_observations",
                     "id = ?",
@@ -277,6 +403,6 @@ class OcrCaptureStore(context: Context) :
     }
 
     companion object {
-        private const val DATABASE_VERSION = 2
+        private const val DATABASE_VERSION = 3
     }
 }
