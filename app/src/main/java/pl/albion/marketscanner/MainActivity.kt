@@ -10,6 +10,7 @@ import androidx.core.content.ContextCompat
 import pl.albion.marketscanner.ocr.MarketCaptureService
 import pl.albion.marketscanner.ocr.OcrCaptureStore
 import pl.albion.marketscanner.ocr.OcrRecord
+import pl.albion.marketscanner.ocr.MarketOfferRecord
 import pl.albion.marketscanner.worker.OcrCleanupWorker
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -285,13 +286,247 @@ private fun AlbionApp(
                     "Moduł produkcji jest przygotowany jako kolejny etap. Nie pokazujemy fikcyjnych receptur ani kosztów: trzeba dodać sprawdzony katalog receptur, premie miast, opłaty stacji i focus."
                 )
 
-                4 -> OcrHistoryScreen(
+                4 -> OcrDataScreen(
                     Modifier.padding(padding),
                     refresh
                 )
 
                 else -> SettingsScreen(Modifier.padding(padding))
             }
+        }
+    }
+}
+
+@Composable
+private fun OcrDataScreen(
+    modifier: Modifier,
+    refreshKey: Int
+) {
+    var selectedView by remember { mutableIntStateOf(0) }
+
+    Column(modifier.fillMaxSize()) {
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 6.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            FilterChip(
+                selected = selectedView == 0,
+                onClick = { selectedView = 0 },
+                label = { Text("Historia OCR") },
+                leadingIcon = {
+                    Icon(Icons.Default.History, null)
+                }
+            )
+            FilterChip(
+                selected = selectedView == 1,
+                onClick = { selectedView = 1 },
+                label = { Text("Baza ofert") },
+                leadingIcon = {
+                    Icon(Icons.Default.Storage, null)
+                }
+            )
+        }
+
+        when (selectedView) {
+            0 -> OcrHistoryScreen(
+                Modifier.weight(1f),
+                refreshKey
+            )
+            else -> MarketOffersScreen(
+                Modifier.weight(1f),
+                refreshKey
+            )
+        }
+    }
+}
+
+@Composable
+private fun MarketOffersScreen(
+    modifier: Modifier,
+    refreshKey: Int
+) {
+    val context = LocalContext.current
+    var search by remember { mutableStateOf("") }
+    var offers by remember { mutableStateOf<List<MarketOfferRecord>>(emptyList()) }
+    var total by remember { mutableLongStateOf(0L) }
+    var loading by remember { mutableStateOf(false) }
+    var page by remember { mutableIntStateOf(0) }
+
+    LaunchedEffect(search, refreshKey, page) {
+        delay(250)
+        loading = true
+        val result = withContext(Dispatchers.IO) {
+            OcrCaptureStore(context).use { store ->
+                Pair(
+                    store.getMarketOffers(
+                        limit = 100,
+                        offset = page * 100,
+                        search = search.trim()
+                    ),
+                    store.getMarketOfferCount()
+                )
+            }
+        }
+        offers = result.first
+        total = result.second
+        loading = false
+    }
+
+    Column(
+        modifier
+            .fillMaxSize()
+            .padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(9.dp)
+    ) {
+        Text(
+            "Baza ofert OCR",
+            style = MaterialTheme.typography.headlineSmall,
+            fontWeight = FontWeight.Bold
+        )
+        Text(
+            "Rozpoznane przedmioty i ceny zapisane z ekranu rynku. Dane lokalne z telefonu.",
+            style = MaterialTheme.typography.bodySmall
+        )
+
+        OutlinedTextField(
+            value = search,
+            onValueChange = {
+                search = it
+                page = 0
+            },
+            modifier = Modifier.fillMaxWidth(),
+            label = { Text("Szukaj: przedmiot, miasto, sekcja") },
+            singleLine = true,
+            trailingIcon = {
+                if (search.isNotEmpty()) {
+                    IconButton(onClick = {
+                        search = ""
+                        page = 0
+                    }) {
+                        Icon(Icons.Default.Clear, "Wyczyść wyszukiwanie")
+                    }
+                }
+            }
+        )
+
+        Row(
+            Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text("Zapisane oferty: $total", style = MaterialTheme.typography.labelLarge)
+            Text("Strona ${page + 1}", style = MaterialTheme.typography.labelLarge)
+        }
+
+        if (loading) {
+            LinearProgressIndicator(Modifier.fillMaxWidth())
+        }
+
+        if (offers.isEmpty() && !loading) {
+            Box(
+                Modifier.weight(1f).fillMaxWidth(),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    if (search.isBlank()) {
+                        "Baza ofert jest jeszcze pusta. Otwórz rynek w Albionie i uruchom sesję OCR."
+                    } else {
+                        "Nie znaleziono ofert pasujących do wyszukiwania."
+                    }
+                )
+            }
+        } else {
+            LazyColumn(
+                Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                items(offers, key = { it.id }) { offer ->
+                    Card {
+                        Column(
+                            Modifier.fillMaxWidth().padding(12.dp),
+                            verticalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            Row(
+                                Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Text(
+                                    offer.city ?: "Miasto: nie rozpoznano",
+                                    color = if (offer.city != null) MaterialTheme.colorScheme.primary
+                                    else MaterialTheme.colorScheme.error,
+                                    style = MaterialTheme.typography.labelLarge,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                Text(
+                                    SimpleDateFormat("dd.MM HH:mm:ss", Locale.getDefault())
+                                        .format(Date(offer.capturedAt)),
+                                    style = MaterialTheme.typography.labelSmall
+                                )
+                            }
+
+                            Text(
+                                offer.itemName ?: "Nie rozpoznano nazwy przedmiotu",
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.Bold
+                            )
+
+                            Text(
+                                offer.priceSilver?.let {
+                                    "%,d s".format(Locale.US, it).replace(',', ' ')
+                                } ?: "Brak ceny",
+                                style = MaterialTheme.typography.titleLarge,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+
+                            Row(
+                                Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text(
+                                    "Ilość: ${offer.amount?.toString() ?: "—"}",
+                                    style = MaterialTheme.typography.bodySmall
+                                )
+                                Text(
+                                    "Sekcja: ${offer.section}",
+                                    style = MaterialTheme.typography.bodySmall
+                                )
+                            }
+
+                            Text(
+                                "Ekran: ${offer.screenKind} · pewność: ${(offer.confidence * 100).toInt()}%",
+                                style = MaterialTheme.typography.labelSmall
+                            )
+                            if (offer.sourceText.isNotBlank()) {
+                                Text(
+                                    "OCR: ${offer.sourceText}",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        Row(
+            Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            OutlinedButton(
+                enabled = page > 0 && !loading,
+                onClick = { page-- }
+            ) { Text("Poprzednie") }
+
+            Text("Strona ${page + 1}")
+
+            OutlinedButton(
+                enabled = offers.size == 100 && !loading,
+                onClick = { page++ }
+            ) { Text("Następne") }
         }
     }
 }
