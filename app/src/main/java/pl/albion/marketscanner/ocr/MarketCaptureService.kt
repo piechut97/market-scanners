@@ -753,7 +753,7 @@ class MarketCaptureService : Service() {
         // znajdującą się po lewej stronie kolumny.
         // Prawy margines pozostaje szeroki, aby mieściły się
         // również ceny wielocyfrowe.
-        val cropLeft = (headerBox.left + 25)
+        val cropLeft = (headerBox.left + 10)
             .coerceAtLeast(0)
 
         val cropRight = (headerBox.right + 80)
