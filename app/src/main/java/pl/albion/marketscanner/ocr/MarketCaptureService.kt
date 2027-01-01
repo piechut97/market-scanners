@@ -681,7 +681,6 @@ class MarketCaptureService : Service() {
         fullResult: Text,
         fullText: String
     ) {
-
         val header = fullResult.textBlocks
             .flatMap { it.lines }
             .firstOrNull {
@@ -692,23 +691,15 @@ class MarketCaptureService : Service() {
         val headerBox = header?.boundingBox
 
         if (headerBox == null) {
-
-            setStatus(
-                "Lista rynku | nie znaleziono nagłówka cen"
-            )
-
+            setStatus("Lista rynku | nie znaleziono nagłówka cen")
             saveOcrResult(
                 text = fullText,
                 geometry = serializeGeometry(fullResult),
                 bitmap = bitmap
             )
-
             finishFrame(bitmap)
             return
         }
-
-        // Przyciski Buy służą jako punkty odniesienia
-        // dla pionowego położenia kolejnych wierszy.
 
         val rowAnchors = fullResult.textBlocks
             .flatMap { it.lines }
@@ -720,7 +711,6 @@ class MarketCaptureService : Service() {
             .mapNotNull { it.boundingBox }
             .sortedBy { it.centerY() }
             .fold(mutableListOf<android.graphics.Rect>()) { result, box ->
-
                 if (
                     result.isEmpty() ||
                     kotlin.math.abs(
@@ -729,73 +719,51 @@ class MarketCaptureService : Service() {
                 ) {
                     result.add(android.graphics.Rect(box))
                 }
-
                 result
             }
 
         if (rowAnchors.isEmpty()) {
-
-            setStatus(
-                "Lista rynku | nie znaleziono wierszy Buy"
-            )
-
+            setStatus("Lista rynku | nie znaleziono wierszy Buy")
             saveOcrResult(
                 text = fullText,
                 geometry = serializeGeometry(fullResult),
                 bitmap = bitmap
             )
-
             finishFrame(bitmap)
             return
         }
 
-        // Wycinek obejmuje cyfry ceny, ale pomija ikonę srebra
-        // znajdującą się po lewej stronie kolumny.
-        // Prawy margines pozostaje szeroki, aby mieściły się
-        // również ceny wielocyfrowe.
-        val cropLeft = (headerBox.left + 10)
-            .coerceAtLeast(0)
-
-        val cropRight = (headerBox.right + 80)
-            .coerceAtMost(bitmap.width)
+        // Wycinek zaczyna się nieco przed tekstem ceny, aby nie ucinać
+        // lewej krawędzi cyfry. Prawy margines obejmuje całe wartości.
+        val cropLeft = (headerBox.left + 10).coerceAtLeast(0)
+        val cropRight = (headerBox.right + 80).coerceAtMost(bitmap.width)
 
         if (cropRight <= cropLeft) {
-
             saveOcrResult(
                 text = fullText,
                 geometry = serializeGeometry(fullResult),
                 bitmap = bitmap
             )
-
             finishFrame(bitmap)
             return
         }
 
         var combinedGeometry = serializeGeometry(fullResult)
-
         val additionalTexts = mutableListOf<String>()
 
         setStatus(
-            "Lista rynku | osobny OCR cen | wiersze: ${rowAnchors.size}"
+            "Lista rynku | diagnostyka dwóch przebiegów OCR | " +
+                "wiersze: " + rowAnchors.size
         )
 
-        // OCR wykonujemy sekwencyjnie.
-        // Dzięki temu nie uruchamiamy kilku dużych obrazów jednocześnie.
-
         fun processRow(index: Int) {
-
-            // Wszystkie wiersze zostały przetworzone.
             if (index >= rowAnchors.size) {
-
                 val combinedText = buildString {
-
                     append(fullText)
-
-                    additionalTexts.forEach {
-
-                        if (it.isNotBlank()) {
+                    additionalTexts.forEach { line ->
+                        if (line.isNotBlank()) {
                             append("\n")
-                            append(it)
+                            append(line)
                         }
                     }
                 }
@@ -807,18 +775,14 @@ class MarketCaptureService : Service() {
                 )
 
                 setStatus(
-                    "Lista rynku | zakończono OCR cen | " +
-                        "wiersze: ${rowAnchors.size}"
+                    "Lista rynku | zakończono dwa przebiegi OCR | " +
+                        "wiersze: " + rowAnchors.size
                 )
-
                 finishFrame(bitmap)
                 return
             }
 
-            val anchor = rowAnchors[index]
-            val centerY = anchor.centerY()
-
-            // Każdy wycinek obejmuje tylko jeden wiersz.
+            val centerY = rowAnchors[index].centerY()
             val cropRect = android.graphics.Rect(
                 cropLeft,
                 (centerY - 55).coerceAtLeast(0),
@@ -826,19 +790,18 @@ class MarketCaptureService : Service() {
                 (centerY + 55).coerceAtMost(bitmap.height)
             )
 
-            if (
-                cropRect.width() < 30 ||
-                cropRect.height() < 20
-            ) {
+            if (cropRect.width() < 30 || cropRect.height() < 20) {
+                additionalTexts.add(
+                    "WIERSZ " + (index + 1) + ": pominięty — zbyt mały wycinek"
+                )
                 processRow(index + 1)
                 return
             }
 
-            var originalCrop: Bitmap? = null
-            var scaledCrop: Bitmap? = null
+            var enlargedCrop: Bitmap? = null
+            var contrastCrop: Bitmap? = null
 
             try {
-
                 val sourceCrop = Bitmap.createBitmap(
                     bitmap,
                     cropRect.left,
@@ -847,104 +810,181 @@ class MarketCaptureService : Service() {
                     cropRect.height()
                 )
 
-                originalCrop = sourceCrop
-
-                val enlargedCrop = Bitmap.createScaledBitmap(
+                enlargedCrop = Bitmap.createScaledBitmap(
                     sourceCrop,
                     (sourceCrop.width * marketPriceCropScale).toInt(),
                     (sourceCrop.height * marketPriceCropScale).toInt(),
                     true
                 )
 
-                scaledCrop = enlargedCrop
-
                 if (sourceCrop !== enlargedCrop) {
                     sourceCrop.recycle()
-                    originalCrop = null
                 }
 
+                contrastCrop = createHighContrastBitmap(enlargedCrop!!)
+
                 setStatus(
-                    "OCR ceny | wiersz ${index + 1}/${rowAnchors.size}"
+                    "OCR ceny | wiersz " + (index + 1) + "/" +
+                        rowAnchors.size + " | przebieg standardowy"
                 )
 
                 recognizer.process(
-                    InputImage.fromBitmap(enlargedCrop, 0)
+                    InputImage.fromBitmap(enlargedCrop!!, 0)
                 )
-                    .addOnSuccessListener { cropResult ->
-
-                        val cropText = cropResult.text.trim()
+                    .addOnSuccessListener { result ->
+                        val cropText = result.text.trim()
+                        additionalTexts.add(
+                            "WIERSZ " + (index + 1) + " STANDARD: " +
+                                if (cropText.isBlank()) "(brak odczytu)" else cropText
+                        )
 
                         if (cropText.isNotBlank()) {
-
-                            additionalTexts.add(
-                                "WIERSZ ${index + 1}: $cropText"
-                            )
-
-                            // Przeliczamy geometrię powiększonego
-                            // wycinka na współrzędne całego ekranu.
-
-                            val cropGeometry = serializeGeometry(
-                                result = cropResult,
+                            val geometry = serializeGeometry(
+                                result = result,
                                 offsetX = cropRect.left,
                                 offsetY = cropRect.top,
                                 scale = marketPriceCropScale
                             )
-
                             combinedGeometry = mergeOcrGeometries(
                                 primaryJson = combinedGeometry,
-                                additionalJson = cropGeometry
+                                additionalJson = geometry
                             )
                         }
                     }
                     .addOnFailureListener { error ->
-
-                        setStatus(
-                            "OCR ceny wiersza ${index + 1}: ${error.message}"
+                        additionalTexts.add(
+                            "WIERSZ " + (index + 1) + " STANDARD BLAD: " +
+                                (error.message ?: "nieznany błąd")
                         )
                     }
                     .addOnCompleteListener {
+                        setStatus(
+                            "OCR ceny | wiersz " + (index + 1) + "/" +
+                                rowAnchors.size + " | przebieg kontrastowy"
+                        )
 
-                        scaledCrop?.let {
-                            if (!it.isRecycled) {
-                                it.recycle()
+                        val contrastBitmap = contrastCrop
+                        if (contrastBitmap == null || contrastBitmap.isRecycled) {
+                            additionalTexts.add(
+                                "WIERSZ " + (index + 1) +
+                                    " KONTRAST BLAD: brak obrazu"
+                            )
+                            enlargedCrop?.let {
+                                if (!it.isRecycled) it.recycle()
                             }
+                            processRow(index + 1)
+                            return@addOnCompleteListener
                         }
 
-                        originalCrop?.let {
-                            if (!it.isRecycled) {
-                                it.recycle()
+                        recognizer.process(
+                            InputImage.fromBitmap(contrastBitmap, 0)
+                        )
+                            .addOnSuccessListener { result ->
+                                val cropText = result.text.trim()
+                                additionalTexts.add(
+                                    "WIERSZ " + (index + 1) + " KONTRAST: " +
+                                        if (cropText.isBlank()) "(brak odczytu)" else cropText
+                                )
+
+                                if (cropText.isNotBlank()) {
+                                    val geometry = serializeGeometry(
+                                        result = result,
+                                        offsetX = cropRect.left,
+                                        offsetY = cropRect.top,
+                                        scale = marketPriceCropScale
+                                    )
+                                    combinedGeometry = mergeOcrGeometries(
+                                        primaryJson = combinedGeometry,
+                                        additionalJson = geometry
+                                    )
+                                }
                             }
-                        }
-
-                        // Dopiero po zakończeniu bieżącego OCR
-                        // przechodzimy do następnego wiersza.
-
-                        processRow(index + 1)
+                            .addOnFailureListener { error ->
+                                additionalTexts.add(
+                                    "WIERSZ " + (index + 1) + " KONTRAST BLAD: " +
+                                        (error.message ?: "nieznany błąd")
+                                )
+                            }
+                            .addOnCompleteListener {
+                                contrastCrop?.let {
+                                    if (!it.isRecycled) it.recycle()
+                                }
+                                enlargedCrop?.let {
+                                    if (!it.isRecycled) it.recycle()
+                                }
+                                processRow(index + 1)
+                            }
                     }
-
             } catch (e: Exception) {
-
-                scaledCrop?.let {
-                    if (!it.isRecycled) {
-                        it.recycle()
-                    }
+                contrastCrop?.let {
+                    if (!it.isRecycled) it.recycle()
                 }
-
-                originalCrop?.let {
-                    if (!it.isRecycled) {
-                        it.recycle()
-                    }
+                enlargedCrop?.let {
+                    if (!it.isRecycled) it.recycle()
                 }
-
-                setStatus(
-                    "Błąd wycinania wiersza ${index + 1}: ${e.message}"
+                additionalTexts.add(
+                    "WIERSZ " + (index + 1) + " BLAD: " +
+                        (e.message ?: "nieznany błąd")
                 )
-
                 processRow(index + 1)
             }
         }
 
         processRow(0)
+    }
+
+    /**
+     * Tworzy drugi wariant wycinka: skala szarości i mocniejszy kontrast.
+     * Oryginalny obraz pozostaje bez zmian.
+     */
+    private fun createHighContrastBitmap(source: Bitmap): Bitmap {
+        val result = Bitmap.createBitmap(
+            source.width,
+            source.height,
+            Bitmap.Config.ARGB_8888
+        )
+
+        val pixels = IntArray(source.width * source.height)
+        source.getPixels(
+            pixels,
+            0,
+            source.width,
+            0,
+            0,
+            source.width,
+            source.height
+        )
+
+        for (i in pixels.indices) {
+            val pixel = pixels[i]
+            val luminance = (
+                0.299 * Color.red(pixel) +
+                    0.587 * Color.green(pixel) +
+                    0.114 * Color.blue(pixel)
+                ).toInt()
+
+            val contrasted = (
+                (luminance - 128) * 1.8 + 128
+                ).toInt().coerceIn(0, 255)
+
+            pixels[i] = Color.rgb(
+                contrasted,
+                contrasted,
+                contrasted
+            )
+        }
+
+        result.setPixels(
+            pixels,
+            0,
+            source.width,
+            0,
+            0,
+            source.width,
+            source.height
+        )
+
+        return result
     }
 
     // =========================================================
