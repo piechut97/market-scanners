@@ -1,4 +1,3 @@
-
 package pl.albion.marketscanner.parser
 
 import org.json.JSONArray
@@ -387,16 +386,141 @@ object MarketOcrParser {
      * tokenów do kolumny ceny. Dzięki temu nie połączy ceny
      * z ilością z sąsiedniej kolumny.
      */
+    /**
+     * Usuwa nakładające się odczyty tej samej pozycji z OCR
+     * pełnego ekranu i dodatkowego wycinka ceny, nawet gdy
+     * jeden z odczytów ma błędną lub niepełną cyfrę.
+     *
+     * Porównuje położenie i nakładanie ramek, a nie samą
+     * wartość liczbową. Nie usuwa sąsiadujących fragmentów
+     * jednej liczby ani ofert w różnych wierszach.
+     */
+    /**
+     * Usuwa podwójne odczyty tej samej ceny z OCR pełnego ekranu
+     * i dodatkowego wycinka ceny.
+     *
+     * Wymaga jednocześnie bliskiego położenia w pionie, silnego
+     * nakładania ramek oraz zgodności liczby. Dopuszcza też
+     * przypadek, gdy jeden odczyt zgubił maksymalnie dwie cyfry
+     * z początku liczby, np. ",449,997" i "1,449,997".
+     *
+     * Nie scala różnych pełnych cen tylko dlatego, że leżą
+     * w podobnym miejscu.
+     */
+    private fun deduplicateOverlappingNumericTokens(
+        tokens: List<Line>,
+        maxVerticalDistance: Float = 0.012f,
+        minOverlapRatio: Float = 0.60f
+    ): List<Line> {
+
+        val result = mutableListOf<Line>()
+
+        val sorted = tokens
+            .mapNotNull { line ->
+                val number = extractNumber(line.text)
+                if (number != null) {
+                    line to number
+                } else {
+                    null
+                }
+            }
+            .sortedWith(
+                compareBy<Pair<Line, NumberHit>> { it.first.box.centerY }
+                    .thenBy { it.first.box.left }
+            )
+
+        for ((candidate, candidateNumber) in sorted) {
+
+            val candidateDigits = candidateNumber.value.toString()
+
+            val duplicateIndex = result.indexOfLast { existing ->
+
+                val existingNumber = extractNumber(existing.text)
+                    ?: return@indexOfLast false
+
+                val existingDigits = existingNumber.value.toString()
+
+                val sameNumber = existingDigits == candidateDigits
+
+                val partialNumber = (
+                    min(existingDigits.length, candidateDigits.length) >= 5 &&
+                    kotlin.math.abs(existingDigits.length - candidateDigits.length) in 1..2 &&
+                    (
+                        existingDigits.endsWith(candidateDigits) ||
+                        candidateDigits.endsWith(existingDigits)
+                    )
+                )
+
+                if (!sameNumber && !partialNumber) {
+                    return@indexOfLast false
+                }
+
+                val verticalDistance = abs(
+                    existing.box.centerY - candidate.box.centerY
+                )
+
+                val overlapWidth = (
+                    min(existing.box.right, candidate.box.right) -
+                    max(existing.box.left, candidate.box.left)
+                ).coerceAtLeast(0f)
+
+                val existingWidth =
+                    existing.box.right - existing.box.left
+
+                val candidateWidth =
+                    candidate.box.right - candidate.box.left
+
+                val smallerWidth = min(existingWidth, candidateWidth)
+
+                val overlapRatio = if (smallerWidth > 0f) {
+                    overlapWidth / smallerWidth
+                } else {
+                    0f
+                }
+
+                verticalDistance <= maxVerticalDistance &&
+                    overlapRatio >= minOverlapRatio
+            }
+
+            if (duplicateIndex == -1) {
+                result += candidate
+            } else {
+                val existing = result[duplicateIndex]
+                val existingDigits =
+                    extractNumber(existing.text)?.value?.toString().orEmpty()
+
+                val existingArea =
+                    (existing.box.right - existing.box.left) *
+                    (existing.box.bottom - existing.box.top)
+
+                val candidateArea =
+                    (candidate.box.right - candidate.box.left) *
+                    (candidate.box.bottom - candidate.box.top)
+
+                // Najpierw zachowujemy pełniejszy odczyt liczby.
+                // Przy tej samej liczbie cyfr wybieramy większą ramkę.
+                if (
+                    candidateDigits.length > existingDigits.length ||
+                    (
+                        candidateDigits.length == existingDigits.length &&
+                        candidateArea > existingArea
+                    )
+                ) {
+                    result[duplicateIndex] = candidate
+                }
+            }
+        }
+
+        return result.sortedBy { it.box.centerY }
+    }
+
     private fun mergeAdjacentNumericTokens(
         tokens: List<Line>,
         maxVerticalDistance: Float = 0.012f,
         maxHorizontalGap: Float = 0.025f
     ): List<Line> {
 
-        val numericTokens = tokens
-            .filter {
-                extractNumber(it.text) != null
-            }
+        val numericTokens = deduplicateOverlappingNumericTokens(tokens)
             .sortedWith(
                 compareBy<Line> {
                     it.box.centerY
@@ -844,7 +968,7 @@ object MarketOcrParser {
             .trim()
 
         val regex = Regex(
-            """[OQDSIl|#]?\s*(\d[\d ,.]*\d|\d)"""
+            """[OQDSIl|#]?\s(\d[\d ,.]\d|\d)"""
         )
 
         val match = regex.find(normalized) ?: return null
