@@ -754,10 +754,42 @@ val nameLines = dataLines.filter {
                     token.box.right - token.box.left
                 )
 
+                val existingText = existing.text.trim()
+                val tokenText = token.text.trim()
+
+                // Dodatkowy przypadek: ML Kit potrafi zwrócić ten sam pojedynczy
+                // znak dwa razy z lekko przesuniętymi ramkami. Wtedy ramki mogą
+                // nachodzić na siebie tylko częściowo (np. cena 7 odczytana jako 77).
+                // Warunek dotyczy wyłącznie identycznych pojedynczych cyfr i wymaga
+                // mocnego pokrycia w pionie oraz rzeczywistego pokrycia w poziomie.
+                val sameSingleDigit =
+                    existingText.length == 1 &&
+                    tokenText.length == 1 &&
+                    existingText == tokenText &&
+                    existingText[0].isDigit()
+
+                val maxWidth = maxOf(
+                    existing.box.right - existing.box.left,
+                    token.box.right - token.box.left
+                )
+
+                val shiftedDuplicateDigit =
+                    sameSingleDigit &&
+                    minHeight > 0f &&
+                    maxWidth > 0f &&
+                    verticalOverlap / minHeight >= 0.80f &&
+                    horizontalOverlap > 0f &&
+                    abs(existing.box.centerX - token.box.centerX) <= maxWidth.times(0.85f)
+
                 minHeight > 0f &&
                     minWidth > 0f &&
-                    verticalOverlap / minHeight >= 0.65f &&
-                    horizontalOverlap / minWidth >= 0.65f
+                    (
+                        (
+                            verticalOverlap / minHeight >= 0.65f &&
+                            horizontalOverlap / minWidth >= 0.65f
+                        ) ||
+                        shiftedDuplicateDigit
+                    )
             }
 
             if (duplicateIndex >= 0) {
@@ -885,7 +917,7 @@ val nameLines = dataLines.filter {
             .trim()
 
         val regex = Regex(
-            """[OQDSIl|#]?\s*(\d[\d ,.]*\d|\d)"""
+            """[OQDSIl|#]?\s{0,}(\d[\d ,.]{0,}\d|\d)"""
         )
 
         val match = regex.find(normalized) ?: return null
@@ -963,4 +995,5 @@ val nameLines = dataLines.filter {
             value.startsWith("market history")
     }
 }
+
 
