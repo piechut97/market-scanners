@@ -25,14 +25,35 @@ class MarketScanner(context: Context) {
     private val itemCatalog = MarketItemCatalog(appContext, http)
     private val ocrStore = OcrCaptureStore(appContext)
 
-    private val baseItems = listOf(
-        "T4_POTION_HEAL", "T5_POTION_HEAL", "T6_POTION_HEAL",
-        "T4_POTION_ENERGY", "T5_POTION_ENERGY", "T6_POTION_ENERGY",
-        "T4_MEAL_OMELETTE", "T5_MEAL_OMELETTE", "T6_MEAL_OMELETTE",
-        "T4_MEAL_PORK_PIE", "T5_MEAL_PORK_PIE", "T6_MEAL_PORK_PIE",
-        "T4_BAG", "T5_BAG", "T6_BAG",
-        "T4_CAPE", "T5_CAPE", "T6_CAPE"
-    )
+    /**
+     * Stała lista do skanowania AODP:
+     * - surowce i materiały przetworzone T4-T8,
+     * - podstawowe towary z poprzedniej wersji.
+     *
+     * Celowo bez enchantmentów (@1..@4), ponieważ OCR jeszcze ich nie rozpoznaje.
+     */
+    private val baseItems = buildList {
+        val materialTypes = listOf(
+            "HIDE", "ORE", "ROCK", "WOOD", "FIBER",
+            "LEATHER", "METALBAR", "STONEBLOCK", "PLANKS", "CLOTH"
+        )
+        for (tier in 4..8) {
+            materialTypes.forEach { material ->
+                add("T${tier}_${material}")
+            }
+        }
+
+        addAll(
+            listOf(
+                "T4_POTION_HEAL", "T5_POTION_HEAL", "T6_POTION_HEAL",
+                "T4_POTION_ENERGY", "T5_POTION_ENERGY", "T6_POTION_ENERGY",
+                "T4_MEAL_OMELETTE", "T5_MEAL_OMELETTE", "T6_MEAL_OMELETTE",
+                "T4_MEAL_PORK_PIE", "T5_MEAL_PORK_PIE", "T6_MEAL_PORK_PIE",
+                "T4_BAG", "T5_BAG", "T6_BAG",
+                "T4_CAPE", "T5_CAPE", "T6_CAPE"
+            )
+        )
+    }
     private val cities = listOf("Bridgewatch", "Martlock")
     private val maxAgeMinutes = 120L
     private val saleMultiplierWithoutPremium = 0.92

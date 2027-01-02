@@ -281,10 +281,9 @@ private fun AlbionApp(
                     onStopOcr
                 )
 
-                1 -> InfoScreen(
+                1 -> FlipsScreen(
                     Modifier.padding(padding),
-                    "Flipy",
-                    "Wykrywanie różnic między ceną natychmiastowego zakupu i sprzedaży. Wyniki pojawią się po pierwszym poprawnym skanowaniu danych AODP."
+                    refresh
                 )
 
                 2 -> InfoScreen(
@@ -306,6 +305,199 @@ private fun AlbionApp(
 
                 else -> SettingsScreen(Modifier.padding(padding))
             }
+        }
+    }
+}
+
+@Composable
+private fun FlipsScreen(
+    modifier: Modifier,
+    refreshKey: Int
+) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var result by remember { mutableStateOf<MarketScanner.ScanResult?>(null) }
+    var loading by remember { mutableStateOf(false) }
+    var error by remember { mutableStateOf<String?>(null) }
+    var lastUpdated by remember { mutableStateOf<Long?>(null) }
+
+    fun runScan() {
+        if (loading) return
+        scope.launch {
+            loading = true
+            error = null
+            try {
+                val scanResult = withContext(Dispatchers.IO) {
+                    val names = OcrCaptureStore(context).use { it.getDistinctMarketItemNames() }
+                    MarketScanner(context).scan(names)
+                }
+                result = scanResult
+                lastUpdated = System.currentTimeMillis()
+                context.getSharedPreferences("scanner", 0).edit()
+                    .putString("last_status", scanResult.message)
+                    .putLong("last_scan", lastUpdated ?: System.currentTimeMillis())
+                    .putInt("opportunity_count", scanResult.opportunities.size)
+                    .putString(
+                        "best_opportunity",
+                        scanResult.opportunities.firstOrNull()?.let {
+                            "${it.item} | ${it.from} → ${it.to} | koszt ${it.buyPrice} s | sprzedaż ${it.sellPrice} s | netto ~${it.net} s/szt. | ROI ${(it.roi * 100).toInt()}%"
+                        } ?: "Brak okazji spełniających filtry"
+                    ).apply()
+            } catch (e: Exception) {
+                error = e.message ?: "Nieznany błąd skanowania"
+            } finally {
+                loading = false
+            }
+        }
+    }
+
+    LaunchedEffect(refreshKey) {
+        runScan()
+    }
+
+    fun silver(value: Long?): String =
+        value?.let { "%,d s".format(Locale.US, it).replace(',', ' ') } ?: "—"
+
+    Column(
+        modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Row(
+            Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(Modifier.weight(1f)) {
+                Text("Flipy BW ↔ ML", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+                Text("Bridgewatch ⇄ Martlock · Europe", style = MaterialTheme.typography.bodySmall)
+            }
+            Button(onClick = { runScan() }, enabled = !loading) {
+                if (loading) {
+                    CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
+                } else {
+                    Icon(Icons.Default.Refresh, contentDescription = null)
+                }
+                Spacer(Modifier.width(6.dp))
+                Text(if (loading) "Skanuję" else "Skanuj")
+            }
+        }
+
+        Card {
+            Column(
+                Modifier.fillMaxWidth().padding(14.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Text("Zasada wyceny", fontWeight = FontWeight.Bold)
+                Text("Zakup: najniższa Sell Order w mieście źródłowym. Sprzedaż: najwyższa Buy Order w mieście docelowym.")
+                Text("AODP jest źródłem bazowym. OCR zastępuje osobną cenę Sell lub Buy tylko wtedy, gdy jest nowszy albo AODP nie ma tej ceny.")
+                Text("Prowizja sprzedaży: 8% · minimalny ROI: 10% · minimalny zysk netto: 10 000 s/szt.")
+                Text("Dane starsze niż 2 godziny nie są używane do okazji.", style = MaterialTheme.typography.bodySmall)
+            }
+        }
+
+        error?.let {
+            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer)) {
+                Text("Błąd skanowania: $it", Modifier.padding(14.dp), color = MaterialTheme.colorScheme.onErrorContainer)
+            }
+        }
+
+        result?.let { data ->
+            Card {
+                Column(
+                    Modifier.fillMaxWidth().padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(5.dp)
+                ) {
+                    Text("Status danych", fontWeight = FontWeight.Bold)
+                    Text(data.message, style = MaterialTheme.typography.bodySmall)
+                    Text("Sprawdzone kombinacje przedmiot/miasto: ${data.checked}")
+                    Text("Rekordy z co najmniej jedną świeżą ceną: ${data.freshQuotes}")
+                    Text("Dopasowane nazwy OCR: ${data.matchedOcrNames}")
+                    lastUpdated?.let {
+                        Text(
+                            "Odświeżono: " + SimpleDateFormat("dd.MM HH:mm:ss", Locale.getDefault()).format(Date(it)),
+                            style = MaterialTheme.typography.labelSmall
+                        )
+                    }
+                }
+            }
+
+            Text(
+                "Najlepsze okazje (${data.opportunities.size})",
+                style = MaterialTheme.typography.titleLarge,
+                fontWeight = FontWeight.Bold
+            )
+
+            if (data.opportunities.isEmpty()) {
+                Card {
+                    Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                        Text("Brak okazji spełniających obecne filtry.", fontWeight = FontWeight.SemiBold)
+                        Text("To nie oznacza, że skanowanie nie działa. Możliwe, że różnica cen jest za mała, dane są nieświeże albo brakuje ceny po jednej ze stron.")
+                    }
+                }
+            } else {
+                data.opportunities.forEachIndexed { index, opportunity ->
+                    Card {
+                        Column(
+                            Modifier.fillMaxWidth().padding(14.dp),
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Row(
+                                Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Text("${index + 1}. ${opportunity.item}", fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                                Text("ROI ${(opportunity.roi * 100).toInt()}%", color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                            }
+                            Text("${opportunity.from} → ${opportunity.to}", color = MaterialTheme.colorScheme.secondary)
+                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                Text("Zakup", style = MaterialTheme.typography.bodySmall)
+                                Text(silver(opportunity.buyPrice), fontWeight = FontWeight.SemiBold)
+                            }
+                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                Text("Sprzedaż (Buy Order)", style = MaterialTheme.typography.bodySmall)
+                                Text(silver(opportunity.sellPrice), fontWeight = FontWeight.SemiBold)
+                            }
+                            HorizontalDivider()
+                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                Text("Zysk netto / szt.", fontWeight = FontWeight.Bold)
+                                Text(silver(opportunity.net), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                            }
+                            Text("Najstarsza z użytych cen: ${opportunity.ageMinutes} min", style = MaterialTheme.typography.labelSmall)
+                        }
+                    }
+                }
+            }
+
+            Text("Podgląd cen AODP + OCR", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+            Text("Widok diagnostyczny cen w obu miastach. Nie pokazuje ani nie wykorzystuje ilości ofert.", style = MaterialTheme.typography.bodySmall)
+            data.quotes.sortedBy { it.item }.forEach { quote ->
+                Card {
+                    Column(Modifier.fillMaxWidth().padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(quote.item, fontWeight = FontWeight.SemiBold)
+                        Text(quote.city, color = MaterialTheme.colorScheme.secondary, style = MaterialTheme.typography.labelSmall)
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                            Text("Sell min")
+                            Text(silver(quote.sellPrice))
+                        }
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                            Text("Buy max")
+                            Text(silver(quote.buyPrice))
+                        }
+                        Text(
+                            "Świeżość: Sell ${quote.sellAgeMinutes?.let { "$it min" } ?: "brak daty"} · Buy ${quote.buyAgeMinutes?.let { "$it min" } ?: "brak daty"}",
+                            style = MaterialTheme.typography.labelSmall
+                        )
+                    }
+                }
+            }
+        } ?: if (loading) {
+            LinearProgressIndicator(Modifier.fillMaxWidth())
+        } else {
+            Text("Uruchamiam pierwszy skan…")
         }
     }
 }
