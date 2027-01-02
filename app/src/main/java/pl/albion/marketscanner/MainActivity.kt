@@ -1377,7 +1377,7 @@ private fun HomeScreen(
                 Spacer(Modifier.height(6.dp))
 
                 Text(
-                    "Automatyczne sprawdzanie co około 30 minut. Android może opóźniać zadania w celu oszczędzania baterii."
+                    "Automatyczne sprawdzanie co 5 minut, gdy aplikacja jest aktywna. W tle Android sprawdza rynek co najmniej co 15 minut, ale może opóźniać zadania w celu oszczędzania baterii."
                 )
 
                 Spacer(Modifier.height(14.dp))
@@ -1635,7 +1635,7 @@ private fun SettingsScreen(modifier: Modifier) {
 
         SettingRow(
             "Praca w tle",
-            "Tryb oszczędny · co około 30 min",
+            "Aktywna aplikacja: co 5 min · tło: co najmniej co 15 min",
             "Harmonogram WorkManager jest orientacyjny i zależny od systemu Android."
         )
 
