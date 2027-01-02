@@ -22,12 +22,13 @@ class MarketItemCatalog(context: Context, private val http: OkHttpClient) {
         val ambiguousNames: List<String>,
         val unmatchedNames: List<String>,
         val displayNamesById: Map<String, String>,
+        val itemIdsByName: Map<String, String>,
         val catalogAvailable: Boolean
     )
 
     fun resolve(ocrNames: List<String>): Resolution {
         val content = loadCatalog() ?: return Resolution(
-            emptyList(), emptyList(), emptyList(), ocrNames.distinct(), emptyMap(), false
+            emptyList(), emptyList(), emptyList(), ocrNames.distinct(), emptyMap(), emptyMap(), false
         )
 
         val namesToIds = mutableMapOf<String, MutableSet<String>>()
@@ -39,7 +40,7 @@ class MarketItemCatalog(context: Context, private val http: OkHttpClient) {
             val displayName = match.groupValues[2].trim()
             if (itemId.isBlank() || itemId.contains("@") || displayName.isBlank()) return@forEach
 
-            val key = normalize(displayName)
+            val key = normalizeName(displayName)
             if (key.isBlank()) return@forEach
             displayNamesById[itemId] = displayName
             namesToIds.getOrPut(key) { linkedSetOf() }.add(itemId)
@@ -49,13 +50,18 @@ class MarketItemCatalog(context: Context, private val http: OkHttpClient) {
         val ambiguous = mutableListOf<String>()
         val unmatched = mutableListOf<String>()
         val ids = linkedSetOf<String>()
+        val itemIdsByName = mutableMapOf<String, String>()
 
-        ocrNames.distinctBy { normalize(it) }.forEach { raw ->
-            val key = normalize(raw)
+        ocrNames.distinctBy { normalizeName(it) }.forEach { raw ->
+            val key = normalizeName(raw)
             if (key.isBlank()) return@forEach
             val candidates = namesToIds[key].orEmpty()
             when (candidates.size) {
-                1 -> { matched += raw; ids += candidates.first() }
+                1 -> {
+                    matched += raw
+                    ids += candidates.first()
+                    itemIdsByName[key] = candidates.first()
+                }
                 0 -> unmatched += raw
                 else -> ambiguous += raw
             }
@@ -67,6 +73,7 @@ class MarketItemCatalog(context: Context, private val http: OkHttpClient) {
             ambiguousNames = ambiguous,
             unmatchedNames = unmatched,
             displayNamesById = displayNamesById,
+            itemIdsByName = itemIdsByName,
             catalogAvailable = displayNamesById.isNotEmpty()
         )
     }
@@ -97,7 +104,7 @@ class MarketItemCatalog(context: Context, private val http: OkHttpClient) {
         if (catalogFile.exists()) catalogFile.readText(Charsets.UTF_8) else null
     }.getOrNull()
 
-    private fun normalize(value: String): String {
+    fun normalizeName(value: String): String {
         val apostropheNormalized = value
             .replace('’', '\'')
             .replace('‘', '\'')
