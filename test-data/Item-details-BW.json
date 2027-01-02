@@ -1,84 +1,99 @@
 {
-  "id": 4049,
-  "capturedAt": 1798905425097,
+  "id": 4051,
+  "capturedAt": 1798915201038,
   "source": "android_mediaprojection",
-  "rawText": "Caerleontraderr\n12001200\n1201120\nTier 1\nAction:\nAmount:\nPrice:\nTransfer:\nBuy from Market\nScraps of Hide\nUse the filters below to compare different versions of the\nsame item. Click on the restore button to switch back to the\noriginal selection.\nTotal: 3\nSell\nEnchantment\nBuy\nUpgrade to\nMarket tax!\nSearch...\nSel Order\nCategory\nBuy Order\n3-97 % below average\nO Transfer completed purchases directly\nto inventory\nToo much tax?\nNormal\nPremium and pay 50% less\nTier\nBuy\nGet\nh\nSell Orders\nPrice\nO3\nO3\nO3\n4\nEnc..\nMarket History\nit 42,107\n0\n24 h\nO4 weeks\n4\nAmount\n2\n10\n18h\nO7 days\nQuality\n12 h\n14 m\n24 hours\nBUy Orders\nPrice\nBuy\n6h\nAmount\n936\n3034\n9990\nAverage Price: 147\n2d\nBridgewatch Market\n15:57\n99\n(\nTier 1\nAction:\nAmount:\nPrice:\nTransfer:\nScraps of Hide\nUse the filters below to compare different versions of the\nsame item. Click on the restore button to switch back to the\noriginal selection.\nSell\nBuy\nEnchantment 0\nSell Order\nOBuy Order\nt3-97 % below average\nNormal\nTransfer completed purchases directly\nto inventory\nSell Orders\nPrice\n3\n3\n3\nO3\nMarket History\n42,107 T\n24h\nAmount\n22\n3\n2\n10\n3\n18\nBuy Orders\nPrice\n2\nAmount\n936\n3034\n9990\n(",
+  "rawText": "Caerleontrader\n12001200\n1201120\nTier 4\nAction:\nAmount:\nPrice:\nTransfer:\nAdept's Bag\nBuy from Market\nUse the filters below to compare different versions of the\nsame item. Click on the restore button to switch back to the\noriginal selection.\nSell\nBuy\nSelI Order\nOBuy Order\nSearch..\nUpgrade to\nMarket tax!\nBags\nEnchantment 0\nTotal: t 4,750\n4.7501% above average\nToo much tax?\nO Transfer completed purchases directly\nto inventory\nNormal\nPremium and pay 5 0% less\nTier 4\nBuy\nGet\nh\nSell Orders\nPrice\nEnc..\nO4,750\nO5,000\nOA5,000\nO5,000\n5,454\n5,000\n5,000\nMarket History\n43,369\n24h\nAmount\n1\n1\n18 h\nO4weeks O7 days\n5,000\n14.1 m\nQuality\n12 h\n24 hours\nBUy Orders\nPrice\n# 3,041\n3,038\n3,008\n# 3,007\n3,006\n2,867\nBuy\n6h\nAmount\n204\n197\n1\n140\nAverage Price: 4,727\n2d\nBridgewatch Market\nO109\n18:39\nTier 4\n44\nAction:\nAmount:\nAdept's Bag\nTransfer:\nUse the filters below to compare different versions of the\nsame item. Click on the restore button to switch back to the\noriginal selection.\nSell\nBuy\nEnchantment 0\nSell Order\nBuy Order\nPrice: 4,750 1 % above average\nNormal\nTransfer completed purchases directly\nto inventory\nSell Orders\nPrice\n4,750\n5.000\n5.000\nO 5,000\nO5,000\n3.36q\n5,000\nMarket History\n5.454\n24h\nAmount\n44\n9\n1\n1\n1\n18h\n12 h\nBuy Orders\nPrice\n3,041\n3,03 8\n# 3,008\n3,007\n3,006\n2,867\nAmount\n204\n197\n19\n140\n19\n(",
   "numericCandidates": [
     "12001200",
     "1201120",
-    "97",
-    "50",
-    "42,107",
-    "24",
-    "10",
+    "4,750",
+    "4.7501",
+    "5 0",
+    "750",
+    "000",
+    "5,454",
+    "5,000",
+    "43,369",
+    "18",
+    "14.1",
     "12",
-    "14",
-    "936",
-    "3034",
-    "9990",
-    "147",
-    "15",
-    "57",
-    "99",
-    "22",
-    "18"
+    "24",
+    "3,041",
+    "3,038",
+    "3,008",
+    "3,007",
+    "3,006",
+    "2,867",
+    "204",
+    "197",
+    "140",
+    "4,727",
+    "09",
+    "39",
+    "44",
+    "4,750 1",
+    "5.000",
+    "3.3",
+    "5.454",
+    "3,03 8",
+    "19"
   ],
   "screenWidth": 2856,
   "screenHeight": 1280,
   "ocrGeometry": {
     "coordinateSystem": "source_bitmap_pixels",
-    "blockCount": 38,
-    "lineCount": 42,
-    "elementCount": 80,
+    "blockCount": 49,
+    "lineCount": 53,
+    "elementCount": 95,
     "emptyTextCount": 0,
     "missingBoxCount": 0,
     "blocks": [
       {
         "index": 0,
-        "text": "Tier 1",
+        "text": "Tier 4",
         "box": {
-          "left": 650.6667,
-          "top": 404,
-          "right": 698,
-          "bottom": 427.3333,
-          "width": 47.333313,
-          "height": 23.333313
+          "left": 642.6667,
+          "top": 408,
+          "right": 702,
+          "bottom": 428.6667,
+          "width": 59.333313,
+          "height": 20.666687
         },
         "lines": [
           {
             "index": 0,
-            "text": "Tier 1",
+            "text": "Tier 4",
             "box": {
-              "left": 650.6667,
-              "top": 404,
-              "right": 698,
-              "bottom": 427.3333,
-              "width": 47.333313,
-              "height": 23.333313
+              "left": 642.6667,
+              "top": 408,
+              "right": 702,
+              "bottom": 428.6667,
+              "width": 59.333313,
+              "height": 20.666687
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Tier",
                 "box": {
-                  "left": 650.6667,
-                  "top": 404,
+                  "left": 642.6667,
+                  "top": 408,
                   "right": 685.3333,
-                  "bottom": 427.3333,
-                  "width": 34.666626,
-                  "height": 23.333313
+                  "bottom": 428.6667,
+                  "width": 42.666626,
+                  "height": 20.666687
                 }
               },
               {
                 "index": 1,
-                "text": "1",
+                "text": "4",
                 "box": {
                   "left": 691.3333,
-                  "top": 404,
-                  "right": 698,
-                  "bottom": 427.3333,
-                  "width": 6.666687,
-                  "height": 23.333313
+                  "top": 408,
+                  "right": 702,
+                  "bottom": 428.6667,
+                  "width": 10.666687,
+                  "height": 20.666687
                 }
               }
             ]
@@ -87,6 +102,46 @@
       },
       {
         "index": 1,
+        "text": "44",
+        "box": {
+          "left": 722,
+          "top": 354.66666,
+          "right": 738.6667,
+          "bottom": 362.66666,
+          "width": 16.666687,
+          "height": 8
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "44",
+            "box": {
+              "left": 722,
+              "top": 354.66666,
+              "right": 738.6667,
+              "bottom": 362.66666,
+              "width": 16.666687,
+              "height": 8
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "44",
+                "box": {
+                  "left": 722,
+                  "top": 354.66666,
+                  "right": 738.6667,
+                  "bottom": 362.66666,
+                  "width": 16.666687,
+                  "height": 8
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
         "text": "Action:",
         "box": {
           "left": 681.3333,
@@ -126,15 +181,15 @@
         ]
       },
       {
-        "index": 2,
+        "index": 3,
         "text": "Amount:",
         "box": {
           "left": 662.6667,
           "top": 715.3334,
           "right": 759.3333,
-          "bottom": 732,
+          "bottom": 731.3334,
           "width": 96.666626,
-          "height": 16.666626
+          "height": 16
         },
         "lines": [
           {
@@ -144,9 +199,9 @@
               "left": 662.6667,
               "top": 715.3334,
               "right": 759.3333,
-              "bottom": 732,
+              "bottom": 731.3334,
               "width": 96.666626,
-              "height": 16.666626
+              "height": 16
             },
             "elements": [
               {
@@ -156,9 +211,9 @@
                   "left": 662.6667,
                   "top": 715.3334,
                   "right": 759.3333,
-                  "bottom": 732,
+                  "bottom": 731.3334,
                   "width": 96.666626,
-                  "height": 16.666626
+                  "height": 16
                 }
               }
             ]
@@ -166,45 +221,71 @@
         ]
       },
       {
-        "index": 3,
-        "text": "Price:\nTransfer:",
+        "index": 4,
+        "text": "Adept's Bag",
         "box": {
-          "left": 660,
-          "top": 767.3334,
-          "right": 760,
-          "bottom": 838,
-          "width": 100,
-          "height": 70.666626
+          "left": 789.3333,
+          "top": 268.66666,
+          "right": 993.3333,
+          "bottom": 304.66666,
+          "width": 204,
+          "height": 36
         },
         "lines": [
           {
             "index": 0,
-            "text": "Price:",
+            "text": "Adept's Bag",
             "box": {
-              "left": 698,
-              "top": 767.3334,
-              "right": 759.3333,
-              "bottom": 789.3333,
-              "width": 61.333313,
-              "height": 21.999939
+              "left": 789.3333,
+              "top": 268.66666,
+              "right": 993.3333,
+              "bottom": 304.66666,
+              "width": 204,
+              "height": 36
             },
             "elements": [
               {
                 "index": 0,
-                "text": "Price:",
+                "text": "Adept's",
                 "box": {
-                  "left": 698,
-                  "top": 767.3334,
-                  "right": 759.3333,
-                  "bottom": 789.3333,
-                  "width": 61.333313,
-                  "height": 21.999939
+                  "left": 789.3333,
+                  "top": 268.66666,
+                  "right": 918,
+                  "bottom": 304.66666,
+                  "width": 128.66669,
+                  "height": 36
+                }
+              },
+              {
+                "index": 1,
+                "text": "Bag",
+                "box": {
+                  "left": 929.3333,
+                  "top": 268.66666,
+                  "right": 993.3333,
+                  "bottom": 304.66666,
+                  "width": 64,
+                  "height": 36
                 }
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "text": "Transfer:",
+        "box": {
+          "left": 660.6667,
+          "top": 819.3333,
+          "right": 760,
+          "bottom": 836.6667,
+          "width": 99.33331,
+          "height": 17.333374
+        },
+        "lines": [
           {
-            "index": 1,
+            "index": 0,
             "text": "Transfer:",
             "box": {
               "left": 660.6667,
@@ -232,79 +313,15 @@
         ]
       },
       {
-        "index": 4,
-        "text": "Scraps of Hide",
+        "index": 6,
+        "text": "Use the filters below to compare different versions of the",
         "box": {
           "left": 790,
-          "top": 264.66666,
-          "right": 1040,
-          "bottom": 306.66666,
-          "width": 250,
-          "height": 42
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "Scraps of Hide",
-            "box": {
-              "left": 790,
-              "top": 264.66666,
-              "right": 1040,
-              "bottom": 306.66666,
-              "width": 250,
-              "height": 42
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "Scraps",
-                "box": {
-                  "left": 790,
-                  "top": 268,
-                  "right": 904.6667,
-                  "bottom": 306.66666,
-                  "width": 114.66669,
-                  "height": 38.666656
-                }
-              },
-              {
-                "index": 1,
-                "text": "of",
-                "box": {
-                  "left": 914,
-                  "top": 266.66666,
-                  "right": 951.3333,
-                  "bottom": 302.66666,
-                  "width": 37.333313,
-                  "height": 36
-                }
-              },
-              {
-                "index": 2,
-                "text": "Hide",
-                "box": {
-                  "left": 961.3333,
-                  "top": 264.66666,
-                  "right": 1040,
-                  "bottom": 302,
-                  "width": 78.66669,
-                  "height": 37.333344
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 5,
-        "text": "Use the filters below to compare different versions of the\nsame item. Click on the restore button to switch back to the\noriginal selection.",
-        "box": {
-          "left": 789.3333,
-          "top": 308,
-          "right": 1254,
-          "bottom": 381.33334,
-          "width": 464.6667,
-          "height": 73.33334
+          "top": 311.33334,
+          "right": 1230.6666,
+          "bottom": 328,
+          "width": 440.66663,
+          "height": 16.666656
         },
         "lines": [
           {
@@ -312,11 +329,11 @@
             "text": "Use the filters below to compare different versions of the",
             "box": {
               "left": 790,
-              "top": 310.66666,
+              "top": 311.33334,
               "right": 1230.6666,
-              "bottom": 327.33334,
+              "bottom": 328,
               "width": 440.66663,
-              "height": 16.666687
+              "height": 16.666656
             },
             "elements": [
               {
@@ -324,11 +341,11 @@
                 "text": "Use",
                 "box": {
                   "left": 790,
-                  "top": 310.66666,
-                  "right": 817.3333,
-                  "bottom": 327.33334,
-                  "width": 27.333313,
-                  "height": 16.666687
+                  "top": 311.33334,
+                  "right": 816.6667,
+                  "bottom": 328,
+                  "width": 26.666687,
+                  "height": 16.666656
                 }
               },
               {
@@ -336,11 +353,11 @@
                 "text": "the",
                 "box": {
                   "left": 822,
-                  "top": 310.66666,
+                  "top": 311.33334,
                   "right": 846,
-                  "bottom": 327.33334,
+                  "bottom": 328,
                   "width": 24,
-                  "height": 16.666687
+                  "height": 16.666656
                 }
               },
               {
@@ -348,11 +365,11 @@
                 "text": "filters",
                 "box": {
                   "left": 850.6667,
-                  "top": 310.66666,
-                  "right": 894,
-                  "bottom": 327.33334,
-                  "width": 43.333313,
-                  "height": 16.666687
+                  "top": 311.33334,
+                  "right": 894.6667,
+                  "bottom": 328,
+                  "width": 44,
+                  "height": 16.666656
                 }
               },
               {
@@ -360,11 +377,11 @@
                 "text": "below",
                 "box": {
                   "left": 899.3333,
-                  "top": 310.66666,
+                  "top": 311.33334,
                   "right": 947.3333,
-                  "bottom": 327.33334,
+                  "bottom": 328,
                   "width": 48,
-                  "height": 16.666687
+                  "height": 16.666656
                 }
               },
               {
@@ -372,11 +389,11 @@
                 "text": "to",
                 "box": {
                   "left": 952.6667,
-                  "top": 310.66666,
+                  "top": 311.33334,
                   "right": 967.3333,
-                  "bottom": 327.33334,
+                  "bottom": 328,
                   "width": 14.666626,
-                  "height": 16.666687
+                  "height": 16.666656
                 }
               },
               {
@@ -384,11 +401,11 @@
                 "text": "compare",
                 "box": {
                   "left": 972,
-                  "top": 310.66666,
+                  "top": 311.33334,
                   "right": 1042.6666,
-                  "bottom": 327.33334,
+                  "bottom": 328,
                   "width": 70.666626,
-                  "height": 16.666687
+                  "height": 16.666656
                 }
               },
               {
@@ -396,11 +413,11 @@
                 "text": "different",
                 "box": {
                   "left": 1047.3334,
-                  "top": 310.66666,
+                  "top": 311.33334,
                   "right": 1113.3334,
-                  "bottom": 327.33334,
+                  "bottom": 328,
                   "width": 66,
-                  "height": 16.666687
+                  "height": 16.666656
                 }
               },
               {
@@ -408,11 +425,11 @@
                 "text": "versions",
                 "box": {
                   "left": 1117.3334,
-                  "top": 310.66666,
+                  "top": 311.33334,
                   "right": 1182,
-                  "bottom": 327.33334,
+                  "bottom": 328,
                   "width": 64.666626,
-                  "height": 16.666687
+                  "height": 16.666656
                 }
               },
               {
@@ -420,29 +437,43 @@
                 "text": "of",
                 "box": {
                   "left": 1186.6666,
-                  "top": 310.66666,
+                  "top": 311.33334,
                   "right": 1202.6666,
-                  "bottom": 327.33334,
+                  "bottom": 328,
                   "width": 16,
-                  "height": 16.666687
+                  "height": 16.666656
                 }
               },
               {
                 "index": 9,
                 "text": "the",
                 "box": {
-                  "left": 1206,
-                  "top": 310.66666,
+                  "left": 1206.6666,
+                  "top": 311.33334,
                   "right": 1230.6666,
-                  "bottom": 327.33334,
-                  "width": 24.666626,
-                  "height": 16.666687
+                  "bottom": 328,
+                  "width": 24,
+                  "height": 16.666656
                 }
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "text": "same item. Click on the restore button to switch back to the\noriginal selection.",
+        "box": {
+          "left": 789.3333,
+          "top": 335.33334,
+          "right": 1254,
+          "bottom": 382,
+          "width": 464.6667,
+          "height": 46.666656
+        },
+        "lines": [
           {
-            "index": 1,
+            "index": 0,
             "text": "same item. Click on the restore button to switch back to the",
             "box": {
               "left": 790.6667,
@@ -495,9 +526,9 @@
                 "box": {
                   "left": 923.3333,
                   "top": 338.66666,
-                  "right": 942,
+                  "right": 942.6667,
                   "bottom": 352,
-                  "width": 18.666687,
+                  "width": 19.333374,
                   "height": 13.3333435
                 }
               },
@@ -577,11 +608,11 @@
                 "index": 10,
                 "text": "to",
                 "box": {
-                  "left": 1211.3334,
+                  "left": 1210.6666,
                   "top": 338.66666,
                   "right": 1225.3334,
                   "bottom": 352,
-                  "width": 14,
+                  "width": 14.666748,
                   "height": 13.3333435
                 }
               },
@@ -600,15 +631,15 @@
             ]
           },
           {
-            "index": 2,
+            "index": 1,
             "text": "original selection.",
             "box": {
               "left": 789.3333,
               "top": 363.33334,
               "right": 928.6667,
-              "bottom": 381.33334,
+              "bottom": 382,
               "width": 139.33337,
-              "height": 18
+              "height": 18.666656
             },
             "elements": [
               {
@@ -618,9 +649,9 @@
                   "left": 789.3333,
                   "top": 364,
                   "right": 850,
-                  "bottom": 381.33334,
+                  "bottom": 382,
                   "width": 60.666687,
-                  "height": 17.333344
+                  "height": 18
                 }
               },
               {
@@ -630,9 +661,9 @@
                   "left": 857.3333,
                   "top": 363.33334,
                   "right": 928.6667,
-                  "bottom": 380.66666,
+                  "bottom": 381.33334,
                   "width": 71.333374,
-                  "height": 17.333313
+                  "height": 18
                 }
               }
             ]
@@ -640,7 +671,7 @@
         ]
       },
       {
-        "index": 6,
+        "index": 8,
         "text": "Sell",
         "box": {
           "left": 839.3333,
@@ -680,15 +711,15 @@
         ]
       },
       {
-        "index": 7,
+        "index": 9,
         "text": "Buy",
         "box": {
           "left": 840,
           "top": 540,
           "right": 880.6667,
-          "bottom": 560,
+          "bottom": 560.6666,
           "width": 40.666687,
-          "height": 20
+          "height": 20.666626
         },
         "lines": [
           {
@@ -698,9 +729,9 @@
               "left": 840,
               "top": 540,
               "right": 880.6667,
-              "bottom": 560,
+              "bottom": 560.6666,
               "width": 40.666687,
-              "height": 20
+              "height": 20.666626
             },
             "elements": [
               {
@@ -710,9 +741,9 @@
                   "left": 840,
                   "top": 540,
                   "right": 880.6667,
-                  "bottom": 560,
+                  "bottom": 560.6666,
                   "width": 40.666687,
-                  "height": 20
+                  "height": 20.666626
                 }
               }
             ]
@@ -720,51 +751,51 @@
         ]
       },
       {
-        "index": 8,
+        "index": 10,
         "text": "Enchantment 0",
         "box": {
-          "left": 896.6667,
+          "left": 895.3333,
           "top": 405.3333,
-          "right": 1032,
-          "bottom": 425.3333,
-          "width": 135.33331,
-          "height": 20
+          "right": 1034.6666,
+          "bottom": 428,
+          "width": 139.33331,
+          "height": 22.666687
         },
         "lines": [
           {
             "index": 0,
             "text": "Enchantment 0",
             "box": {
-              "left": 896.6667,
+              "left": 895.3333,
               "top": 405.3333,
-              "right": 1032,
-              "bottom": 425.3333,
-              "width": 135.33331,
-              "height": 20
+              "right": 1034.6666,
+              "bottom": 428,
+              "width": 139.33331,
+              "height": 22.666687
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Enchantment",
                 "box": {
-                  "left": 896.6667,
+                  "left": 895.3333,
                   "top": 405.3333,
-                  "right": 1014.6667,
-                  "bottom": 425.3333,
-                  "width": 118,
-                  "height": 20
+                  "right": 1020.6667,
+                  "bottom": 428,
+                  "width": 125.333374,
+                  "height": 22.666687
                 }
               },
               {
                 "index": 1,
                 "text": "0",
                 "box": {
-                  "left": 1026,
+                  "left": 1028,
                   "top": 405.3333,
-                  "right": 1032,
-                  "bottom": 425.3333,
-                  "width": 6,
-                  "height": 20
+                  "right": 1034.6666,
+                  "bottom": 428,
+                  "width": 6.666626,
+                  "height": 22.666687
                 }
               }
             ]
@@ -772,15 +803,15 @@
         ]
       },
       {
-        "index": 9,
+        "index": 11,
         "text": "Sell Order",
         "box": {
           "left": 838.6667,
-          "top": 579.3334,
+          "top": 578.6666,
           "right": 948.6667,
           "bottom": 600.6666,
           "width": 110,
-          "height": 21.333252
+          "height": 22
         },
         "lines": [
           {
@@ -788,11 +819,11 @@
             "text": "Sell Order",
             "box": {
               "left": 838.6667,
-              "top": 579.3334,
+              "top": 578.6666,
               "right": 948.6667,
               "bottom": 600.6666,
               "width": 110,
-              "height": 21.333252
+              "height": 22
             },
             "elements": [
               {
@@ -800,11 +831,11 @@
                 "text": "Sell",
                 "box": {
                   "left": 838.6667,
-                  "top": 579.3334,
+                  "top": 578.6666,
                   "right": 876.6667,
                   "bottom": 599.3334,
                   "width": 38,
-                  "height": 20
+                  "height": 20.666748
                 }
               },
               {
@@ -814,137 +845,9 @@
                   "left": 883.3333,
                   "top": 580,
                   "right": 948.6667,
-                  "bottom": 600,
+                  "bottom": 600.6666,
                   "width": 65.333374,
-                  "height": 20
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 10,
-        "text": "OBuy Order",
-        "box": {
-          "left": 806.6667,
-          "top": 620.6666,
-          "right": 952,
-          "bottom": 643.3334,
-          "width": 145.33331,
-          "height": 22.666748
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "OBuy Order",
-            "box": {
-              "left": 806.6667,
-              "top": 620.6666,
-              "right": 952,
-              "bottom": 643.3334,
-              "width": 145.33331,
-              "height": 22.666748
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "OBuy",
-                "box": {
-                  "left": 806.6667,
-                  "top": 620.6666,
-                  "right": 884.6667,
-                  "bottom": 643.3334,
-                  "width": 78,
-                  "height": 22.666748
-                }
-              },
-              {
-                "index": 1,
-                "text": "Order",
-                "box": {
-                  "left": 899.3333,
-                  "top": 620.6666,
-                  "right": 952,
-                  "bottom": 643.3334,
-                  "width": 52.666687,
-                  "height": 22.666748
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 11,
-        "text": "t3-97 % below average",
-        "box": {
-          "left": 787.3333,
-          "top": 768,
-          "right": 1068,
-          "bottom": 790.6667,
-          "width": 280.6667,
-          "height": 22.666687
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "t3-97 % below average",
-            "box": {
-              "left": 787.3333,
-              "top": 768,
-              "right": 1068,
-              "bottom": 790.6667,
-              "width": 280.6667,
-              "height": 22.666687
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "t3-97",
-                "box": {
-                  "left": 787.3333,
-                  "top": 768,
-                  "right": 888,
-                  "bottom": 790.6667,
-                  "width": 100.66669,
-                  "height": 22.666687
-                }
-              },
-              {
-                "index": 1,
-                "text": "%",
-                "box": {
-                  "left": 896,
-                  "top": 768,
-                  "right": 909.3333,
-                  "bottom": 790.6667,
-                  "width": 13.333313,
-                  "height": 22.666687
-                }
-              },
-              {
-                "index": 2,
-                "text": "below",
-                "box": {
-                  "left": 915.3333,
-                  "top": 768,
-                  "right": 979.3333,
-                  "bottom": 790.6667,
-                  "width": 64,
-                  "height": 22.666687
-                }
-              },
-              {
-                "index": 3,
-                "text": "average",
-                "box": {
-                  "left": 984.6667,
-                  "top": 768,
-                  "right": 1068,
-                  "bottom": 790.6667,
-                  "width": 83.33331,
-                  "height": 22.666687
+                  "height": 20.666626
                 }
               }
             ]
@@ -953,38 +856,50 @@
       },
       {
         "index": 12,
-        "text": "Normal",
+        "text": "Buy Order",
         "box": {
-          "left": 1128.6666,
-          "top": 408,
-          "right": 1197.3334,
-          "bottom": 423.3333,
-          "width": 68.66675,
-          "height": 15.333313
+          "left": 850,
+          "top": 621.3334,
+          "right": 951.3333,
+          "bottom": 644.6666,
+          "width": 101.33331,
+          "height": 23.333252
         },
         "lines": [
           {
             "index": 0,
-            "text": "Normal",
+            "text": "Buy Order",
             "box": {
-              "left": 1128.6666,
-              "top": 408,
-              "right": 1197.3334,
-              "bottom": 423.3333,
-              "width": 68.66675,
-              "height": 15.333313
+              "left": 850,
+              "top": 621.3334,
+              "right": 951.3333,
+              "bottom": 644.6666,
+              "width": 101.33331,
+              "height": 23.333252
             },
             "elements": [
               {
                 "index": 0,
-                "text": "Normal",
+                "text": "Buy",
                 "box": {
-                  "left": 1128.6666,
-                  "top": 408,
-                  "right": 1197.3334,
-                  "bottom": 423.3333,
-                  "width": 68.66675,
-                  "height": 15.333313
+                  "left": 850,
+                  "top": 621.3334,
+                  "right": 887.3333,
+                  "bottom": 644.6666,
+                  "width": 37.333313,
+                  "height": 23.333252
+                }
+              },
+              {
+                "index": 1,
+                "text": "Order",
+                "box": {
+                  "left": 902.6667,
+                  "top": 621.3334,
+                  "right": 951.3333,
+                  "bottom": 644.6666,
+                  "width": 48.666626,
+                  "height": 23.333252
                 }
               }
             ]
@@ -993,73 +908,97 @@
       },
       {
         "index": 13,
-        "text": "Transfer completed purchases directly",
+        "text": "Price: 4,750 1 % above average",
         "box": {
-          "left": 849.3333,
-          "top": 816.6667,
-          "right": 1275.3334,
-          "bottom": 842,
-          "width": 426.00006,
+          "left": 706.6667,
+          "top": 768,
+          "right": 1113.3334,
+          "bottom": 793.3333,
+          "width": 406.6667,
           "height": 25.333313
         },
         "lines": [
           {
             "index": 0,
-            "text": "Transfer completed purchases directly",
+            "text": "Price: 4,750 1 % above average",
             "box": {
-              "left": 849.3333,
-              "top": 816.6667,
-              "right": 1275.3334,
-              "bottom": 842,
-              "width": 426.00006,
+              "left": 706.6667,
+              "top": 768,
+              "right": 1113.3334,
+              "bottom": 793.3333,
+              "width": 406.6667,
               "height": 25.333313
             },
             "elements": [
               {
                 "index": 0,
-                "text": "Transfer",
+                "text": "Price:",
                 "box": {
-                  "left": 849.3333,
-                  "top": 816.6667,
-                  "right": 938,
-                  "bottom": 842,
-                  "width": 88.66669,
+                  "left": 706.6667,
+                  "top": 768,
+                  "right": 766,
+                  "bottom": 793.3333,
+                  "width": 59.333313,
                   "height": 25.333313
                 }
               },
               {
                 "index": 1,
-                "text": "completed",
+                "text": "4,750",
                 "box": {
-                  "left": 942.6667,
-                  "top": 816.6667,
-                  "right": 1066,
-                  "bottom": 842,
-                  "width": 123.33331,
+                  "left": 824,
+                  "top": 768,
+                  "right": 888,
+                  "bottom": 793.3333,
+                  "width": 64,
                   "height": 25.333313
                 }
               },
               {
                 "index": 2,
-                "text": "purchases",
+                "text": "1",
                 "box": {
-                  "left": 1066.6666,
-                  "top": 816.6667,
-                  "right": 1182,
-                  "bottom": 842,
-                  "width": 115.333374,
+                  "left": 921.3333,
+                  "top": 768,
+                  "right": 928.6667,
+                  "bottom": 793.3333,
+                  "width": 7.333374,
                   "height": 25.333313
                 }
               },
               {
                 "index": 3,
-                "text": "directly",
+                "text": "%",
                 "box": {
-                  "left": 1188.6666,
-                  "top": 816.6667,
-                  "right": 1275.3334,
-                  "bottom": 842,
-                  "width": 86.66675,
+                  "left": 930,
+                  "top": 768,
+                  "right": 944,
+                  "bottom": 793.3333,
+                  "width": 14,
+                  "height": 25.333313
+                }
+              },
+              {
+                "index": 4,
+                "text": "above",
+                "box": {
+                  "left": 950.6667,
+                  "top": 768,
+                  "right": 1018,
+                  "bottom": 793.3333,
+                  "width": 67.33331,
+                  "height": 25.333313
+                }
+              },
+              {
+                "index": 5,
+                "text": "average",
+                "box": {
+                  "left": 1024.6666,
+                  "top": 768,
+                  "right": 1113.3334,
+                  "bottom": 793.3333,
+                  "width": 88.66675,
                   "height": 25.333313
                 }
               }
@@ -1069,26 +1008,128 @@
       },
       {
         "index": 14,
-        "text": "to inventory",
+        "text": "Normal",
         "box": {
-          "left": 839.3333,
-          "top": 845.3333,
-          "right": 975.3333,
-          "bottom": 868,
-          "width": 136,
-          "height": 22.666687
+          "left": 1128.6666,
+          "top": 408,
+          "right": 1198,
+          "bottom": 423.3333,
+          "width": 69.333374,
+          "height": 15.333313
         },
         "lines": [
           {
             "index": 0,
+            "text": "Normal",
+            "box": {
+              "left": 1128.6666,
+              "top": 408,
+              "right": 1198,
+              "bottom": 423.3333,
+              "width": 69.333374,
+              "height": 15.333313
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "Normal",
+                "box": {
+                  "left": 1128.6666,
+                  "top": 408,
+                  "right": 1198,
+                  "bottom": 423.3333,
+                  "width": 69.333374,
+                  "height": 15.333313
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "text": "Transfer completed purchases directly\nto inventory",
+        "box": {
+          "left": 839.3333,
+          "top": 815.3333,
+          "right": 1274,
+          "bottom": 869.3333,
+          "width": 434.6667,
+          "height": 54
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "Transfer completed purchases directly",
+            "box": {
+              "left": 845.3333,
+              "top": 818,
+              "right": 1274.6666,
+              "bottom": 844,
+              "width": 429.3333,
+              "height": 26
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "Transfer",
+                "box": {
+                  "left": 845.3333,
+                  "top": 818,
+                  "right": 935.3333,
+                  "bottom": 844,
+                  "width": 90,
+                  "height": 26
+                }
+              },
+              {
+                "index": 1,
+                "text": "completed",
+                "box": {
+                  "left": 944,
+                  "top": 818,
+                  "right": 1062,
+                  "bottom": 844,
+                  "width": 118,
+                  "height": 26
+                }
+              },
+              {
+                "index": 2,
+                "text": "purchases",
+                "box": {
+                  "left": 1066.6666,
+                  "top": 818,
+                  "right": 1182,
+                  "bottom": 844,
+                  "width": 115.333374,
+                  "height": 26
+                }
+              },
+              {
+                "index": 3,
+                "text": "directly",
+                "box": {
+                  "left": 1188.6666,
+                  "top": 818,
+                  "right": 1274.6666,
+                  "bottom": 844,
+                  "width": 86,
+                  "height": 26
+                }
+              }
+            ]
+          },
+          {
+            "index": 1,
             "text": "to inventory",
             "box": {
               "left": 839.3333,
-              "top": 845.3333,
+              "top": 844.6667,
               "right": 975.3333,
               "bottom": 868,
               "width": 136,
-              "height": 22.666687
+              "height": 23.333313
             },
             "elements": [
               {
@@ -1108,11 +1149,11 @@
                 "text": "inventory",
                 "box": {
                   "left": 868,
-                  "top": 845.3333,
+                  "top": 844.6667,
                   "right": 975.3333,
                   "bottom": 867.3333,
                   "width": 107.33331,
-                  "height": 22
+                  "height": 22.666626
                 }
               }
             ]
@@ -1120,38 +1161,38 @@
         ]
       },
       {
-        "index": 15,
+        "index": 16,
         "text": "Sell Orders",
         "box": {
-          "left": 1456,
+          "left": 1456.6666,
           "top": 286,
           "right": 1598,
-          "bottom": 310.66666,
-          "width": 142,
-          "height": 24.666656
+          "bottom": 311.33334,
+          "width": 141.33337,
+          "height": 25.333344
         },
         "lines": [
           {
             "index": 0,
             "text": "Sell Orders",
             "box": {
-              "left": 1456,
+              "left": 1456.6666,
               "top": 286,
               "right": 1598,
-              "bottom": 310.66666,
-              "width": 142,
-              "height": 24.666656
+              "bottom": 311.33334,
+              "width": 141.33337,
+              "height": 25.333344
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Sell",
                 "box": {
-                  "left": 1456,
+                  "left": 1456.6666,
                   "top": 286,
                   "right": 1500.6666,
                   "bottom": 309.33334,
-                  "width": 44.666626,
+                  "width": 44,
                   "height": 23.333344
                 }
               },
@@ -1172,7 +1213,7 @@
         ]
       },
       {
-        "index": 16,
+        "index": 17,
         "text": "Price",
         "box": {
           "left": 1457.3334,
@@ -1212,79 +1253,39 @@
         ]
       },
       {
-        "index": 17,
-        "text": "3",
-        "box": {
-          "left": 1524,
-          "top": 370.66666,
-          "right": 1529.3334,
-          "bottom": 384.66666,
-          "width": 5.333374,
-          "height": 14
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "3",
-            "box": {
-              "left": 1524,
-              "top": 370.66666,
-              "right": 1529.3334,
-              "bottom": 384.66666,
-              "width": 5.333374,
-              "height": 14
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "3",
-                "box": {
-                  "left": 1524,
-                  "top": 370.66666,
-                  "right": 1529.3334,
-                  "bottom": 384.66666,
-                  "width": 5.333374,
-                  "height": 14
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "index": 18,
-        "text": "3",
+        "text": "4,750",
         "box": {
           "left": 1523.3334,
-          "top": 412.6667,
-          "right": 1532,
-          "bottom": 427.3333,
-          "width": 8.666626,
-          "height": 14.666626
+          "top": 368,
+          "right": 1574,
+          "bottom": 386.66666,
+          "width": 50.666626,
+          "height": 18.666656
         },
         "lines": [
           {
             "index": 0,
-            "text": "3",
+            "text": "4,750",
             "box": {
               "left": 1523.3334,
-              "top": 412.6667,
-              "right": 1532,
-              "bottom": 427.3333,
-              "width": 8.666626,
-              "height": 14.666626
+              "top": 368,
+              "right": 1574,
+              "bottom": 386.66666,
+              "width": 50.666626,
+              "height": 18.666656
             },
             "elements": [
               {
                 "index": 0,
-                "text": "3",
+                "text": "4,750",
                 "box": {
                   "left": 1523.3334,
-                  "top": 412.6667,
-                  "right": 1532,
-                  "bottom": 427.3333,
-                  "width": 8.666626,
-                  "height": 14.666626
+                  "top": 368,
+                  "right": 1574,
+                  "bottom": 386.66666,
+                  "width": 50.666626,
+                  "height": 18.666656
                 }
               }
             ]
@@ -1293,37 +1294,63 @@
       },
       {
         "index": 19,
-        "text": "3",
+        "text": "5.000\n5.000",
         "box": {
-          "left": 1523.3334,
-          "top": 454.6667,
-          "right": 1532,
+          "left": 1524,
+          "top": 412.6667,
+          "right": 1576,
           "bottom": 469.3333,
-          "width": 8.666626,
-          "height": 14.666626
+          "width": 52,
+          "height": 56.666626
         },
         "lines": [
           {
             "index": 0,
-            "text": "3",
+            "text": "5.000",
             "box": {
-              "left": 1523.3334,
-              "top": 454.6667,
-              "right": 1532,
-              "bottom": 469.3333,
-              "width": 8.666626,
+              "left": 1524,
+              "top": 412.6667,
+              "right": 1576,
+              "bottom": 427.3333,
+              "width": 52,
               "height": 14.666626
             },
             "elements": [
               {
                 "index": 0,
-                "text": "3",
+                "text": "5.000",
                 "box": {
-                  "left": 1523.3334,
+                  "left": 1524,
+                  "top": 412.6667,
+                  "right": 1576,
+                  "bottom": 427.3333,
+                  "width": 52,
+                  "height": 14.666626
+                }
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "5.000",
+            "box": {
+              "left": 1524,
+              "top": 454.6667,
+              "right": 1576,
+              "bottom": 469.3333,
+              "width": 52,
+              "height": 14.666626
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "5.000",
+                "box": {
+                  "left": 1524,
                   "top": 454.6667,
-                  "right": 1532,
+                  "right": 1576,
                   "bottom": 469.3333,
-                  "width": 8.666626,
+                  "width": 52,
                   "height": 14.666626
                 }
               }
@@ -1333,38 +1360,76 @@
       },
       {
         "index": 20,
-        "text": "O3",
+        "text": "O 5,000\nO5,000",
         "box": {
-          "left": 1458.6666,
-          "top": 492.6667,
-          "right": 1529.3334,
-          "bottom": 515.3333,
-          "width": 70.66675,
-          "height": 22.666626
+          "left": 1457.3334,
+          "top": 490.6667,
+          "right": 1576.6666,
+          "bottom": 556,
+          "width": 119.33325,
+          "height": 65.33331
         },
         "lines": [
           {
             "index": 0,
-            "text": "O3",
+            "text": "O 5,000",
             "box": {
-              "left": 1458.6666,
-              "top": 492.6667,
-              "right": 1529.3334,
-              "bottom": 515.3333,
-              "width": 70.66675,
-              "height": 22.666626
+              "left": 1458,
+              "top": 490.6667,
+              "right": 1576.6666,
+              "bottom": 514.6667,
+              "width": 118.666626,
+              "height": 24
             },
             "elements": [
               {
                 "index": 0,
-                "text": "O3",
+                "text": "O",
                 "box": {
-                  "left": 1458.6666,
+                  "left": 1458,
+                  "top": 491.3333,
+                  "right": 1489.3334,
+                  "bottom": 512,
+                  "width": 31.333374,
+                  "height": 20.666687
+                }
+              },
+              {
+                "index": 1,
+                "text": "5,000",
+                "box": {
+                  "left": 1527.3334,
                   "top": 492.6667,
-                  "right": 1529.3334,
-                  "bottom": 515.3333,
-                  "width": 70.66675,
-                  "height": 22.666626
+                  "right": 1576.6666,
+                  "bottom": 514.6667,
+                  "width": 49.333252,
+                  "height": 22
+                }
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "O5,000",
+            "box": {
+              "left": 1458,
+              "top": 532,
+              "right": 1574,
+              "bottom": 555.3334,
+              "width": 116,
+              "height": 23.333374
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "O5,000",
+                "box": {
+                  "left": 1458,
+                  "top": 532,
+                  "right": 1574,
+                  "bottom": 555.3334,
+                  "width": 116,
+                  "height": 23.333374
                 }
               }
             ]
@@ -1373,50 +1438,38 @@
       },
       {
         "index": 21,
-        "text": "Market History",
+        "text": "3.36q",
         "box": {
-          "left": 1457.3334,
-          "top": 637.3334,
-          "right": 1650.6666,
-          "bottom": 668,
-          "width": 193.33325,
-          "height": 30.666626
+          "left": 1488,
+          "top": 802.6667,
+          "right": 1520.6666,
+          "bottom": 812,
+          "width": 32.666626,
+          "height": 9.333313
         },
         "lines": [
           {
             "index": 0,
-            "text": "Market History",
+            "text": "3.36q",
             "box": {
-              "left": 1457.3334,
-              "top": 637.3334,
-              "right": 1650.6666,
-              "bottom": 668,
-              "width": 193.33325,
-              "height": 30.666626
+              "left": 1488,
+              "top": 802.6667,
+              "right": 1520.6666,
+              "bottom": 812,
+              "width": 32.666626,
+              "height": 9.333313
             },
             "elements": [
               {
                 "index": 0,
-                "text": "Market",
+                "text": "3.36q",
                 "box": {
-                  "left": 1457.3334,
-                  "top": 637.3334,
-                  "right": 1550.6666,
-                  "bottom": 666.6666,
-                  "width": 93.33325,
-                  "height": 29.333252
-                }
-              },
-              {
-                "index": 1,
-                "text": "History",
-                "box": {
-                  "left": 1558.6666,
-                  "top": 638.6666,
-                  "right": 1650.6666,
-                  "bottom": 668,
-                  "width": 92,
-                  "height": 29.333374
+                  "left": 1488,
+                  "top": 802.6667,
+                  "right": 1520.6666,
+                  "bottom": 812,
+                  "width": 32.666626,
+                  "height": 9.333313
                 }
               }
             ]
@@ -1425,50 +1478,38 @@
       },
       {
         "index": 22,
-        "text": "42,107 T",
+        "text": "5,000",
         "box": {
-          "left": 1486,
-          "top": 714.6666,
-          "right": 1552,
-          "bottom": 730,
-          "width": 66,
-          "height": 15.333374
+          "left": 1524,
+          "top": 581.3334,
+          "right": 1576,
+          "bottom": 598,
+          "width": 52,
+          "height": 16.666626
         },
         "lines": [
           {
             "index": 0,
-            "text": "42,107 T",
+            "text": "5,000",
             "box": {
-              "left": 1486,
-              "top": 714.6666,
-              "right": 1552,
-              "bottom": 730,
-              "width": 66,
-              "height": 15.333374
+              "left": 1524,
+              "top": 581.3334,
+              "right": 1576,
+              "bottom": 598,
+              "width": 52,
+              "height": 16.666626
             },
             "elements": [
               {
                 "index": 0,
-                "text": "42,107",
+                "text": "5,000",
                 "box": {
-                  "left": 1486,
-                  "top": 714.6666,
-                  "right": 1526.6666,
-                  "bottom": 730,
-                  "width": 40.666626,
-                  "height": 15.333374
-                }
-              },
-              {
-                "index": 1,
-                "text": "T",
-                "box": {
-                  "left": 1532,
-                  "top": 714.6666,
-                  "right": 1552,
-                  "bottom": 730,
-                  "width": 20,
-                  "height": 15.333374
+                  "left": 1524,
+                  "top": 581.3334,
+                  "right": 1576,
+                  "bottom": 598,
+                  "width": 52,
+                  "height": 16.666626
                 }
               }
             ]
@@ -1477,38 +1518,50 @@
       },
       {
         "index": 23,
-        "text": "24h",
+        "text": "Market History",
         "box": {
-          "left": 1549.3334,
-          "top": 860.6667,
-          "right": 1584,
-          "bottom": 874.6667,
-          "width": 34.666626,
-          "height": 14
+          "left": 1456.6666,
+          "top": 636,
+          "right": 1650,
+          "bottom": 667.3334,
+          "width": 193.33337,
+          "height": 31.333374
         },
         "lines": [
           {
             "index": 0,
-            "text": "24h",
+            "text": "Market History",
             "box": {
-              "left": 1549.3334,
-              "top": 860.6667,
-              "right": 1584,
-              "bottom": 874.6667,
-              "width": 34.666626,
-              "height": 14
+              "left": 1456.6666,
+              "top": 636,
+              "right": 1650,
+              "bottom": 667.3334,
+              "width": 193.33337,
+              "height": 31.333374
             },
             "elements": [
               {
                 "index": 0,
-                "text": "24h",
+                "text": "Market",
                 "box": {
-                  "left": 1549.3334,
-                  "top": 860.6667,
-                  "right": 1584,
-                  "bottom": 874.6667,
-                  "width": 34.666626,
-                  "height": 14
+                  "left": 1456.6666,
+                  "top": 636,
+                  "right": 1550.6666,
+                  "bottom": 664.6666,
+                  "width": 94,
+                  "height": 28.666626
+                }
+              },
+              {
+                "index": 1,
+                "text": "History",
+                "box": {
+                  "left": 1558,
+                  "top": 638.6666,
+                  "right": 1650,
+                  "bottom": 667.3334,
+                  "width": 92,
+                  "height": 28.666748
                 }
               }
             ]
@@ -1517,38 +1570,38 @@
       },
       {
         "index": 24,
-        "text": "Amount",
+        "text": "5.454",
         "box": {
-          "left": 1653.3334,
-          "top": 326,
-          "right": 1720,
-          "bottom": 338,
-          "width": 66.666626,
-          "height": 12
+          "left": 1488.6666,
+          "top": 718.6666,
+          "right": 1525.3334,
+          "bottom": 728.6666,
+          "width": 36.666748,
+          "height": 10
         },
         "lines": [
           {
             "index": 0,
-            "text": "Amount",
+            "text": "5.454",
             "box": {
-              "left": 1653.3334,
-              "top": 326,
-              "right": 1720,
-              "bottom": 338,
-              "width": 66.666626,
-              "height": 12
+              "left": 1488.6666,
+              "top": 718.6666,
+              "right": 1525.3334,
+              "bottom": 728.6666,
+              "width": 36.666748,
+              "height": 10
             },
             "elements": [
               {
                 "index": 0,
-                "text": "Amount",
+                "text": "5.454",
                 "box": {
-                  "left": 1653.3334,
-                  "top": 326,
-                  "right": 1720,
-                  "bottom": 338,
-                  "width": 66.666626,
-                  "height": 12
+                  "left": 1488.6666,
+                  "top": 718.6666,
+                  "right": 1525.3334,
+                  "bottom": 728.6666,
+                  "width": 36.666748,
+                  "height": 10
                 }
               }
             ]
@@ -1557,38 +1610,38 @@
       },
       {
         "index": 25,
-        "text": "22",
+        "text": "24h",
         "box": {
-          "left": 1654.6666,
-          "top": 412.6667,
-          "right": 1674.6666,
-          "bottom": 427.3333,
-          "width": 20,
-          "height": 14.666626
+          "left": 1549.3334,
+          "top": 861.3333,
+          "right": 1584,
+          "bottom": 874.6667,
+          "width": 34.666626,
+          "height": 13.333374
         },
         "lines": [
           {
             "index": 0,
-            "text": "22",
+            "text": "24h",
             "box": {
-              "left": 1654.6666,
-              "top": 412.6667,
-              "right": 1674.6666,
-              "bottom": 427.3333,
-              "width": 20,
-              "height": 14.666626
+              "left": 1549.3334,
+              "top": 861.3333,
+              "right": 1584,
+              "bottom": 874.6667,
+              "width": 34.666626,
+              "height": 13.333374
             },
             "elements": [
               {
                 "index": 0,
-                "text": "22",
+                "text": "24h",
                 "box": {
-                  "left": 1654.6666,
-                  "top": 412.6667,
-                  "right": 1674.6666,
-                  "bottom": 427.3333,
-                  "width": 20,
-                  "height": 14.666626
+                  "left": 1549.3334,
+                  "top": 861.3333,
+                  "right": 1584,
+                  "bottom": 874.6667,
+                  "width": 34.666626,
+                  "height": 13.333374
                 }
               }
             ]
@@ -1597,38 +1650,38 @@
       },
       {
         "index": 26,
-        "text": "3",
+        "text": "Amount",
         "box": {
-          "left": 1654,
-          "top": 454.6667,
-          "right": 1662,
-          "bottom": 468,
-          "width": 8,
-          "height": 13.333313
+          "left": 1652.6666,
+          "top": 326,
+          "right": 1720,
+          "bottom": 338,
+          "width": 67.333374,
+          "height": 12
         },
         "lines": [
           {
             "index": 0,
-            "text": "3",
+            "text": "Amount",
             "box": {
-              "left": 1654,
-              "top": 454.6667,
-              "right": 1662,
-              "bottom": 468,
-              "width": 8,
-              "height": 13.333313
+              "left": 1652.6666,
+              "top": 326,
+              "right": 1720,
+              "bottom": 338,
+              "width": 67.333374,
+              "height": 12
             },
             "elements": [
               {
                 "index": 0,
-                "text": "3",
+                "text": "Amount",
                 "box": {
-                  "left": 1654,
-                  "top": 454.6667,
-                  "right": 1662,
-                  "bottom": 468,
-                  "width": 8,
-                  "height": 13.333313
+                  "left": 1652.6666,
+                  "top": 326,
+                  "right": 1720,
+                  "bottom": 338,
+                  "width": 67.333374,
+                  "height": 12
                 }
               }
             ]
@@ -1637,77 +1690,37 @@
       },
       {
         "index": 27,
-        "text": "2",
+        "text": "44",
         "box": {
           "left": 1654,
-          "top": 496.6667,
-          "right": 1662,
-          "bottom": 511.3333,
-          "width": 8,
-          "height": 14.666626
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "2",
-            "box": {
-              "left": 1654,
-              "top": 496.6667,
-              "right": 1662,
-              "bottom": 511.3333,
-              "width": 8,
-              "height": 14.666626
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "2",
-                "box": {
-                  "left": 1654,
-                  "top": 496.6667,
-                  "right": 1662,
-                  "bottom": 511.3333,
-                  "width": 8,
-                  "height": 14.666626
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 28,
-        "text": "10",
-        "box": {
-          "left": 1656,
-          "top": 538.6666,
-          "right": 1676,
-          "bottom": 552.6666,
-          "width": 20,
+          "top": 370.66666,
+          "right": 1673.3334,
+          "bottom": 384.66666,
+          "width": 19.333374,
           "height": 14
         },
         "lines": [
           {
             "index": 0,
-            "text": "10",
+            "text": "44",
             "box": {
-              "left": 1656,
-              "top": 538.6666,
-              "right": 1676,
-              "bottom": 552.6666,
-              "width": 20,
+              "left": 1654,
+              "top": 370.66666,
+              "right": 1673.3334,
+              "bottom": 384.66666,
+              "width": 19.333374,
               "height": 14
             },
             "elements": [
               {
                 "index": 0,
-                "text": "10",
+                "text": "44",
                 "box": {
-                  "left": 1656,
-                  "top": 538.6666,
-                  "right": 1676,
-                  "bottom": 552.6666,
-                  "width": 20,
+                  "left": 1654,
+                  "top": 370.66666,
+                  "right": 1673.3334,
+                  "bottom": 384.66666,
+                  "width": 19.333374,
                   "height": 14
                 }
               }
@@ -1716,38 +1729,78 @@
         ]
       },
       {
-        "index": 29,
-        "text": "3",
+        "index": 28,
+        "text": "9",
         "box": {
-          "left": 1654.6666,
-          "top": 581.3334,
-          "right": 1662.6666,
-          "bottom": 594.6666,
-          "width": 8,
+          "left": 1654,
+          "top": 412.6667,
+          "right": 1663.3334,
+          "bottom": 426,
+          "width": 9.333374,
+          "height": 13.333313
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "9",
+            "box": {
+              "left": 1654,
+              "top": 412.6667,
+              "right": 1663.3334,
+              "bottom": 426,
+              "width": 9.333374,
+              "height": 13.333313
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "9",
+                "box": {
+                  "left": 1654,
+                  "top": 412.6667,
+                  "right": 1663.3334,
+                  "bottom": 426,
+                  "width": 9.333374,
+                  "height": 13.333313
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 29,
+        "text": "1",
+        "box": {
+          "left": 1655.3334,
+          "top": 539.3334,
+          "right": 1660,
+          "bottom": 552.6666,
+          "width": 4.666626,
           "height": 13.333252
         },
         "lines": [
           {
             "index": 0,
-            "text": "3",
+            "text": "1",
             "box": {
-              "left": 1654.6666,
-              "top": 581.3334,
-              "right": 1662.6666,
-              "bottom": 594.6666,
-              "width": 8,
+              "left": 1655.3334,
+              "top": 539.3334,
+              "right": 1660,
+              "bottom": 552.6666,
+              "width": 4.666626,
               "height": 13.333252
             },
             "elements": [
               {
                 "index": 0,
-                "text": "3",
+                "text": "1",
                 "box": {
-                  "left": 1654.6666,
-                  "top": 581.3334,
-                  "right": 1662.6666,
-                  "bottom": 594.6666,
-                  "width": 8,
+                  "left": 1655.3334,
+                  "top": 539.3334,
+                  "right": 1660,
+                  "bottom": 552.6666,
+                  "width": 4.666626,
                   "height": 13.333252
                 }
               }
@@ -1757,38 +1810,38 @@
       },
       {
         "index": 30,
-        "text": "18",
+        "text": "1",
         "box": {
-          "left": 1696.6666,
-          "top": 862,
-          "right": 1715.3334,
-          "bottom": 874,
-          "width": 18.666748,
-          "height": 12
+          "left": 1655.3334,
+          "top": 581.3334,
+          "right": 1660,
+          "bottom": 595.3334,
+          "width": 4.666626,
+          "height": 14
         },
         "lines": [
           {
             "index": 0,
-            "text": "18",
+            "text": "1",
             "box": {
-              "left": 1696.6666,
-              "top": 862,
-              "right": 1715.3334,
-              "bottom": 874,
-              "width": 18.666748,
-              "height": 12
+              "left": 1655.3334,
+              "top": 581.3334,
+              "right": 1660,
+              "bottom": 595.3334,
+              "width": 4.666626,
+              "height": 14
             },
             "elements": [
               {
                 "index": 0,
-                "text": "18",
+                "text": "1",
                 "box": {
-                  "left": 1696.6666,
-                  "top": 862,
-                  "right": 1715.3334,
-                  "bottom": 874,
-                  "width": 18.666748,
-                  "height": 12
+                  "left": 1655.3334,
+                  "top": 581.3334,
+                  "right": 1660,
+                  "bottom": 595.3334,
+                  "width": 4.666626,
+                  "height": 14
                 }
               }
             ]
@@ -1797,13 +1850,145 @@
       },
       {
         "index": 31,
+        "text": "1",
+        "box": {
+          "left": 1661.3334,
+          "top": 494.6667,
+          "right": 1666,
+          "bottom": 511.3333,
+          "width": 4.666626,
+          "height": 16.666626
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "1",
+            "box": {
+              "left": 1661.3334,
+              "top": 494.6667,
+              "right": 1666,
+              "bottom": 511.3333,
+              "width": 4.666626,
+              "height": 16.666626
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "1",
+                "box": {
+                  "left": 1661.3334,
+                  "top": 494.6667,
+                  "right": 1666,
+                  "bottom": 511.3333,
+                  "width": 4.666626,
+                  "height": 16.666626
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 32,
+        "text": "18h",
+        "box": {
+          "left": 1696.6666,
+          "top": 860.6667,
+          "right": 1730.6666,
+          "bottom": 874,
+          "width": 34,
+          "height": 13.333313
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "18h",
+            "box": {
+              "left": 1696.6666,
+              "top": 860.6667,
+              "right": 1730.6666,
+              "bottom": 874,
+              "width": 34,
+              "height": 13.333313
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "18h",
+                "box": {
+                  "left": 1696.6666,
+                  "top": 860.6667,
+                  "right": 1730.6666,
+                  "bottom": 874,
+                  "width": 34,
+                  "height": 13.333313
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 33,
+        "text": "12 h",
+        "box": {
+          "left": 1843.3334,
+          "top": 860.6667,
+          "right": 1877.3334,
+          "bottom": 874.6667,
+          "width": 34,
+          "height": 14
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "12 h",
+            "box": {
+              "left": 1843.3334,
+              "top": 860.6667,
+              "right": 1877.3334,
+              "bottom": 874.6667,
+              "width": 34,
+              "height": 14
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "12",
+                "box": {
+                  "left": 1843.3334,
+                  "top": 860.6667,
+                  "right": 1861.3334,
+                  "bottom": 874.6667,
+                  "width": 18,
+                  "height": 14
+                }
+              },
+              {
+                "index": 1,
+                "text": "h",
+                "box": {
+                  "left": 1868.6666,
+                  "top": 860.6667,
+                  "right": 1877.3334,
+                  "bottom": 874.6667,
+                  "width": 8.666748,
+                  "height": 14
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 34,
         "text": "Buy Orders",
         "box": {
           "left": 1879.3334,
           "top": 286,
-          "right": 2022.6666,
+          "right": 2022,
           "bottom": 315.33334,
-          "width": 143.33325,
+          "width": 142.66663,
           "height": 29.333344
         },
         "lines": [
@@ -1813,9 +1998,9 @@
             "box": {
               "left": 1879.3334,
               "top": 286,
-              "right": 2022.6666,
+              "right": 2022,
               "bottom": 315.33334,
-              "width": 143.33325,
+              "width": 142.66663,
               "height": 29.333344
             },
             "elements": [
@@ -1824,11 +2009,11 @@
                 "text": "Buy",
                 "box": {
                   "left": 1879.3334,
-                  "top": 287.33334,
+                  "top": 288,
                   "right": 1927.3334,
                   "bottom": 315.33334,
                   "width": 48,
-                  "height": 28
+                  "height": 27.333344
                 }
               },
               {
@@ -1837,10 +2022,10 @@
                 "box": {
                   "left": 1934.6666,
                   "top": 286,
-                  "right": 2022.6666,
-                  "bottom": 314.66666,
-                  "width": 88,
-                  "height": 28.666656
+                  "right": 2022,
+                  "bottom": 314,
+                  "width": 87.333374,
+                  "height": 28
                 }
               }
             ]
@@ -1848,14 +2033,14 @@
         ]
       },
       {
-        "index": 32,
+        "index": 35,
         "text": "Price",
         "box": {
           "left": 1878.6666,
           "top": 325.33334,
-          "right": 1916,
+          "right": 1918,
           "bottom": 338,
-          "width": 37.333374,
+          "width": 39.333374,
           "height": 12.6666565
         },
         "lines": [
@@ -1865,9 +2050,9 @@
             "box": {
               "left": 1878.6666,
               "top": 325.33334,
-              "right": 1916,
+              "right": 1918,
               "bottom": 338,
-              "width": 37.333374,
+              "width": 39.333374,
               "height": 12.6666565
             },
             "elements": [
@@ -1877,9 +2062,9 @@
                 "box": {
                   "left": 1878.6666,
                   "top": 325.33334,
-                  "right": 1916,
+                  "right": 1918,
                   "bottom": 338,
-                  "width": 37.333374,
+                  "width": 39.333374,
                   "height": 12.6666565
                 }
               }
@@ -1888,39 +2073,39 @@
         ]
       },
       {
-        "index": 33,
-        "text": "2",
+        "index": 36,
+        "text": "3,041",
         "box": {
           "left": 1902.6666,
           "top": 370.66666,
-          "right": 1910.6666,
-          "bottom": 385.33334,
-          "width": 8,
-          "height": 14.666687
+          "right": 1950.6666,
+          "bottom": 386.66666,
+          "width": 48,
+          "height": 16
         },
         "lines": [
           {
             "index": 0,
-            "text": "2",
+            "text": "3,041",
             "box": {
               "left": 1902.6666,
               "top": 370.66666,
-              "right": 1910.6666,
-              "bottom": 385.33334,
-              "width": 8,
-              "height": 14.666687
+              "right": 1950.6666,
+              "bottom": 386.66666,
+              "width": 48,
+              "height": 16
             },
             "elements": [
               {
                 "index": 0,
-                "text": "2",
+                "text": "3,041",
                 "box": {
                   "left": 1902.6666,
                   "top": 370.66666,
-                  "right": 1910.6666,
-                  "bottom": 385.33334,
-                  "width": 8,
-                  "height": 14.666687
+                  "right": 1950.6666,
+                  "bottom": 386.66666,
+                  "width": 48,
+                  "height": 16
                 }
               }
             ]
@@ -1928,7 +2113,231 @@
         ]
       },
       {
-        "index": 34,
+        "index": 37,
+        "text": "3,03 8",
+        "box": {
+          "left": 1909.3334,
+          "top": 410.6667,
+          "right": 1957.3334,
+          "bottom": 430,
+          "width": 48,
+          "height": 19.333313
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "3,03 8",
+            "box": {
+              "left": 1909.3334,
+              "top": 410.6667,
+              "right": 1957.3334,
+              "bottom": 430,
+              "width": 48,
+              "height": 19.333313
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "3,03",
+                "box": {
+                  "left": 1909.3334,
+                  "top": 410.6667,
+                  "right": 1944,
+                  "bottom": 430,
+                  "width": 34.666626,
+                  "height": 19.333313
+                }
+              },
+              {
+                "index": 1,
+                "text": "8",
+                "box": {
+                  "left": 1952,
+                  "top": 410.6667,
+                  "right": 1957.3334,
+                  "bottom": 430,
+                  "width": 5.333374,
+                  "height": 19.333313
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 38,
+        "text": "# 3,008",
+        "box": {
+          "left": 1880,
+          "top": 454,
+          "right": 1954,
+          "bottom": 470.6667,
+          "width": 74,
+          "height": 16.666687
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "# 3,008",
+            "box": {
+              "left": 1880,
+              "top": 454,
+              "right": 1954,
+              "bottom": 470.6667,
+              "width": 74,
+              "height": 16.666687
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "#",
+                "box": {
+                  "left": 1880,
+                  "top": 454,
+                  "right": 1894,
+                  "bottom": 470.6667,
+                  "width": 14,
+                  "height": 16.666687
+                }
+              },
+              {
+                "index": 1,
+                "text": "3,008",
+                "box": {
+                  "left": 1902.6666,
+                  "top": 454,
+                  "right": 1954,
+                  "bottom": 470.6667,
+                  "width": 51.333374,
+                  "height": 16.666687
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 39,
+        "text": "3,007",
+        "box": {
+          "left": 1902.6666,
+          "top": 496.6667,
+          "right": 1953.3334,
+          "bottom": 512.6667,
+          "width": 50.666748,
+          "height": 16
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "3,007",
+            "box": {
+              "left": 1902.6666,
+              "top": 496.6667,
+              "right": 1953.3334,
+              "bottom": 512.6667,
+              "width": 50.666748,
+              "height": 16
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "3,007",
+                "box": {
+                  "left": 1902.6666,
+                  "top": 496.6667,
+                  "right": 1953.3334,
+                  "bottom": 512.6667,
+                  "width": 50.666748,
+                  "height": 16
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 40,
+        "text": "3,006",
+        "box": {
+          "left": 1902.6666,
+          "top": 538.6666,
+          "right": 1954,
+          "bottom": 556,
+          "width": 51.333374,
+          "height": 17.333374
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "3,006",
+            "box": {
+              "left": 1902.6666,
+              "top": 538.6666,
+              "right": 1954,
+              "bottom": 556,
+              "width": 51.333374,
+              "height": 17.333374
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "3,006",
+                "box": {
+                  "left": 1902.6666,
+                  "top": 538.6666,
+                  "right": 1954,
+                  "bottom": 556,
+                  "width": 51.333374,
+                  "height": 17.333374
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 41,
+        "text": "2,867",
+        "box": {
+          "left": 1902.6666,
+          "top": 581.3334,
+          "right": 1953.3334,
+          "bottom": 598,
+          "width": 50.666748,
+          "height": 16.666626
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "2,867",
+            "box": {
+              "left": 1902.6666,
+              "top": 581.3334,
+              "right": 1953.3334,
+              "bottom": 598,
+              "width": 50.666748,
+              "height": 16.666626
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "2,867",
+                "box": {
+                  "left": 1902.6666,
+                  "top": 581.3334,
+                  "right": 1953.3334,
+                  "bottom": 598,
+                  "width": 50.666748,
+                  "height": 16.666626
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 42,
         "text": "Amount",
         "box": {
           "left": 2074,
@@ -1968,39 +2377,39 @@
         ]
       },
       {
-        "index": 35,
-        "text": "936",
+        "index": 43,
+        "text": "204",
         "box": {
           "left": 2075.3333,
           "top": 370.66666,
-          "right": 2109.3333,
-          "bottom": 385.33334,
-          "width": 34,
-          "height": 14.666687
+          "right": 2110,
+          "bottom": 384.66666,
+          "width": 34.666748,
+          "height": 14
         },
         "lines": [
           {
             "index": 0,
-            "text": "936",
+            "text": "204",
             "box": {
               "left": 2075.3333,
               "top": 370.66666,
-              "right": 2109.3333,
-              "bottom": 385.33334,
-              "width": 34,
-              "height": 14.666687
+              "right": 2110,
+              "bottom": 384.66666,
+              "width": 34.666748,
+              "height": 14
             },
             "elements": [
               {
                 "index": 0,
-                "text": "936",
+                "text": "204",
                 "box": {
                   "left": 2075.3333,
                   "top": 370.66666,
-                  "right": 2109.3333,
-                  "bottom": 385.33334,
-                  "width": 34,
-                  "height": 14.666687
+                  "right": 2110,
+                  "bottom": 384.66666,
+                  "width": 34.666748,
+                  "height": 14
                 }
               }
             ]
@@ -2008,64 +2417,38 @@
         ]
       },
       {
-        "index": 36,
-        "text": "3034\n9990",
+        "index": 44,
+        "text": "197",
         "box": {
-          "left": 2075.3333,
+          "left": 2076.6667,
           "top": 412.6667,
-          "right": 2122.6667,
-          "bottom": 470,
-          "width": 47.333496,
-          "height": 57.333313
+          "right": 2109.3333,
+          "bottom": 428,
+          "width": 32.666504,
+          "height": 15.333313
         },
         "lines": [
           {
             "index": 0,
-            "text": "3034",
+            "text": "197",
             "box": {
-              "left": 2075.3333,
+              "left": 2076.6667,
               "top": 412.6667,
-              "right": 2122,
-              "bottom": 427.3333,
-              "width": 46.666748,
-              "height": 14.666626
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "3034",
-                "box": {
-                  "left": 2075.3333,
-                  "top": 412.6667,
-                  "right": 2122,
-                  "bottom": 427.3333,
-                  "width": 46.666748,
-                  "height": 14.666626
-                }
-              }
-            ]
-          },
-          {
-            "index": 1,
-            "text": "9990",
-            "box": {
-              "left": 2075.3333,
-              "top": 454.6667,
-              "right": 2122.6667,
-              "bottom": 470,
-              "width": 47.333496,
+              "right": 2109.3333,
+              "bottom": 428,
+              "width": 32.666504,
               "height": 15.333313
             },
             "elements": [
               {
                 "index": 0,
-                "text": "9990",
+                "text": "197",
                 "box": {
-                  "left": 2075.3333,
-                  "top": 454.6667,
-                  "right": 2122.6667,
-                  "bottom": 470,
-                  "width": 47.333496,
+                  "left": 2076.6667,
+                  "top": 412.6667,
+                  "right": 2109.3333,
+                  "bottom": 428,
+                  "width": 32.666504,
                   "height": 15.333313
                 }
               }
@@ -2074,7 +2457,127 @@
         ]
       },
       {
-        "index": 37,
+        "index": 45,
+        "text": "19",
+        "box": {
+          "left": 2076.6667,
+          "top": 454.6667,
+          "right": 2095.3333,
+          "bottom": 468,
+          "width": 18.666504,
+          "height": 13.333313
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "19",
+            "box": {
+              "left": 2076.6667,
+              "top": 454.6667,
+              "right": 2095.3333,
+              "bottom": 468,
+              "width": 18.666504,
+              "height": 13.333313
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "19",
+                "box": {
+                  "left": 2076.6667,
+                  "top": 454.6667,
+                  "right": 2095.3333,
+                  "bottom": 468,
+                  "width": 18.666504,
+                  "height": 13.333313
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 46,
+        "text": "140",
+        "box": {
+          "left": 2077.3333,
+          "top": 496.6667,
+          "right": 2110,
+          "bottom": 511.3333,
+          "width": 32.666748,
+          "height": 14.666626
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "140",
+            "box": {
+              "left": 2077.3333,
+              "top": 496.6667,
+              "right": 2110,
+              "bottom": 511.3333,
+              "width": 32.666748,
+              "height": 14.666626
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "140",
+                "box": {
+                  "left": 2077.3333,
+                  "top": 496.6667,
+                  "right": 2110,
+                  "bottom": 511.3333,
+                  "width": 32.666748,
+                  "height": 14.666626
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 47,
+        "text": "19",
+        "box": {
+          "left": 2077.3333,
+          "top": 539.3334,
+          "right": 2095.3333,
+          "bottom": 552.6666,
+          "width": 18,
+          "height": 13.333252
+        },
+        "lines": [
+          {
+            "index": 0,
+            "text": "19",
+            "box": {
+              "left": 2077.3333,
+              "top": 539.3334,
+              "right": 2095.3333,
+              "bottom": 552.6666,
+              "width": 18,
+              "height": 13.333252
+            },
+            "elements": [
+              {
+                "index": 0,
+                "text": "19",
+                "box": {
+                  "left": 2077.3333,
+                  "top": 539.3334,
+                  "right": 2095.3333,
+                  "bottom": 552.6666,
+                  "width": 18,
+                  "height": 13.333252
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 48,
         "text": "(",
         "box": {
           "left": 2800,
@@ -2118,18 +2621,31 @@
       {
         "blockIndex": 0,
         "lineIndex": 0,
-        "text": "Tier 1",
+        "text": "Tier 4",
         "box": {
-          "left": 650.6667,
-          "top": 404,
-          "right": 698,
-          "bottom": 427.3333,
-          "width": 47.333313,
-          "height": 23.333313
+          "left": 642.6667,
+          "top": 408,
+          "right": 702,
+          "bottom": 428.6667,
+          "width": 59.333313,
+          "height": 20.666687
         }
       },
       {
         "blockIndex": 1,
+        "lineIndex": 0,
+        "text": "44",
+        "box": {
+          "left": 722,
+          "top": 354.66666,
+          "right": 738.6667,
+          "bottom": 362.66666,
+          "width": 16.666687,
+          "height": 8
+        }
+      },
+      {
+        "blockIndex": 2,
         "lineIndex": 0,
         "text": "Action:",
         "box": {
@@ -2142,34 +2658,34 @@
         }
       },
       {
-        "blockIndex": 2,
+        "blockIndex": 3,
         "lineIndex": 0,
         "text": "Amount:",
         "box": {
           "left": 662.6667,
           "top": 715.3334,
           "right": 759.3333,
-          "bottom": 732,
+          "bottom": 731.3334,
           "width": 96.666626,
-          "height": 16.666626
+          "height": 16
         }
       },
       {
-        "blockIndex": 3,
+        "blockIndex": 4,
         "lineIndex": 0,
-        "text": "Price:",
+        "text": "Adept's Bag",
         "box": {
-          "left": 698,
-          "top": 767.3334,
-          "right": 759.3333,
-          "bottom": 789.3333,
-          "width": 61.333313,
-          "height": 21.999939
+          "left": 789.3333,
+          "top": 268.66666,
+          "right": 993.3333,
+          "bottom": 304.66666,
+          "width": 204,
+          "height": 36
         }
       },
       {
-        "blockIndex": 3,
-        "lineIndex": 1,
+        "blockIndex": 5,
+        "lineIndex": 0,
         "text": "Transfer:",
         "box": {
           "left": 660.6667,
@@ -2181,34 +2697,21 @@
         }
       },
       {
-        "blockIndex": 4,
-        "lineIndex": 0,
-        "text": "Scraps of Hide",
-        "box": {
-          "left": 790,
-          "top": 264.66666,
-          "right": 1040,
-          "bottom": 306.66666,
-          "width": 250,
-          "height": 42
-        }
-      },
-      {
-        "blockIndex": 5,
+        "blockIndex": 6,
         "lineIndex": 0,
         "text": "Use the filters below to compare different versions of the",
         "box": {
           "left": 790,
-          "top": 310.66666,
+          "top": 311.33334,
           "right": 1230.6666,
-          "bottom": 327.33334,
+          "bottom": 328,
           "width": 440.66663,
-          "height": 16.666687
+          "height": 16.666656
         }
       },
       {
-        "blockIndex": 5,
-        "lineIndex": 1,
+        "blockIndex": 7,
+        "lineIndex": 0,
         "text": "same item. Click on the restore button to switch back to the",
         "box": {
           "left": 790.6667,
@@ -2220,20 +2723,20 @@
         }
       },
       {
-        "blockIndex": 5,
-        "lineIndex": 2,
+        "blockIndex": 7,
+        "lineIndex": 1,
         "text": "original selection.",
         "box": {
           "left": 789.3333,
           "top": 363.33334,
           "right": 928.6667,
-          "bottom": 381.33334,
+          "bottom": 382,
           "width": 139.33337,
-          "height": 18
+          "height": 18.666656
         }
       },
       {
-        "blockIndex": 6,
+        "blockIndex": 8,
         "lineIndex": 0,
         "text": "Sell",
         "box": {
@@ -2246,124 +2749,124 @@
         }
       },
       {
-        "blockIndex": 7,
+        "blockIndex": 9,
         "lineIndex": 0,
         "text": "Buy",
         "box": {
           "left": 840,
           "top": 540,
           "right": 880.6667,
-          "bottom": 560,
+          "bottom": 560.6666,
           "width": 40.666687,
-          "height": 20
-        }
-      },
-      {
-        "blockIndex": 8,
-        "lineIndex": 0,
-        "text": "Enchantment 0",
-        "box": {
-          "left": 896.6667,
-          "top": 405.3333,
-          "right": 1032,
-          "bottom": 425.3333,
-          "width": 135.33331,
-          "height": 20
-        }
-      },
-      {
-        "blockIndex": 9,
-        "lineIndex": 0,
-        "text": "Sell Order",
-        "box": {
-          "left": 838.6667,
-          "top": 579.3334,
-          "right": 948.6667,
-          "bottom": 600.6666,
-          "width": 110,
-          "height": 21.333252
+          "height": 20.666626
         }
       },
       {
         "blockIndex": 10,
         "lineIndex": 0,
-        "text": "OBuy Order",
+        "text": "Enchantment 0",
         "box": {
-          "left": 806.6667,
-          "top": 620.6666,
-          "right": 952,
-          "bottom": 643.3334,
-          "width": 145.33331,
-          "height": 22.666748
+          "left": 895.3333,
+          "top": 405.3333,
+          "right": 1034.6666,
+          "bottom": 428,
+          "width": 139.33331,
+          "height": 22.666687
         }
       },
       {
         "blockIndex": 11,
         "lineIndex": 0,
-        "text": "t3-97 % below average",
+        "text": "Sell Order",
         "box": {
-          "left": 787.3333,
-          "top": 768,
-          "right": 1068,
-          "bottom": 790.6667,
-          "width": 280.6667,
-          "height": 22.666687
+          "left": 838.6667,
+          "top": 578.6666,
+          "right": 948.6667,
+          "bottom": 600.6666,
+          "width": 110,
+          "height": 22
         }
       },
       {
         "blockIndex": 12,
         "lineIndex": 0,
-        "text": "Normal",
+        "text": "Buy Order",
         "box": {
-          "left": 1128.6666,
-          "top": 408,
-          "right": 1197.3334,
-          "bottom": 423.3333,
-          "width": 68.66675,
-          "height": 15.333313
+          "left": 850,
+          "top": 621.3334,
+          "right": 951.3333,
+          "bottom": 644.6666,
+          "width": 101.33331,
+          "height": 23.333252
         }
       },
       {
         "blockIndex": 13,
         "lineIndex": 0,
-        "text": "Transfer completed purchases directly",
+        "text": "Price: 4,750 1 % above average",
         "box": {
-          "left": 849.3333,
-          "top": 816.6667,
-          "right": 1275.3334,
-          "bottom": 842,
-          "width": 426.00006,
+          "left": 706.6667,
+          "top": 768,
+          "right": 1113.3334,
+          "bottom": 793.3333,
+          "width": 406.6667,
           "height": 25.333313
         }
       },
       {
         "blockIndex": 14,
         "lineIndex": 0,
-        "text": "to inventory",
+        "text": "Normal",
         "box": {
-          "left": 839.3333,
-          "top": 845.3333,
-          "right": 975.3333,
-          "bottom": 868,
-          "width": 136,
-          "height": 22.666687
+          "left": 1128.6666,
+          "top": 408,
+          "right": 1198,
+          "bottom": 423.3333,
+          "width": 69.333374,
+          "height": 15.333313
         }
       },
       {
         "blockIndex": 15,
         "lineIndex": 0,
-        "text": "Sell Orders",
+        "text": "Transfer completed purchases directly",
         "box": {
-          "left": 1456,
-          "top": 286,
-          "right": 1598,
-          "bottom": 310.66666,
-          "width": 142,
-          "height": 24.666656
+          "left": 845.3333,
+          "top": 818,
+          "right": 1274.6666,
+          "bottom": 844,
+          "width": 429.3333,
+          "height": 26
+        }
+      },
+      {
+        "blockIndex": 15,
+        "lineIndex": 1,
+        "text": "to inventory",
+        "box": {
+          "left": 839.3333,
+          "top": 844.6667,
+          "right": 975.3333,
+          "bottom": 868,
+          "width": 136,
+          "height": 23.333313
         }
       },
       {
         "blockIndex": 16,
+        "lineIndex": 0,
+        "text": "Sell Orders",
+        "box": {
+          "left": 1456.6666,
+          "top": 286,
+          "right": 1598,
+          "bottom": 311.33334,
+          "width": 141.33337,
+          "height": 25.333344
+        }
+      },
+      {
+        "blockIndex": 17,
         "lineIndex": 0,
         "text": "Price",
         "box": {
@@ -2376,228 +2879,345 @@
         }
       },
       {
-        "blockIndex": 17,
-        "lineIndex": 0,
-        "text": "3",
-        "box": {
-          "left": 1524,
-          "top": 370.66666,
-          "right": 1529.3334,
-          "bottom": 384.66666,
-          "width": 5.333374,
-          "height": 14
-        }
-      },
-      {
         "blockIndex": 18,
         "lineIndex": 0,
-        "text": "3",
+        "text": "4,750",
         "box": {
           "left": 1523.3334,
-          "top": 412.6667,
-          "right": 1532,
-          "bottom": 427.3333,
-          "width": 8.666626,
-          "height": 14.666626
+          "top": 368,
+          "right": 1574,
+          "bottom": 386.66666,
+          "width": 50.666626,
+          "height": 18.666656
         }
       },
       {
         "blockIndex": 19,
         "lineIndex": 0,
-        "text": "3",
+        "text": "5.000",
         "box": {
-          "left": 1523.3334,
+          "left": 1524,
+          "top": 412.6667,
+          "right": 1576,
+          "bottom": 427.3333,
+          "width": 52,
+          "height": 14.666626
+        }
+      },
+      {
+        "blockIndex": 19,
+        "lineIndex": 1,
+        "text": "5.000",
+        "box": {
+          "left": 1524,
           "top": 454.6667,
-          "right": 1532,
+          "right": 1576,
           "bottom": 469.3333,
-          "width": 8.666626,
+          "width": 52,
           "height": 14.666626
         }
       },
       {
         "blockIndex": 20,
         "lineIndex": 0,
-        "text": "O3",
+        "text": "O 5,000",
         "box": {
-          "left": 1458.6666,
-          "top": 492.6667,
-          "right": 1529.3334,
-          "bottom": 515.3333,
-          "width": 70.66675,
-          "height": 22.666626
+          "left": 1458,
+          "top": 490.6667,
+          "right": 1576.6666,
+          "bottom": 514.6667,
+          "width": 118.666626,
+          "height": 24
+        }
+      },
+      {
+        "blockIndex": 20,
+        "lineIndex": 1,
+        "text": "O5,000",
+        "box": {
+          "left": 1458,
+          "top": 532,
+          "right": 1574,
+          "bottom": 555.3334,
+          "width": 116,
+          "height": 23.333374
         }
       },
       {
         "blockIndex": 21,
         "lineIndex": 0,
-        "text": "Market History",
+        "text": "3.36q",
         "box": {
-          "left": 1457.3334,
-          "top": 637.3334,
-          "right": 1650.6666,
-          "bottom": 668,
-          "width": 193.33325,
-          "height": 30.666626
+          "left": 1488,
+          "top": 802.6667,
+          "right": 1520.6666,
+          "bottom": 812,
+          "width": 32.666626,
+          "height": 9.333313
         }
       },
       {
         "blockIndex": 22,
         "lineIndex": 0,
-        "text": "42,107 T",
+        "text": "5,000",
         "box": {
-          "left": 1486,
-          "top": 714.6666,
-          "right": 1552,
-          "bottom": 730,
-          "width": 66,
-          "height": 15.333374
+          "left": 1524,
+          "top": 581.3334,
+          "right": 1576,
+          "bottom": 598,
+          "width": 52,
+          "height": 16.666626
         }
       },
       {
         "blockIndex": 23,
         "lineIndex": 0,
-        "text": "24h",
+        "text": "Market History",
         "box": {
-          "left": 1549.3334,
-          "top": 860.6667,
-          "right": 1584,
-          "bottom": 874.6667,
-          "width": 34.666626,
-          "height": 14
+          "left": 1456.6666,
+          "top": 636,
+          "right": 1650,
+          "bottom": 667.3334,
+          "width": 193.33337,
+          "height": 31.333374
         }
       },
       {
         "blockIndex": 24,
         "lineIndex": 0,
-        "text": "Amount",
+        "text": "5.454",
         "box": {
-          "left": 1653.3334,
-          "top": 326,
-          "right": 1720,
-          "bottom": 338,
-          "width": 66.666626,
-          "height": 12
+          "left": 1488.6666,
+          "top": 718.6666,
+          "right": 1525.3334,
+          "bottom": 728.6666,
+          "width": 36.666748,
+          "height": 10
         }
       },
       {
         "blockIndex": 25,
         "lineIndex": 0,
-        "text": "22",
+        "text": "24h",
         "box": {
-          "left": 1654.6666,
-          "top": 412.6667,
-          "right": 1674.6666,
-          "bottom": 427.3333,
-          "width": 20,
-          "height": 14.666626
+          "left": 1549.3334,
+          "top": 861.3333,
+          "right": 1584,
+          "bottom": 874.6667,
+          "width": 34.666626,
+          "height": 13.333374
         }
       },
       {
         "blockIndex": 26,
         "lineIndex": 0,
-        "text": "3",
+        "text": "Amount",
         "box": {
-          "left": 1654,
-          "top": 454.6667,
-          "right": 1662,
-          "bottom": 468,
-          "width": 8,
-          "height": 13.333313
+          "left": 1652.6666,
+          "top": 326,
+          "right": 1720,
+          "bottom": 338,
+          "width": 67.333374,
+          "height": 12
         }
       },
       {
         "blockIndex": 27,
         "lineIndex": 0,
-        "text": "2",
+        "text": "44",
         "box": {
           "left": 1654,
-          "top": 496.6667,
-          "right": 1662,
-          "bottom": 511.3333,
-          "width": 8,
-          "height": 14.666626
+          "top": 370.66666,
+          "right": 1673.3334,
+          "bottom": 384.66666,
+          "width": 19.333374,
+          "height": 14
         }
       },
       {
         "blockIndex": 28,
         "lineIndex": 0,
-        "text": "10",
+        "text": "9",
         "box": {
-          "left": 1656,
-          "top": 538.6666,
-          "right": 1676,
-          "bottom": 552.6666,
-          "width": 20,
-          "height": 14
+          "left": 1654,
+          "top": 412.6667,
+          "right": 1663.3334,
+          "bottom": 426,
+          "width": 9.333374,
+          "height": 13.333313
         }
       },
       {
         "blockIndex": 29,
         "lineIndex": 0,
-        "text": "3",
+        "text": "1",
         "box": {
-          "left": 1654.6666,
-          "top": 581.3334,
-          "right": 1662.6666,
-          "bottom": 594.6666,
-          "width": 8,
+          "left": 1655.3334,
+          "top": 539.3334,
+          "right": 1660,
+          "bottom": 552.6666,
+          "width": 4.666626,
           "height": 13.333252
         }
       },
       {
         "blockIndex": 30,
         "lineIndex": 0,
-        "text": "18",
+        "text": "1",
         "box": {
-          "left": 1696.6666,
-          "top": 862,
-          "right": 1715.3334,
-          "bottom": 874,
-          "width": 18.666748,
-          "height": 12
+          "left": 1655.3334,
+          "top": 581.3334,
+          "right": 1660,
+          "bottom": 595.3334,
+          "width": 4.666626,
+          "height": 14
         }
       },
       {
         "blockIndex": 31,
         "lineIndex": 0,
-        "text": "Buy Orders",
+        "text": "1",
         "box": {
-          "left": 1879.3334,
-          "top": 286,
-          "right": 2022.6666,
-          "bottom": 315.33334,
-          "width": 143.33325,
-          "height": 29.333344
+          "left": 1661.3334,
+          "top": 494.6667,
+          "right": 1666,
+          "bottom": 511.3333,
+          "width": 4.666626,
+          "height": 16.666626
         }
       },
       {
         "blockIndex": 32,
         "lineIndex": 0,
-        "text": "Price",
+        "text": "18h",
         "box": {
-          "left": 1878.6666,
-          "top": 325.33334,
-          "right": 1916,
-          "bottom": 338,
-          "width": 37.333374,
-          "height": 12.6666565
+          "left": 1696.6666,
+          "top": 860.6667,
+          "right": 1730.6666,
+          "bottom": 874,
+          "width": 34,
+          "height": 13.333313
         }
       },
       {
         "blockIndex": 33,
         "lineIndex": 0,
-        "text": "2",
+        "text": "12 h",
         "box": {
-          "left": 1902.6666,
-          "top": 370.66666,
-          "right": 1910.6666,
-          "bottom": 385.33334,
-          "width": 8,
-          "height": 14.666687
+          "left": 1843.3334,
+          "top": 860.6667,
+          "right": 1877.3334,
+          "bottom": 874.6667,
+          "width": 34,
+          "height": 14
         }
       },
       {
         "blockIndex": 34,
+        "lineIndex": 0,
+        "text": "Buy Orders",
+        "box": {
+          "left": 1879.3334,
+          "top": 286,
+          "right": 2022,
+          "bottom": 315.33334,
+          "width": 142.66663,
+          "height": 29.333344
+        }
+      },
+      {
+        "blockIndex": 35,
+        "lineIndex": 0,
+        "text": "Price",
+        "box": {
+          "left": 1878.6666,
+          "top": 325.33334,
+          "right": 1918,
+          "bottom": 338,
+          "width": 39.333374,
+          "height": 12.6666565
+        }
+      },
+      {
+        "blockIndex": 36,
+        "lineIndex": 0,
+        "text": "3,041",
+        "box": {
+          "left": 1902.6666,
+          "top": 370.66666,
+          "right": 1950.6666,
+          "bottom": 386.66666,
+          "width": 48,
+          "height": 16
+        }
+      },
+      {
+        "blockIndex": 37,
+        "lineIndex": 0,
+        "text": "3,03 8",
+        "box": {
+          "left": 1909.3334,
+          "top": 410.6667,
+          "right": 1957.3334,
+          "bottom": 430,
+          "width": 48,
+          "height": 19.333313
+        }
+      },
+      {
+        "blockIndex": 38,
+        "lineIndex": 0,
+        "text": "# 3,008",
+        "box": {
+          "left": 1880,
+          "top": 454,
+          "right": 1954,
+          "bottom": 470.6667,
+          "width": 74,
+          "height": 16.666687
+        }
+      },
+      {
+        "blockIndex": 39,
+        "lineIndex": 0,
+        "text": "3,007",
+        "box": {
+          "left": 1902.6666,
+          "top": 496.6667,
+          "right": 1953.3334,
+          "bottom": 512.6667,
+          "width": 50.666748,
+          "height": 16
+        }
+      },
+      {
+        "blockIndex": 40,
+        "lineIndex": 0,
+        "text": "3,006",
+        "box": {
+          "left": 1902.6666,
+          "top": 538.6666,
+          "right": 1954,
+          "bottom": 556,
+          "width": 51.333374,
+          "height": 17.333374
+        }
+      },
+      {
+        "blockIndex": 41,
+        "lineIndex": 0,
+        "text": "2,867",
+        "box": {
+          "left": 1902.6666,
+          "top": 581.3334,
+          "right": 1953.3334,
+          "bottom": 598,
+          "width": 50.666748,
+          "height": 16.666626
+        }
+      },
+      {
+        "blockIndex": 42,
         "lineIndex": 0,
         "text": "Amount",
         "box": {
@@ -2610,46 +3230,72 @@
         }
       },
       {
-        "blockIndex": 35,
+        "blockIndex": 43,
         "lineIndex": 0,
-        "text": "936",
+        "text": "204",
         "box": {
           "left": 2075.3333,
           "top": 370.66666,
-          "right": 2109.3333,
-          "bottom": 385.33334,
-          "width": 34,
-          "height": 14.666687
+          "right": 2110,
+          "bottom": 384.66666,
+          "width": 34.666748,
+          "height": 14
         }
       },
       {
-        "blockIndex": 36,
+        "blockIndex": 44,
         "lineIndex": 0,
-        "text": "3034",
+        "text": "197",
         "box": {
-          "left": 2075.3333,
+          "left": 2076.6667,
           "top": 412.6667,
-          "right": 2122,
-          "bottom": 427.3333,
-          "width": 46.666748,
-          "height": 14.666626
-        }
-      },
-      {
-        "blockIndex": 36,
-        "lineIndex": 1,
-        "text": "9990",
-        "box": {
-          "left": 2075.3333,
-          "top": 454.6667,
-          "right": 2122.6667,
-          "bottom": 470,
-          "width": 47.333496,
+          "right": 2109.3333,
+          "bottom": 428,
+          "width": 32.666504,
           "height": 15.333313
         }
       },
       {
-        "blockIndex": 37,
+        "blockIndex": 45,
+        "lineIndex": 0,
+        "text": "19",
+        "box": {
+          "left": 2076.6667,
+          "top": 454.6667,
+          "right": 2095.3333,
+          "bottom": 468,
+          "width": 18.666504,
+          "height": 13.333313
+        }
+      },
+      {
+        "blockIndex": 46,
+        "lineIndex": 0,
+        "text": "140",
+        "box": {
+          "left": 2077.3333,
+          "top": 496.6667,
+          "right": 2110,
+          "bottom": 511.3333,
+          "width": 32.666748,
+          "height": 14.666626
+        }
+      },
+      {
+        "blockIndex": 47,
+        "lineIndex": 0,
+        "text": "19",
+        "box": {
+          "left": 2077.3333,
+          "top": 539.3334,
+          "right": 2095.3333,
+          "bottom": 552.6666,
+          "width": 18,
+          "height": 13.333252
+        }
+      },
+      {
+        "blockIndex": 48,
         "lineIndex": 0,
         "text": "(",
         "box": {
