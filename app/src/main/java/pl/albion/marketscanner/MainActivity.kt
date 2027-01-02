@@ -5,6 +5,8 @@ import android.Manifest
 import android.os.Build
 import android.os.Bundle
 import android.content.Intent
+import android.net.Uri
+import android.provider.Settings
 import android.media.projection.MediaProjectionManager
 import androidx.core.content.ContextCompat
 import pl.albion.marketscanner.ocr.MarketCaptureService
@@ -122,9 +124,20 @@ class MainActivity : ComponentActivity() {
     }
 
     private fun startOcrCapture() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &&
+            !Settings.canDrawOverlays(this)
+        ) {
+            startActivity(
+                Intent(
+                    Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                    Uri.parse("package:$packageName")
+                )
+            )
+            return
+        }
+
         val manager =
             getSystemService(MEDIA_PROJECTION_SERVICE) as MediaProjectionManager
-
         capturePermission.launch(manager.createScreenCaptureIntent())
     }
 
@@ -1203,14 +1216,14 @@ private fun HomeScreen(
                 )
 
                 Text(
-                    "Ręczna sesja · analiza maksymalnie raz na sekundę · lokalnie na urządzeniu"
+                    "Pojedynczy odczyt na żądanie · kliknij pływający dymek nad Albionem"
                 )
 
                 Text(
                     if (ocrRunning) {
-                        "Sesja aktywna · odczyty: $ocrCount"
+                        "Dymek aktywny · wykonane odczyty: $ocrCount"
                     } else {
-                        "Sesja nieaktywna"
+                        "Dymek nieaktywny"
                     },
                     color = if (ocrRunning) {
                         MaterialTheme.colorScheme.primary
@@ -1235,7 +1248,7 @@ private fun HomeScreen(
                     ) {
                         Icon(Icons.Default.Search, null)
                         Spacer(Modifier.width(6.dp))
-                        Text("Rozpocznij")
+                        Text("Uruchom dymek")
                     }
 
                     OutlinedButton(

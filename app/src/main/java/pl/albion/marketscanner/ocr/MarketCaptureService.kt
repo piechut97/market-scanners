@@ -11,6 +11,7 @@ import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Color
 import android.graphics.PixelFormat
+import android.graphics.drawable.GradientDrawable
 import android.hardware.display.DisplayManager
 import android.hardware.display.VirtualDisplay
 import android.media.Image
@@ -23,7 +24,10 @@ import android.os.HandlerThread
 import android.os.IBinder
 import android.os.SystemClock
 import android.util.DisplayMetrics
+import android.view.Gravity
+import android.view.View
 import android.view.WindowManager
+import android.widget.TextView
 import androidx.core.app.NotificationCompat
 import com.google.mlkit.vision.common.InputImage
 import com.google.mlkit.vision.text.Text
@@ -55,6 +59,9 @@ class MarketCaptureService : Service() {
     }
 
     private val processing = AtomicBoolean(false)
+    private val captureRequested = AtomicBoolean(false)
+    private var overlayWindowManager: WindowManager? = null
+    private var overlayView: TextView? = null
 
     // Powiększenie wycinka tabeli szczegółów.
     private val detailCropScale = 1.5f
@@ -98,7 +105,6 @@ class MarketCaptureService : Service() {
                 Intent::class.java
             )
         } else {
-            @Suppress("DEPRECATION")
             intent?.getParcelableExtra(EXTRA_RESULT_DATA)
         }
 
@@ -211,6 +217,8 @@ class MarketCaptureService : Service() {
             ) ?: throw IllegalStateException(
                 "Nie udało się utworzyć VirtualDisplay"
             )
+            // W stanie bezczynności nie przesyłamy ciągłych klatek do ImageReader.
+            virtualDisplay?.setSurface(null)
 
             // Starszy Android nie udostępnia callbacka rozmiaru przechwytywanej
             // aplikacji, dlatego używamy nasłuchu ekranu jako fallback.
@@ -231,9 +239,8 @@ class MarketCaptureService : Service() {
                 "Przechwytywanie uruchomione. Oczekiwanie na pierwszą klatkę."
             )
 
-            updateNotification(
-                "Skanowanie aktywne · OCR pełnego ekranu i tabel"
-            )
+            createFloatingBubble()
+            updateNotification("Gotowy · kliknij dymek, aby odczytać ekran")
 
         } catch (e: Exception) {
 
@@ -349,7 +356,7 @@ class MarketCaptureService : Service() {
 
             // Najpierw podpinamy nową powierzchnię, następnie aktualizujemy
             // rozmiar wirtualnego ekranu.
-            currentDisplay.setSurface(newReader.surface)
+            currentDisplay.setSurface(if (captureRequested.get()) newReader.surface else null)
             currentDisplay.resize(width, height, density)
 
             imageReader = newReader
@@ -381,46 +388,30 @@ class MarketCaptureService : Service() {
     // =========================================================
 
     private fun onFrame(reader: ImageReader) {
-
         val image = try {
             reader.acquireLatestImage()
         } catch (e: Exception) {
-            setStatus(
-                "Błąd pobierania klatki: ${e.message}"
-            )
+            setStatus("Błąd pobierania klatki: ${e.message}")
             null
         } ?: return
 
-        frameCount++
-
-        val now = SystemClock.elapsedRealtime()
-
-        if (now - lastDiagnosticAt >= 1_000) {
-            lastDiagnosticAt = now
-
-            getSharedPreferences(PREFS, MODE_PRIVATE)
-                .edit()
-                .putLong(KEY_FRAME_COUNT, frameCount)
-                .apply()
-        }
-
-        if (
-            now - lastOcrAt < 1_000 ||
+        // Klatki dostarczone poza żądaniem są zamykane bez konwersji i OCR.
+        if (!captureRequested.compareAndSet(true, false) ||
             !processing.compareAndSet(false, true)
         ) {
             image.close()
             return
         }
 
-        lastOcrAt = now
+        // Po odebraniu jednej klatki odłączamy powierzchnię.
+        virtualDisplay?.setSurface(null)
+        frameCount++
         ocrAttempts++
 
         val bitmap = try {
             imageToBitmap(image)
         } catch (e: Exception) {
-            setStatus(
-                "Błąd konwersji obrazu: ${e.message}"
-            )
+            setStatus("Błąd konwersji obrazu: ${e.message}")
             null
         } finally {
             image.close()
@@ -428,51 +419,29 @@ class MarketCaptureService : Service() {
 
         if (bitmap == null) {
             processing.set(false)
+            overlayView?.visibility = View.VISIBLE
+            setStatus("Nie udało się pobrać obrazu. Kliknij dymek, aby spróbować ponownie.")
             return
         }
 
         val brightness = calculateBrightness(bitmap)
-
-        getSharedPreferences(PREFS, MODE_PRIVATE)
-            .edit()
+        getSharedPreferences(PREFS, MODE_PRIVATE).edit()
+            .putLong(KEY_FRAME_COUNT, frameCount)
             .putLong(KEY_OCR_ATTEMPTS, ocrAttempts)
             .apply()
 
-        val brightnessText = String.format(
-            Locale.US,
-            "%.1f",
-            brightness
-        )
-
-        val imageDescription = if (brightness < 8.0) {
-            "OBRAZ PRAWIE CZARNY"
-        } else {
-            "OBRAZ ODEBRANY"
-        }
-
+        val brightnessText = String.format(Locale.US, "%.1f", brightness)
         setStatus(
-            "$imageDescription | jasność: $brightnessText | " +
-                "klatki: $frameCount | OCR: $ocrAttempts"
+            (if (brightness < 8.0) "OBRAZ PRAWIE CZARNY" else "OBRAZ ODEBRANY") +
+                " | jasność: $brightnessText | pojedynczy odczyt"
         )
 
         try {
-
-            // Pierwszy przebieg: cały ekran.
-            recognizer.process(
-                InputImage.fromBitmap(bitmap, 0)
-            )
+            recognizer.process(InputImage.fromBitmap(bitmap, 0))
                 .addOnSuccessListener { fullResult ->
-
                     val fullText = fullResult.text.trim()
-
-                    // Sprawdzamy, czy jest to ekran szczegółów przedmiotu.
-                    val detailsCropRect = findDetailsCrop(
-                        fullResult,
-                        bitmap
-                    )
-
+                    val detailsCropRect = findDetailsCrop(fullResult, bitmap)
                     if (detailsCropRect != null) {
-
                         processDetailsCrop(
                             bitmap = bitmap,
                             cropRect = detailsCropRect,
@@ -480,9 +449,7 @@ class MarketCaptureService : Service() {
                             fullText = fullText,
                             brightnessText = brightnessText
                         )
-
                     } else {
-
                         processMarketListPriceCrop(
                             bitmap = bitmap,
                             fullResult = fullResult,
@@ -491,25 +458,93 @@ class MarketCaptureService : Service() {
                     }
                 }
                 .addOnFailureListener { error ->
-
-                    setStatus(
-                        "Błąd ML Kit OCR: ${error.message}"
-                    )
-
+                    setStatus("Błąd ML Kit OCR: ${error.message}")
                     finishFrame(bitmap)
                 }
-
         } catch (e: Exception) {
-
-            setStatus(
-                "Błąd uruchomienia OCR: ${e.message}"
-            )
-
+            setStatus("Błąd uruchomienia OCR: ${e.message}")
             finishFrame(bitmap)
         }
     }
 
-    // =========================================================
+    /**
+     * Pływający przycisk nad Albionem. Jest ukrywany przed przechwyceniem,
+     * aby nie zasłaniał cen i nie został rozpoznany przez OCR.
+     */
+    private fun createFloatingBubble() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &&
+            !android.provider.Settings.canDrawOverlays(this)
+        ) {
+            setStatus("Brak zgody na wyświetlanie dymka nad innymi aplikacjami.")
+            return
+        }
+        if (overlayView != null) return
+
+        try {
+            val wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
+            val bubble = TextView(this).apply {
+                text = "S"
+                textSize = 21f
+                setTextColor(Color.WHITE)
+                gravity = Gravity.CENTER
+                contentDescription = "Skanuj ekran Albion Market Scanner"
+                background = GradientDrawable().apply {
+                    shape = GradientDrawable.OVAL
+                    setColor(Color.rgb(42, 116, 210))
+                    setStroke(2, Color.WHITE)
+                }
+                elevation = 12f
+                setOnClickListener { requestSingleCapture() }
+            }
+            val size = (56 * resources.displayMetrics.density).toInt()
+            val params = WindowManager.LayoutParams(
+                size,
+                size,
+                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
+                    @Suppress("DEPRECATION")
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
+                    WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,
+                PixelFormat.TRANSLUCENT
+            ).apply {
+                gravity = Gravity.TOP or Gravity.END
+                x = (12 * resources.displayMetrics.density).toInt()
+                y = (220 * resources.displayMetrics.density).toInt()
+            }
+            wm.addView(bubble, params)
+            overlayWindowManager = wm
+            overlayView = bubble
+        } catch (e: Exception) {
+            setStatus("Nie udało się utworzyć dymka: ${e.message}")
+        }
+    }
+
+    private fun requestSingleCapture() {
+        if (processing.get() || captureRequested.get()) return
+        val reader = imageReader
+        val display = virtualDisplay
+        if (reader == null || display == null) {
+            setStatus("Przechwytywanie nie jest gotowe. Uruchom sesję ponownie.")
+            return
+        }
+
+        overlayView?.visibility = View.GONE
+        setStatus("Pobieranie pojedynczego obrazu…")
+        worker?.postDelayed({
+            if (processing.get()) {
+                overlayView?.visibility = View.VISIBLE
+                return@postDelayed
+            }
+            captureRequested.set(true)
+            try {
+                display.setSurface(reader.surface)
+            } catch (e: Exception) {
+                captureRequested.set(false)
+                overlayView?.visibility = View.VISIBLE
+                setStatus("Nie udało się wznowić obrazu: ${e.message}")
+            }
+        }, 180L)
+    }
+
     // DODATKOWY OCR WYCINKA SZCZEGÓŁÓW PRZEDMIOTU
     // =========================================================
 
@@ -1392,6 +1427,7 @@ class MarketCaptureService : Service() {
         }
 
         processing.set(false)
+        overlayView?.visibility = View.VISIBLE
     }
 
     // =========================================================
@@ -1728,6 +1764,13 @@ class MarketCaptureService : Service() {
         projectionCallback = null
 
         imageReader?.setOnImageAvailableListener(null, null)
+
+        overlayView?.let { view ->
+            try { overlayWindowManager?.removeView(view) } catch (_: Exception) { }
+        }
+        overlayView = null
+        overlayWindowManager = null
+        captureRequested.set(false)
 
         virtualDisplay?.release()
         imageReader?.close()
