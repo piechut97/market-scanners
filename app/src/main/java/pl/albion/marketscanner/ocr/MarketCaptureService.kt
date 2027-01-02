@@ -736,7 +736,7 @@ class MarketCaptureService : Service() {
         // Zachowujemy pełną szerokość kolumny cen. Nie przycinamy jej
         // do szerokości pojedynczej cyfry, ponieważ ceny mogą mieć
         // wiele cyfr i separatory tysięcy, np. 8,699,997.
-        val cropLeft = (headerBox.left + 10).coerceAtLeast(0)
+        val cropLeft = (headerBox.left + 15).coerceAtLeast(0)
         val cropRight = (headerBox.right + 80).coerceAtMost(bitmap.width)
 
         if (cropRight <= cropLeft) {
@@ -884,18 +884,23 @@ class MarketCaptureService : Service() {
                         val agreementText = when {
                             majority != null -> {
                                 val count = candidates.count { it == majority }
-                                "zgodność potwierdzona"
+                                "zgodność " + count + "/3"
                             }
                             validCandidates.isEmpty() -> "brak poprawnego odczytu"
                             else -> "brak zgodności — użyto wariantu zapasowego"
                         }
+
+                        val variantSummary = candidates.mapIndexed { i, candidate ->
+                            variantNames[i] + "=" + candidate.ifBlank { "?" }
+                        }.joinToString(" | ")
 
                         additionalTexts.add(
                             "WIERSZ " + (index + 1) + " KONTRAST: " + selectedText
                         )
                         additionalTexts.add(
                             "WIERSZ " + (index + 1) +
-                                " DIAGNOSTYKA: " + agreementText
+                                " DIAGNOSTYKA: " + agreementText +
+                                " | " + variantSummary
                         )
 
                         variants.forEachIndexed { i, variant ->
@@ -983,15 +988,21 @@ class MarketCaptureService : Service() {
      * Usuwa separatory, ale zachowuje wszystkie cyfry, także w dużych cenach.
      */
     private fun extractPriceDigits(text: String): String {
-        val matches = Regex(
-            "\\d[\\d, .]{0,24}"
-        ).findAll(text)
+        // Nie wycinamy cyfr z tekstu typu "E6", ponieważ litera może
+        // pochodzić z ikony srebra i oznaczać błędny odczyt całego pola.
+        // Akceptujemy wyłącznie samą liczbę z separatorami tysięcy.
+        val normalized = text
+            .trim()
+            .replace("\n", "")
+            .replace(" ", "")
+            .replace(",", "")
+            .replace(".", "")
 
-        return matches
-            .map { match -> match.value.filter { it.isDigit() } }
-            .filter { it.length in 1..12 }
-            .maxByOrNull { it.length }
-            .orEmpty()
+        if (!Regex("^\\d{1,12}$").matches(normalized)) {
+            return ""
+        }
+
+        return normalized
     }
 
     /**
