@@ -1,3 +1,4 @@
+
 package pl.albion.marketscanner.ocr
 
 import android.content.ContentValues
@@ -198,6 +199,36 @@ class OcrCaptureStore(context: Context) :
             while (c.moveToNext()) out += MarketOfferRecord(c.getLong(0),c.getLong(1),c.getLong(2),c.getString(3),c.getString(4),c.getString(5),c.getString(6),if(c.isNull(7)) null else c.getLong(7),if(c.isNull(8)) null else c.getLong(8),c.getFloat(9),c.getString(10))
         }
         return out
+    }
+
+    /**
+     * Unikalne nazwy przedmiotów z ostatnich 2 godzin, wyłącznie BW i ML.
+     * Ilość ofert nie jest używana w porównaniach.
+     */
+    fun getDistinctMarketItemNames(
+        limit: Int = 300,
+        since: Long = System.currentTimeMillis() - 2L.times(60L).times(60L).times(1000L)
+    ): List<String> {
+        val names = mutableListOf<String>()
+        readableDatabase.rawQuery(
+            """SELECT item_name
+               FROM market_offers
+               WHERE item_name IS NOT NULL
+                 AND TRIM(item_name) <> ''
+                 AND screen_kind = ?
+                 AND city IN (?, ?)
+                 AND captured_at >= ?
+               GROUP BY LOWER(TRIM(item_name))
+               ORDER BY MAX(captured_at) DESC
+               LIMIT ?""",
+            arrayOf("MARKET_LIST", "Bridgewatch", "Martlock", since.toString(), limit.coerceIn(1, 1000).toString())
+        ).use { cursor ->
+            while (cursor.moveToNext()) {
+                val name = cursor.getString(0)?.trim().orEmpty()
+                if (name.isNotBlank()) names += name
+            }
+        }
+        return names
     }
 
     fun getMarketOfferCount(): Long {

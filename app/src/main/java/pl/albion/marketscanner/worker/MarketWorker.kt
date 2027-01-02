@@ -1,3 +1,4 @@
+
 package pl.albion.marketscanner.worker
 
 import android.Manifest
@@ -13,11 +14,13 @@ import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import pl.albion.marketscanner.R
 import pl.albion.marketscanner.data.MarketScanner
+import pl.albion.marketscanner.ocr.OcrCaptureStore
 import pl.albion.marketscanner.util.SilverFormat
 
 class MarketWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result = try {
-        val result = MarketScanner().scan()
+        val ocrNames = OcrCaptureStore(applicationContext).getDistinctMarketItemNames()
+        val result = MarketScanner(applicationContext).scan(ocrNames)
         val prefs = applicationContext.getSharedPreferences("scanner", Context.MODE_PRIVATE)
         prefs.edit().putString("last_status", result.message)
             .putLong("last_scan", System.currentTimeMillis())
