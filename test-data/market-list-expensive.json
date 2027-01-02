@@ -1,38 +1,37 @@
 {
-  "id": 3524,
-  "capturedAt": 1798834625559,
+  "id": 3726,
+  "capturedAt": 1798882490889,
   "source": "android_mediaprojection",
-  "rawText": "Caerleontraderr\n12001200\n120 120\nAlbion Journal\nFirst Steps - Learning the Ropes\nUnlock all T4 VWeapons and Ofhands\n420\nSearch...\nItem\nBattle Mount\nBuy from Market\nGold Colossus Beetle\nGold Colossus Beetle\nGold Juggernaut\nGold Behemoth\nGold Behemoth\nGold Behemoth\nGold Roving Bastion\nTier 7\nDuration\n29 d 11h\n22 d 1 h\n29 d 18 h\n29 d 21h\n28 d0 h\n26 d 18 h\n27 d 14h\nEnc...\nPrice -Lowest\n3,222,185\ns4,222,189\n4,999,999\n5,999,993\n5,999,996\n5,999,997\n8,699,997\n14m\nQuality\nBuy\nBuy\nBuy\nBuy\nBuy\nBuy\nBuy\n3d\nW\nMartlock Market\n110\n20:17\nWIERSZ 1 KONTRAST: 3,222, 185\nWIERSZ 2 KONTRAST: 4,222, 189\nWIERSZ 3 KONTRAST: 4,999,999\nWIERSZ 4 KONTRAST: 5,999,993\nWIERSZ 5 KONTRAST: 5,999,996\nWIERSZ 6 KONTRAST: 5,999,997\nWIERSZ 7 KONTRAST: 8,699,997",
+  "rawText": "Caerleontraderr\n12001200\n120 120\nAlbion Journal\nFirst Steps - Learning the Ropes\nUnlock all T4. Weapons and Offhands\n420\nSearch...\nItem\nBattle Mount\nBuy from Market\nGold Colossus Beetle\nGold Colossus Beetle\nGold Juggernaut\nGold Behemoth\nGold Behemoth\nGold Behemoth\nGold Roving Bastion\nTier 7\nDuration\n28 d 22h\n21d 12h\n29 d 5 h\n29 d 8 h\n27 d i1h\n26 d 5 h\n27 d i h\nEnc..\nPrice - Lowest\n3,222, 1 85\n4,222, 1 89\n4.999,999\n5,999,993\n5,999,996\n5,999,997\n8,699,997\n14 M\nQuality\nBuy\nBuy\nBuy\nBuy\nBuy\nBuy\nBuy\n2d\nW\nMartlock Market\nO50\n09:34\nWIERSZ 1 KONTRAST: 3,222, 185\nWIERSZ 1 DIAGNOSTYKA: zgodność potwierdzona\nWIERSZ 2 KONTRAST: 4,222, 189\nWIERSZ 2 DIAGNOSTYKA: zgodność potwierdzona\nWIERSZ 3 KONTRAST: 4,999,999\nWIERSZ 3 DIAGNOSTYKA: zgodność potwierdzona\nWIERSZ 4 KONTRAST: 5,999,993\nWIERSZ 4 DIAGNOSTYKA: zgodność potwierdzona\nWIERSZ 5 KONTRAST: 5,999,996\nWIERSZ 5 DIAGNOSTYKA: zgodność potwierdzona\nWIERSZ 6 KONTRAST: (brak odczytu)\nWIERSZ 6 DIAGNOSTYKA: brak poprawnego odczytu\nWIERSZ 7 KONTRAST: (brak odczytu)\nWIERSZ 7 DIAGNOSTYKA: brak poprawnego odczytu",
   "numericCandidates": [
     "12001200",
     "120 120",
     "420",
-    "29",
-    "22",
-    "18",
     "28",
-    "26",
+    "29",
     "27",
-    "3,222,185",
-    "222,189",
-    "4,999,999",
+    "26",
+    "3,222, 1 85",
+    "4,222, 1 89",
+    "4.999,999",
     "5,999,993",
     "5,999,996",
     "5,999,997",
     "8,699,997",
-    "110",
-    "20",
-    "17",
+    "14",
+    "09",
+    "34",
     "3,222, 185",
-    "4,222, 189"
+    "4,222, 189",
+    "4,999,999"
   ],
   "screenWidth": 2856,
   "screenHeight": 1280,
   "ocrGeometry": {
     "coordinateSystem": "source_bitmap_pixels",
-    "blockCount": 53,
-    "lineCount": 57,
-    "elementCount": 104,
+    "blockCount": 51,
+    "lineCount": 55,
+    "elementCount": 108,
     "emptyTextCount": 0,
     "missingBoxCount": 0,
     "blocks": [
@@ -40,23 +39,23 @@
         "index": 0,
         "text": "Caerleontraderr\n12001200",
         "box": {
-          "left": 127,
-          "top": 39,
-          "right": 287,
-          "bottom": 87,
-          "width": 160,
-          "height": 48
+          "left": 128,
+          "top": 38,
+          "right": 286,
+          "bottom": 85,
+          "width": 158,
+          "height": 47
         },
         "lines": [
           {
             "index": 0,
             "text": "Caerleontraderr",
             "box": {
-              "left": 127,
+              "left": 128,
               "top": 39,
               "right": 287,
               "bottom": 55,
-              "width": 160,
+              "width": 159,
               "height": 16
             },
             "elements": [
@@ -64,11 +63,11 @@
                 "index": 0,
                 "text": "Caerleontraderr",
                 "box": {
-                  "left": 127,
+                  "left": 128,
                   "top": 39,
                   "right": 287,
                   "bottom": 55,
-                  "width": 160,
+                  "width": 159,
                   "height": 16
                 }
               }
@@ -78,11 +77,11 @@
             "index": 1,
             "text": "12001200",
             "box": {
-              "left": 163,
-              "top": 71,
-              "right": 269,
-              "bottom": 87,
-              "width": 106,
+              "left": 164,
+              "top": 69,
+              "right": 267,
+              "bottom": 85,
+              "width": 103,
               "height": 16
             },
             "elements": [
@@ -90,11 +89,11 @@
                 "index": 0,
                 "text": "12001200",
                 "box": {
-                  "left": 163,
-                  "top": 71,
-                  "right": 269,
-                  "bottom": 87,
-                  "width": 106,
+                  "left": 164,
+                  "top": 69,
+                  "right": 267,
+                  "bottom": 85,
+                  "width": 103,
                   "height": 16
                 }
               }
@@ -158,36 +157,36 @@
         "index": 2,
         "text": "Albion Journal",
         "box": {
-          "left": 305,
+          "left": 323,
           "top": 259,
           "right": 538,
-          "bottom": 295,
-          "width": 233,
-          "height": 36
+          "bottom": 297,
+          "width": 215,
+          "height": 38
         },
         "lines": [
           {
             "index": 0,
             "text": "Albion Journal",
             "box": {
-              "left": 305,
+              "left": 323,
               "top": 259,
               "right": 538,
-              "bottom": 295,
-              "width": 233,
-              "height": 36
+              "bottom": 297,
+              "width": 215,
+              "height": 38
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Albion",
                 "box": {
-                  "left": 305,
+                  "left": 323,
                   "top": 259,
-                  "right": 410,
-                  "bottom": 294,
-                  "width": 105,
-                  "height": 35
+                  "right": 424,
+                  "bottom": 296,
+                  "width": 101,
+                  "height": 37
                 }
               },
               {
@@ -195,11 +194,11 @@
                 "text": "Journal",
                 "box": {
                   "left": 424,
-                  "top": 261,
+                  "top": 260,
                   "right": 538,
-                  "bottom": 295,
+                  "bottom": 297,
                   "width": 114,
-                  "height": 34
+                  "height": 37
                 }
               }
             ]
@@ -208,7 +207,7 @@
       },
       {
         "index": 3,
-        "text": "First Steps - Learning the Ropes\nUnlock all T4 VWeapons and Ofhands",
+        "text": "First Steps - Learning the Ropes\nUnlock all T4. Weapons and Offhands",
         "box": {
           "left": 218,
           "top": 342,
@@ -282,11 +281,11 @@
                 "index": 4,
                 "text": "the",
                 "box": {
-                  "left": 492,
+                  "left": 491,
                   "top": 342,
                   "right": 532,
                   "bottom": 367,
-                  "width": 40,
+                  "width": 41,
                   "height": 25
                 }
               },
@@ -306,14 +305,14 @@
           },
           {
             "index": 1,
-            "text": "Unlock all T4 VWeapons and Ofhands",
+            "text": "Unlock all T4. Weapons and Offhands",
             "box": {
               "left": 218,
-              "top": 388,
+              "top": 386,
               "right": 670,
               "bottom": 416,
               "width": 452,
-              "height": 28
+              "height": 30
             },
             "elements": [
               {
@@ -321,47 +320,47 @@
                 "text": "Unlock",
                 "box": {
                   "left": 218,
-                  "top": 388,
+                  "top": 386,
                   "right": 302,
                   "bottom": 416,
                   "width": 84,
-                  "height": 28
+                  "height": 30
                 }
               },
               {
                 "index": 1,
                 "text": "all",
                 "box": {
-                  "left": 321,
-                  "top": 388,
+                  "left": 319,
+                  "top": 386,
                   "right": 347,
                   "bottom": 416,
-                  "width": 26,
-                  "height": 28
+                  "width": 28,
+                  "height": 30
                 }
               },
               {
                 "index": 2,
-                "text": "T4",
+                "text": "T4.",
                 "box": {
-                  "left": 347,
-                  "top": 388,
-                  "right": 376,
+                  "left": 356,
+                  "top": 386,
+                  "right": 385,
                   "bottom": 416,
                   "width": 29,
-                  "height": 28
+                  "height": 30
                 }
               },
               {
                 "index": 3,
-                "text": "VWeapons",
+                "text": "Weapons",
                 "box": {
                   "left": 384,
-                  "top": 388,
-                  "right": 501,
+                  "top": 386,
+                  "right": 499,
                   "bottom": 416,
-                  "width": 117,
-                  "height": 28
+                  "width": 115,
+                  "height": 30
                 }
               },
               {
@@ -369,23 +368,23 @@
                 "text": "and",
                 "box": {
                   "left": 507,
-                  "top": 388,
+                  "top": 386,
                   "right": 552,
                   "bottom": 416,
                   "width": 45,
-                  "height": 28
+                  "height": 30
                 }
               },
               {
                 "index": 5,
-                "text": "Ofhands",
+                "text": "Offhands",
                 "box": {
                   "left": 562,
-                  "top": 388,
+                  "top": 386,
                   "right": 670,
                   "bottom": 416,
                   "width": 108,
-                  "height": 28
+                  "height": 30
                 }
               }
             ]
@@ -436,36 +435,36 @@
         "index": 5,
         "text": "Search...",
         "box": {
-          "left": 1002,
+          "left": 1006,
           "top": 33,
           "right": 1117,
-          "bottom": 68,
-          "width": 115,
-          "height": 35
+          "bottom": 70,
+          "width": 111,
+          "height": 37
         },
         "lines": [
           {
             "index": 0,
             "text": "Search...",
             "box": {
-              "left": 1002,
+              "left": 1006,
               "top": 33,
               "right": 1117,
-              "bottom": 68,
-              "width": 115,
-              "height": 35
+              "bottom": 70,
+              "width": 111,
+              "height": 37
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Search...",
                 "box": {
-                  "left": 1002,
+                  "left": 1006,
                   "top": 33,
                   "right": 1117,
-                  "bottom": 68,
-                  "width": 115,
-                  "height": 35
+                  "bottom": 70,
+                  "width": 111,
+                  "height": 37
                 }
               }
             ]
@@ -632,36 +631,36 @@
         "index": 9,
         "text": "Gold Colossus Beetle",
         "box": {
-          "left": 972,
+          "left": 973,
           "top": 376,
           "right": 1201,
-          "bottom": 394,
-          "width": 229,
-          "height": 18
+          "bottom": 393,
+          "width": 228,
+          "height": 17
         },
         "lines": [
           {
             "index": 0,
             "text": "Gold Colossus Beetle",
             "box": {
-              "left": 972,
+              "left": 973,
               "top": 376,
               "right": 1201,
-              "bottom": 394,
-              "width": 229,
-              "height": 18
+              "bottom": 393,
+              "width": 228,
+              "height": 17
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Gold",
                 "box": {
-                  "left": 972,
+                  "left": 973,
                   "top": 376,
                   "right": 1023,
-                  "bottom": 394,
-                  "width": 51,
-                  "height": 18
+                  "bottom": 393,
+                  "width": 50,
+                  "height": 17
                 }
               },
               {
@@ -671,9 +670,9 @@
                   "left": 1030,
                   "top": 376,
                   "right": 1126,
-                  "bottom": 394,
+                  "bottom": 393,
                   "width": 96,
-                  "height": 18
+                  "height": 17
                 }
               },
               {
@@ -683,9 +682,9 @@
                   "left": 1134,
                   "top": 376,
                   "right": 1201,
-                  "bottom": 394,
+                  "bottom": 393,
                   "width": 67,
-                  "height": 18
+                  "height": 17
                 }
               }
             ]
@@ -696,60 +695,60 @@
         "index": 10,
         "text": "Gold Colossus Beetle",
         "box": {
-          "left": 973,
-          "top": 517,
-          "right": 1199,
+          "left": 972,
+          "top": 512,
+          "right": 1198,
           "bottom": 534,
           "width": 226,
-          "height": 17
+          "height": 22
         },
         "lines": [
           {
             "index": 0,
             "text": "Gold Colossus Beetle",
             "box": {
-              "left": 973,
-              "top": 517,
-              "right": 1199,
+              "left": 972,
+              "top": 512,
+              "right": 1198,
               "bottom": 534,
               "width": 226,
-              "height": 17
+              "height": 22
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Gold",
                 "box": {
-                  "left": 973,
-                  "top": 517,
+                  "left": 972,
+                  "top": 513,
                   "right": 1022,
-                  "bottom": 534,
-                  "width": 49,
-                  "height": 17
+                  "bottom": 532,
+                  "width": 50,
+                  "height": 19
                 }
               },
               {
                 "index": 1,
                 "text": "Colossus",
                 "box": {
-                  "left": 1030,
-                  "top": 517,
-                  "right": 1126,
+                  "left": 1029,
+                  "top": 513,
+                  "right": 1125,
                   "bottom": 534,
                   "width": 96,
-                  "height": 17
+                  "height": 21
                 }
               },
               {
                 "index": 2,
                 "text": "Beetle",
                 "box": {
-                  "left": 1134,
-                  "top": 517,
-                  "right": 1199,
+                  "left": 1133,
+                  "top": 514,
+                  "right": 1198,
                   "bottom": 534,
                   "width": 65,
-                  "height": 17
+                  "height": 20
                 }
               }
             ]
@@ -760,11 +759,11 @@
         "index": 11,
         "text": "Gold Juggernaut",
         "box": {
-          "left": 972,
-          "top": 655,
-          "right": 1156,
-          "bottom": 679,
-          "width": 184,
+          "left": 964,
+          "top": 653,
+          "right": 1157,
+          "bottom": 677,
+          "width": 193,
           "height": 24
         },
         "lines": [
@@ -772,11 +771,11 @@
             "index": 0,
             "text": "Gold Juggernaut",
             "box": {
-              "left": 972,
-              "top": 655,
-              "right": 1156,
-              "bottom": 679,
-              "width": 184,
+              "left": 964,
+              "top": 653,
+              "right": 1157,
+              "bottom": 677,
+              "width": 193,
               "height": 24
             },
             "elements": [
@@ -784,12 +783,12 @@
                 "index": 0,
                 "text": "Gold",
                 "box": {
-                  "left": 972,
-                  "top": 655,
+                  "left": 964,
+                  "top": 653,
                   "right": 1022,
-                  "bottom": 676,
-                  "width": 50,
-                  "height": 21
+                  "bottom": 675,
+                  "width": 58,
+                  "height": 22
                 }
               },
               {
@@ -797,10 +796,10 @@
                 "text": "Juggernaut",
                 "box": {
                   "left": 1030,
-                  "top": 656,
-                  "right": 1156,
-                  "bottom": 679,
-                  "width": 126,
+                  "top": 654,
+                  "right": 1157,
+                  "bottom": 677,
+                  "width": 127,
                   "height": 23
                 }
               }
@@ -813,10 +812,10 @@
         "text": "Gold Behemoth",
         "box": {
           "left": 973,
-          "top": 798,
-          "right": 1144,
-          "bottom": 815,
-          "width": 171,
+          "top": 797,
+          "right": 1145,
+          "bottom": 814,
+          "width": 172,
           "height": 17
         },
         "lines": [
@@ -825,10 +824,10 @@
             "text": "Gold Behemoth",
             "box": {
               "left": 973,
-              "top": 798,
-              "right": 1144,
-              "bottom": 815,
-              "width": 171,
+              "top": 797,
+              "right": 1145,
+              "bottom": 814,
+              "width": 172,
               "height": 17
             },
             "elements": [
@@ -837,9 +836,9 @@
                 "text": "Gold",
                 "box": {
                   "left": 973,
-                  "top": 798,
+                  "top": 797,
                   "right": 1022,
-                  "bottom": 815,
+                  "bottom": 814,
                   "width": 49,
                   "height": 17
                 }
@@ -849,10 +848,10 @@
                 "text": "Behemoth",
                 "box": {
                   "left": 1031,
-                  "top": 798,
-                  "right": 1144,
-                  "bottom": 815,
-                  "width": 113,
+                  "top": 797,
+                  "right": 1145,
+                  "bottom": 814,
+                  "width": 114,
                   "height": 17
                 }
               }
@@ -865,11 +864,11 @@
         "text": "Gold Behemoth",
         "box": {
           "left": 973,
-          "top": 938,
-          "right": 1144,
+          "top": 937,
+          "right": 1145,
           "bottom": 955,
-          "width": 171,
-          "height": 17
+          "width": 172,
+          "height": 18
         },
         "lines": [
           {
@@ -877,11 +876,11 @@
             "text": "Gold Behemoth",
             "box": {
               "left": 973,
-              "top": 938,
-              "right": 1144,
+              "top": 937,
+              "right": 1145,
               "bottom": 955,
-              "width": 171,
-              "height": 17
+              "width": 172,
+              "height": 18
             },
             "elements": [
               {
@@ -889,11 +888,11 @@
                 "text": "Gold",
                 "box": {
                   "left": 973,
-                  "top": 938,
+                  "top": 937,
                   "right": 1022,
                   "bottom": 955,
                   "width": 49,
-                  "height": 17
+                  "height": 18
                 }
               },
               {
@@ -901,11 +900,11 @@
                 "text": "Behemoth",
                 "box": {
                   "left": 1031,
-                  "top": 938,
-                  "right": 1144,
+                  "top": 937,
+                  "right": 1145,
                   "bottom": 955,
-                  "width": 113,
-                  "height": 17
+                  "width": 114,
+                  "height": 18
                 }
               }
             ]
@@ -916,36 +915,36 @@
         "index": 14,
         "text": "Gold Behemoth",
         "box": {
-          "left": 972,
+          "left": 973,
           "top": 1078,
-          "right": 1144,
-          "bottom": 1096,
-          "width": 172,
-          "height": 18
+          "right": 1143,
+          "bottom": 1095,
+          "width": 170,
+          "height": 17
         },
         "lines": [
           {
             "index": 0,
             "text": "Gold Behemoth",
             "box": {
-              "left": 972,
+              "left": 973,
               "top": 1078,
-              "right": 1144,
-              "bottom": 1096,
-              "width": 172,
-              "height": 18
+              "right": 1143,
+              "bottom": 1095,
+              "width": 170,
+              "height": 17
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Gold",
                 "box": {
-                  "left": 972,
+                  "left": 973,
                   "top": 1078,
-                  "right": 1023,
-                  "bottom": 1096,
-                  "width": 51,
-                  "height": 18
+                  "right": 1022,
+                  "bottom": 1095,
+                  "width": 49,
+                  "height": 17
                 }
               },
               {
@@ -954,10 +953,10 @@
                 "box": {
                   "left": 1031,
                   "top": 1078,
-                  "right": 1144,
-                  "bottom": 1096,
-                  "width": 113,
-                  "height": 18
+                  "right": 1143,
+                  "bottom": 1095,
+                  "width": 112,
+                  "height": 17
                 }
               }
             ]
@@ -969,11 +968,11 @@
         "text": "Gold Roving Bastion",
         "box": {
           "left": 973,
-          "top": 1219,
+          "top": 1218,
           "right": 1197,
           "bottom": 1240,
           "width": 224,
-          "height": 21
+          "height": 22
         },
         "lines": [
           {
@@ -981,11 +980,11 @@
             "text": "Gold Roving Bastion",
             "box": {
               "left": 973,
-              "top": 1219,
+              "top": 1218,
               "right": 1197,
               "bottom": 1240,
               "width": 224,
-              "height": 21
+              "height": 22
             },
             "elements": [
               {
@@ -993,11 +992,11 @@
                 "text": "Gold",
                 "box": {
                   "left": 973,
-                  "top": 1219,
-                  "right": 1023,
+                  "top": 1218,
+                  "right": 1022,
                   "bottom": 1240,
-                  "width": 50,
-                  "height": 21
+                  "width": 49,
+                  "height": 22
                 }
               },
               {
@@ -1005,11 +1004,11 @@
                 "text": "Roving",
                 "box": {
                   "left": 1031,
-                  "top": 1219,
-                  "right": 1108,
+                  "top": 1218,
+                  "right": 1110,
                   "bottom": 1240,
-                  "width": 77,
-                  "height": 21
+                  "width": 79,
+                  "height": 22
                 }
               },
               {
@@ -1017,11 +1016,11 @@
                 "text": "Bastion",
                 "box": {
                   "left": 1115,
-                  "top": 1219,
+                  "top": 1218,
                   "right": 1197,
                   "bottom": 1240,
                   "width": 82,
-                  "height": 21
+                  "height": 22
                 }
               }
             ]
@@ -1035,9 +1034,9 @@
           "left": 1308,
           "top": 115,
           "right": 1380,
-          "bottom": 137,
+          "bottom": 138,
           "width": 72,
-          "height": 22
+          "height": 23
         },
         "lines": [
           {
@@ -1047,9 +1046,9 @@
               "left": 1308,
               "top": 115,
               "right": 1380,
-              "bottom": 137,
+              "bottom": 138,
               "width": 72,
-              "height": 22
+              "height": 23
             },
             "elements": [
               {
@@ -1059,9 +1058,9 @@
                   "left": 1308,
                   "top": 115,
                   "right": 1359,
-                  "bottom": 137,
+                  "bottom": 138,
                   "width": 51,
-                  "height": 22
+                  "height": 23
                 }
               },
               {
@@ -1071,9 +1070,9 @@
                   "left": 1370,
                   "top": 115,
                   "right": 1380,
-                  "bottom": 137,
+                  "bottom": 138,
                   "width": 10,
-                  "height": 22
+                  "height": 23
                 }
               }
             ]
@@ -1085,11 +1084,11 @@
         "text": "Duration",
         "box": {
           "left": 1355,
-          "top": 263,
+          "top": 265,
           "right": 1437,
-          "bottom": 283,
+          "bottom": 282,
           "width": 82,
-          "height": 20
+          "height": 17
         },
         "lines": [
           {
@@ -1097,11 +1096,11 @@
             "text": "Duration",
             "box": {
               "left": 1355,
-              "top": 263,
+              "top": 265,
               "right": 1437,
-              "bottom": 283,
+              "bottom": 282,
               "width": 82,
-              "height": 20
+              "height": 17
             },
             "elements": [
               {
@@ -1109,11 +1108,11 @@
                 "text": "Duration",
                 "box": {
                   "left": 1355,
-                  "top": 263,
+                  "top": 265,
                   "right": 1437,
-                  "bottom": 283,
+                  "bottom": 282,
                   "width": 82,
-                  "height": 20
+                  "height": 17
                 }
               }
             ]
@@ -1122,62 +1121,62 @@
       },
       {
         "index": 18,
-        "text": "29 d 11h",
+        "text": "28 d 22h",
         "box": {
           "left": 1359,
-          "top": 373,
+          "top": 369,
           "right": 1455,
           "bottom": 395,
           "width": 96,
-          "height": 22
+          "height": 26
         },
         "lines": [
           {
             "index": 0,
-            "text": "29 d 11h",
+            "text": "28 d 22h",
             "box": {
               "left": 1359,
-              "top": 373,
+              "top": 369,
               "right": 1455,
               "bottom": 395,
               "width": 96,
-              "height": 22
+              "height": 26
             },
             "elements": [
               {
                 "index": 0,
-                "text": "29",
+                "text": "28",
                 "box": {
                   "left": 1359,
-                  "top": 373,
-                  "right": 1383,
-                  "bottom": 395,
-                  "width": 24,
-                  "height": 22
+                  "top": 370,
+                  "right": 1384,
+                  "bottom": 393,
+                  "width": 25,
+                  "height": 23
                 }
               },
               {
                 "index": 1,
                 "text": "d",
                 "box": {
-                  "left": 1398,
-                  "top": 373,
-                  "right": 1404,
-                  "bottom": 395,
+                  "left": 1395,
+                  "top": 370,
+                  "right": 1401,
+                  "bottom": 393,
                   "width": 6,
-                  "height": 22
+                  "height": 23
                 }
               },
               {
                 "index": 2,
-                "text": "11h",
+                "text": "22h",
                 "box": {
-                  "left": 1411,
-                  "top": 373,
+                  "left": 1407,
+                  "top": 371,
                   "right": 1455,
                   "bottom": 395,
-                  "width": 44,
-                  "height": 22
+                  "width": 48,
+                  "height": 24
                 }
               }
             ]
@@ -1186,74 +1185,50 @@
       },
       {
         "index": 19,
-        "text": "22 d 1 h",
+        "text": "21d 12h",
         "box": {
           "left": 1352,
-          "top": 517,
-          "right": 1440,
-          "bottom": 534,
-          "width": 88,
-          "height": 17
+          "top": 513,
+          "right": 1453,
+          "bottom": 535,
+          "width": 101,
+          "height": 22
         },
         "lines": [
           {
             "index": 0,
-            "text": "22 d 1 h",
+            "text": "21d 12h",
             "box": {
               "left": 1352,
-              "top": 517,
-              "right": 1440,
-              "bottom": 534,
-              "width": 88,
-              "height": 17
+              "top": 513,
+              "right": 1453,
+              "bottom": 535,
+              "width": 101,
+              "height": 22
             },
             "elements": [
               {
                 "index": 0,
-                "text": "22",
+                "text": "21d",
                 "box": {
                   "left": 1352,
-                  "top": 517,
-                  "right": 1378,
-                  "bottom": 534,
-                  "width": 26,
-                  "height": 17
+                  "top": 514,
+                  "right": 1397,
+                  "bottom": 535,
+                  "width": 45,
+                  "height": 21
                 }
               },
               {
                 "index": 1,
-                "text": "d",
+                "text": "12h",
                 "box": {
-                  "left": 1387,
-                  "top": 517,
-                  "right": 1400,
-                  "bottom": 534,
-                  "width": 13,
-                  "height": 17
-                }
-              },
-              {
-                "index": 2,
-                "text": "1",
-                "box": {
-                  "left": 1410,
-                  "top": 517,
-                  "right": 1417,
-                  "bottom": 534,
-                  "width": 7,
-                  "height": 17
-                }
-              },
-              {
-                "index": 3,
-                "text": "h",
-                "box": {
-                  "left": 1428,
-                  "top": 517,
-                  "right": 1440,
-                  "bottom": 534,
-                  "width": 12,
-                  "height": 17
+                  "left": 1409,
+                  "top": 513,
+                  "right": 1453,
+                  "bottom": 533,
+                  "width": 44,
+                  "height": 20
                 }
               }
             ]
@@ -1262,36 +1237,36 @@
       },
       {
         "index": 20,
-        "text": "29 d 18 h",
+        "text": "29 d 5 h",
         "box": {
-          "left": 1352,
-          "top": 657,
-          "right": 1455,
-          "bottom": 675,
-          "width": 103,
-          "height": 18
+          "left": 1351,
+          "top": 654,
+          "right": 1438,
+          "bottom": 674,
+          "width": 87,
+          "height": 20
         },
         "lines": [
           {
             "index": 0,
-            "text": "29 d 18 h",
+            "text": "29 d 5 h",
             "box": {
-              "left": 1352,
-              "top": 657,
-              "right": 1455,
-              "bottom": 675,
-              "width": 103,
-              "height": 18
+              "left": 1351,
+              "top": 654,
+              "right": 1438,
+              "bottom": 674,
+              "width": 87,
+              "height": 20
             },
             "elements": [
               {
                 "index": 0,
                 "text": "29",
                 "box": {
-                  "left": 1352,
-                  "top": 657,
-                  "right": 1379,
-                  "bottom": 675,
+                  "left": 1351,
+                  "top": 655,
+                  "right": 1378,
+                  "bottom": 673,
                   "width": 27,
                   "height": 18
                 }
@@ -1300,23 +1275,23 @@
                 "index": 1,
                 "text": "d",
                 "box": {
-                  "left": 1387,
-                  "top": 657,
-                  "right": 1400,
-                  "bottom": 675,
+                  "left": 1386,
+                  "top": 655,
+                  "right": 1399,
+                  "bottom": 673,
                   "width": 13,
                   "height": 18
                 }
               },
               {
                 "index": 2,
-                "text": "18",
+                "text": "5",
                 "box": {
-                  "left": 1411,
-                  "top": 657,
-                  "right": 1435,
-                  "bottom": 675,
-                  "width": 24,
+                  "left": 1407,
+                  "top": 655,
+                  "right": 1418,
+                  "bottom": 673,
+                  "width": 11,
                   "height": 18
                 }
               },
@@ -1324,11 +1299,11 @@
                 "index": 3,
                 "text": "h",
                 "box": {
-                  "left": 1444,
-                  "top": 657,
-                  "right": 1455,
-                  "bottom": 675,
-                  "width": 11,
+                  "left": 1426,
+                  "top": 656,
+                  "right": 1438,
+                  "bottom": 674,
+                  "width": 12,
                   "height": 18
                 }
               }
@@ -1338,62 +1313,74 @@
       },
       {
         "index": 21,
-        "text": "29 d 21h",
+        "text": "29 d 8 h",
         "box": {
-          "left": 1360,
-          "top": 794,
-          "right": 1455,
-          "bottom": 818,
-          "width": 95,
-          "height": 24
+          "left": 1352,
+          "top": 797,
+          "right": 1440,
+          "bottom": 814,
+          "width": 88,
+          "height": 17
         },
         "lines": [
           {
             "index": 0,
-            "text": "29 d 21h",
+            "text": "29 d 8 h",
             "box": {
-              "left": 1360,
-              "top": 794,
-              "right": 1455,
-              "bottom": 818,
-              "width": 95,
-              "height": 24
+              "left": 1352,
+              "top": 797,
+              "right": 1440,
+              "bottom": 814,
+              "width": 88,
+              "height": 17
             },
             "elements": [
               {
                 "index": 0,
                 "text": "29",
                 "box": {
-                  "left": 1360,
-                  "top": 794,
-                  "right": 1381,
-                  "bottom": 818,
-                  "width": 21,
-                  "height": 24
+                  "left": 1352,
+                  "top": 797,
+                  "right": 1379,
+                  "bottom": 814,
+                  "width": 27,
+                  "height": 17
                 }
               },
               {
                 "index": 1,
                 "text": "d",
                 "box": {
-                  "left": 1398,
-                  "top": 794,
-                  "right": 1405,
-                  "bottom": 818,
-                  "width": 7,
-                  "height": 24
+                  "left": 1387,
+                  "top": 797,
+                  "right": 1400,
+                  "bottom": 814,
+                  "width": 13,
+                  "height": 17
                 }
               },
               {
                 "index": 2,
-                "text": "21h",
+                "text": "8",
                 "box": {
                   "left": 1408,
-                  "top": 794,
-                  "right": 1455,
-                  "bottom": 818,
-                  "width": 47,
-                  "height": 24
+                  "top": 797,
+                  "right": 1419,
+                  "bottom": 814,
+                  "width": 11,
+                  "height": 17
+                }
+              },
+              {
+                "index": 3,
+                "text": "h",
+                "box": {
+                  "left": 1428,
+                  "top": 797,
+                  "right": 1440,
+                  "bottom": 814,
+                  "width": 12,
+                  "height": 17
                 }
               }
             ]
@@ -1402,61 +1389,61 @@
       },
       {
         "index": 22,
-        "text": "28 d0 h",
+        "text": "27 d i1h",
         "box": {
-          "left": 1352,
-          "top": 937,
-          "right": 1445,
-          "bottom": 959,
-          "width": 93,
-          "height": 22
+          "left": 1360,
+          "top": 934,
+          "right": 1455,
+          "bottom": 957,
+          "width": 95,
+          "height": 23
         },
         "lines": [
           {
             "index": 0,
-            "text": "28 d0 h",
+            "text": "27 d i1h",
             "box": {
-              "left": 1352,
-              "top": 937,
-              "right": 1445,
-              "bottom": 959,
-              "width": 93,
-              "height": 22
+              "left": 1360,
+              "top": 934,
+              "right": 1455,
+              "bottom": 957,
+              "width": 95,
+              "height": 23
             },
             "elements": [
               {
                 "index": 0,
-                "text": "28",
+                "text": "27",
                 "box": {
-                  "left": 1352,
-                  "top": 937,
-                  "right": 1379,
-                  "bottom": 959,
-                  "width": 27,
-                  "height": 22
+                  "left": 1360,
+                  "top": 935,
+                  "right": 1383,
+                  "bottom": 956,
+                  "width": 23,
+                  "height": 21
                 }
               },
               {
                 "index": 1,
-                "text": "d0",
+                "text": "d",
                 "box": {
-                  "left": 1392,
-                  "top": 937,
-                  "right": 1429,
-                  "bottom": 959,
-                  "width": 37,
-                  "height": 22
+                  "left": 1397,
+                  "top": 935,
+                  "right": 1403,
+                  "bottom": 956,
+                  "width": 6,
+                  "height": 21
                 }
               },
               {
                 "index": 2,
-                "text": "h",
+                "text": "i1h",
                 "box": {
-                  "left": 1439,
-                  "top": 937,
-                  "right": 1445,
-                  "bottom": 959,
-                  "width": 6,
+                  "left": 1410,
+                  "top": 935,
+                  "right": 1455,
+                  "bottom": 957,
+                  "width": 45,
                   "height": 22
                 }
               }
@@ -1466,25 +1453,25 @@
       },
       {
         "index": 23,
-        "text": "26 d 18 h",
+        "text": "26 d 5 h",
         "box": {
           "left": 1352,
-          "top": 1079,
-          "right": 1455,
-          "bottom": 1096,
-          "width": 103,
+          "top": 1078,
+          "right": 1440,
+          "bottom": 1095,
+          "width": 88,
           "height": 17
         },
         "lines": [
           {
             "index": 0,
-            "text": "26 d 18 h",
+            "text": "26 d 5 h",
             "box": {
               "left": 1352,
-              "top": 1079,
-              "right": 1455,
-              "bottom": 1096,
-              "width": 103,
+              "top": 1078,
+              "right": 1440,
+              "bottom": 1095,
+              "width": 88,
               "height": 17
             },
             "elements": [
@@ -1493,9 +1480,9 @@
                 "text": "26",
                 "box": {
                   "left": 1352,
-                  "top": 1079,
+                  "top": 1078,
                   "right": 1379,
-                  "bottom": 1096,
+                  "bottom": 1095,
                   "width": 27,
                   "height": 17
                 }
@@ -1505,22 +1492,22 @@
                 "text": "d",
                 "box": {
                   "left": 1387,
-                  "top": 1079,
+                  "top": 1078,
                   "right": 1399,
-                  "bottom": 1096,
+                  "bottom": 1095,
                   "width": 12,
                   "height": 17
                 }
               },
               {
                 "index": 2,
-                "text": "18",
+                "text": "5",
                 "box": {
-                  "left": 1411,
-                  "top": 1079,
-                  "right": 1435,
-                  "bottom": 1096,
-                  "width": 24,
+                  "left": 1408,
+                  "top": 1078,
+                  "right": 1418,
+                  "bottom": 1095,
+                  "width": 10,
                   "height": 17
                 }
               },
@@ -1528,11 +1515,11 @@
                 "index": 3,
                 "text": "h",
                 "box": {
-                  "left": 1444,
-                  "top": 1079,
-                  "right": 1455,
-                  "bottom": 1096,
-                  "width": 11,
+                  "left": 1428,
+                  "top": 1078,
+                  "right": 1440,
+                  "bottom": 1095,
+                  "width": 12,
                   "height": 17
                 }
               }
@@ -1542,62 +1529,74 @@
       },
       {
         "index": 24,
-        "text": "27 d 14h",
+        "text": "27 d i h",
         "box": {
-          "left": 1352,
-          "top": 1219,
-          "right": 1455,
-          "bottom": 1236,
-          "width": 103,
-          "height": 17
+          "left": 1351,
+          "top": 1216,
+          "right": 1439,
+          "bottom": 1235,
+          "width": 88,
+          "height": 19
         },
         "lines": [
           {
             "index": 0,
-            "text": "27 d 14h",
+            "text": "27 d i h",
             "box": {
-              "left": 1352,
-              "top": 1219,
-              "right": 1455,
-              "bottom": 1236,
-              "width": 103,
-              "height": 17
+              "left": 1351,
+              "top": 1216,
+              "right": 1439,
+              "bottom": 1235,
+              "width": 88,
+              "height": 19
             },
             "elements": [
               {
                 "index": 0,
                 "text": "27",
                 "box": {
-                  "left": 1352,
-                  "top": 1219,
-                  "right": 1378,
-                  "bottom": 1236,
+                  "left": 1351,
+                  "top": 1217,
+                  "right": 1377,
+                  "bottom": 1235,
                   "width": 26,
-                  "height": 17
+                  "height": 18
                 }
               },
               {
                 "index": 1,
                 "text": "d",
                 "box": {
-                  "left": 1387,
-                  "top": 1219,
-                  "right": 1400,
-                  "bottom": 1236,
+                  "left": 1385,
+                  "top": 1217,
+                  "right": 1398,
+                  "bottom": 1235,
                   "width": 13,
-                  "height": 17
+                  "height": 18
                 }
               },
               {
                 "index": 2,
-                "text": "14h",
+                "text": "i",
                 "box": {
-                  "left": 1411,
-                  "top": 1219,
-                  "right": 1455,
-                  "bottom": 1236,
-                  "width": 44,
-                  "height": 17
+                  "left": 1410,
+                  "top": 1217,
+                  "right": 1416,
+                  "bottom": 1235,
+                  "width": 6,
+                  "height": 18
+                }
+              },
+              {
+                "index": 3,
+                "text": "h",
+                "box": {
+                  "left": 1427,
+                  "top": 1217,
+                  "right": 1439,
+                  "bottom": 1235,
+                  "width": 12,
+                  "height": 18
                 }
               }
             ]
@@ -1606,37 +1605,37 @@
       },
       {
         "index": 25,
-        "text": "Enc...",
+        "text": "Enc..",
         "box": {
-          "left": 1548,
+          "left": 1547,
           "top": 116,
-          "right": 1615,
+          "right": 1616,
           "bottom": 138,
-          "width": 67,
+          "width": 69,
           "height": 22
         },
         "lines": [
           {
             "index": 0,
-            "text": "Enc...",
+            "text": "Enc..",
             "box": {
-              "left": 1548,
+              "left": 1547,
               "top": 116,
-              "right": 1615,
+              "right": 1616,
               "bottom": 138,
-              "width": 67,
+              "width": 69,
               "height": 22
             },
             "elements": [
               {
                 "index": 0,
-                "text": "Enc...",
+                "text": "Enc..",
                 "box": {
-                  "left": 1548,
+                  "left": 1547,
                   "top": 116,
-                  "right": 1615,
+                  "right": 1616,
                   "bottom": 138,
-                  "width": 67,
+                  "width": 69,
                   "height": 22
                 }
               }
@@ -1646,50 +1645,62 @@
       },
       {
         "index": 26,
-        "text": "Price -Lowest",
+        "text": "Price - Lowest",
         "box": {
-          "left": 1575,
-          "top": 261,
-          "right": 1690,
+          "left": 1566,
+          "top": 263,
+          "right": 1686,
           "bottom": 285,
-          "width": 115,
-          "height": 24
+          "width": 120,
+          "height": 22
         },
         "lines": [
           {
             "index": 0,
-            "text": "Price -Lowest",
+            "text": "Price - Lowest",
             "box": {
-              "left": 1575,
-              "top": 261,
-              "right": 1690,
+              "left": 1566,
+              "top": 263,
+              "right": 1686,
               "bottom": 285,
-              "width": 115,
-              "height": 24
+              "width": 120,
+              "height": 22
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Price",
                 "box": {
-                  "left": 1575,
-                  "top": 261,
-                  "right": 1613,
-                  "bottom": 281,
-                  "width": 38,
-                  "height": 20
+                  "left": 1566,
+                  "top": 263,
+                  "right": 1609,
+                  "bottom": 282,
+                  "width": 43,
+                  "height": 19
                 }
               },
               {
                 "index": 1,
-                "text": "-Lowest",
+                "text": "-",
                 "box": {
-                  "left": 1617,
-                  "top": 263,
-                  "right": 1690,
+                  "left": 1615,
+                  "top": 265,
+                  "right": 1620,
+                  "bottom": 282,
+                  "width": 5,
+                  "height": 17
+                }
+              },
+              {
+                "index": 2,
+                "text": "Lowest",
+                "box": {
+                  "left": 1626,
+                  "top": 265,
+                  "right": 1686,
                   "bottom": 285,
-                  "width": 73,
-                  "height": 22
+                  "width": 60,
+                  "height": 20
                 }
               }
             ]
@@ -1698,38 +1709,62 @@
       },
       {
         "index": 27,
-        "text": "3,222,185",
+        "text": "3,222, 1 85",
         "box": {
           "left": 1597,
-          "top": 374,
+          "top": 370,
           "right": 1713,
-          "bottom": 397,
+          "bottom": 398,
           "width": 116,
-          "height": 23
+          "height": 28
         },
         "lines": [
           {
             "index": 0,
-            "text": "3,222,185",
+            "text": "3,222, 1 85",
             "box": {
               "left": 1597,
-              "top": 374,
+              "top": 370,
               "right": 1713,
-              "bottom": 397,
+              "bottom": 398,
               "width": 116,
-              "height": 23
+              "height": 28
             },
             "elements": [
               {
                 "index": 0,
-                "text": "3,222,185",
+                "text": "3,222,",
                 "box": {
                   "left": 1597,
-                  "top": 374,
+                  "top": 370,
+                  "right": 1668,
+                  "bottom": 398,
+                  "width": 71,
+                  "height": 28
+                }
+              },
+              {
+                "index": 1,
+                "text": "1",
+                "box": {
+                  "left": 1682,
+                  "top": 372,
+                  "right": 1690,
+                  "bottom": 398,
+                  "width": 8,
+                  "height": 26
+                }
+              },
+              {
+                "index": 2,
+                "text": "85",
+                "box": {
+                  "left": 1688,
+                  "top": 372,
                   "right": 1713,
-                  "bottom": 397,
-                  "width": 116,
-                  "height": 23
+                  "bottom": 398,
+                  "width": 25,
+                  "height": 26
                 }
               }
             ]
@@ -1738,38 +1773,62 @@
       },
       {
         "index": 28,
-        "text": "s4,222,189",
+        "text": "4,222, 1 89",
         "box": {
-          "left": 1563,
-          "top": 510,
-          "right": 1713,
-          "bottom": 538,
-          "width": 150,
-          "height": 28
+          "left": 1597,
+          "top": 517,
+          "right": 1715,
+          "bottom": 536,
+          "width": 118,
+          "height": 19
         },
         "lines": [
           {
             "index": 0,
-            "text": "s4,222,189",
+            "text": "4,222, 1 89",
             "box": {
-              "left": 1563,
-              "top": 510,
-              "right": 1713,
-              "bottom": 538,
-              "width": 150,
-              "height": 28
+              "left": 1597,
+              "top": 517,
+              "right": 1715,
+              "bottom": 536,
+              "width": 118,
+              "height": 19
             },
             "elements": [
               {
                 "index": 0,
-                "text": "s4,222,189",
+                "text": "4,222,",
                 "box": {
-                  "left": 1563,
-                  "top": 510,
-                  "right": 1713,
-                  "bottom": 538,
-                  "width": 150,
-                  "height": 28
+                  "left": 1597,
+                  "top": 517,
+                  "right": 1669,
+                  "bottom": 536,
+                  "width": 72,
+                  "height": 19
+                }
+              },
+              {
+                "index": 1,
+                "text": "1",
+                "box": {
+                  "left": 1676,
+                  "top": 517,
+                  "right": 1682,
+                  "bottom": 536,
+                  "width": 6,
+                  "height": 19
+                }
+              },
+              {
+                "index": 2,
+                "text": "89",
+                "box": {
+                  "left": 1689,
+                  "top": 517,
+                  "right": 1715,
+                  "bottom": 536,
+                  "width": 26,
+                  "height": 19
                 }
               }
             ]
@@ -1778,38 +1837,38 @@
       },
       {
         "index": 29,
-        "text": "4,999,999",
+        "text": "4.999,999",
         "box": {
           "left": 1597,
-          "top": 656,
-          "right": 1714,
+          "top": 658,
+          "right": 1715,
           "bottom": 677,
-          "width": 117,
-          "height": 21
+          "width": 118,
+          "height": 19
         },
         "lines": [
           {
             "index": 0,
-            "text": "4,999,999",
+            "text": "4.999,999",
             "box": {
               "left": 1597,
-              "top": 656,
-              "right": 1714,
+              "top": 658,
+              "right": 1715,
               "bottom": 677,
-              "width": 117,
-              "height": 21
+              "width": 118,
+              "height": 19
             },
             "elements": [
               {
                 "index": 0,
-                "text": "4,999,999",
+                "text": "4.999,999",
                 "box": {
                   "left": 1597,
-                  "top": 656,
-                  "right": 1714,
+                  "top": 658,
+                  "right": 1715,
                   "bottom": 677,
-                  "width": 117,
-                  "height": 21
+                  "width": 118,
+                  "height": 19
                 }
               }
             ]
@@ -1821,11 +1880,11 @@
         "text": "5,999,993",
         "box": {
           "left": 1598,
-          "top": 799,
-          "right": 1714,
-          "bottom": 818,
-          "width": 116,
-          "height": 19
+          "top": 794,
+          "right": 1712,
+          "bottom": 817,
+          "width": 114,
+          "height": 23
         },
         "lines": [
           {
@@ -1833,11 +1892,11 @@
             "text": "5,999,993",
             "box": {
               "left": 1598,
-              "top": 799,
-              "right": 1714,
-              "bottom": 818,
-              "width": 116,
-              "height": 19
+              "top": 794,
+              "right": 1712,
+              "bottom": 817,
+              "width": 114,
+              "height": 23
             },
             "elements": [
               {
@@ -1845,11 +1904,11 @@
                 "text": "5,999,993",
                 "box": {
                   "left": 1598,
-                  "top": 799,
-                  "right": 1714,
-                  "bottom": 818,
-                  "width": 116,
-                  "height": 19
+                  "top": 794,
+                  "right": 1712,
+                  "bottom": 817,
+                  "width": 114,
+                  "height": 23
                 }
               }
             ]
@@ -1861,11 +1920,11 @@
         "text": "5,999,996",
         "box": {
           "left": 1598,
-          "top": 939,
-          "right": 1715,
-          "bottom": 958,
-          "width": 117,
-          "height": 19
+          "top": 935,
+          "right": 1713,
+          "bottom": 957,
+          "width": 115,
+          "height": 22
         },
         "lines": [
           {
@@ -1873,11 +1932,11 @@
             "text": "5,999,996",
             "box": {
               "left": 1598,
-              "top": 939,
-              "right": 1715,
-              "bottom": 958,
-              "width": 117,
-              "height": 19
+              "top": 935,
+              "right": 1713,
+              "bottom": 957,
+              "width": 115,
+              "height": 22
             },
             "elements": [
               {
@@ -1885,11 +1944,11 @@
                 "text": "5,999,996",
                 "box": {
                   "left": 1598,
-                  "top": 939,
-                  "right": 1715,
-                  "bottom": 958,
-                  "width": 117,
-                  "height": 19
+                  "top": 935,
+                  "right": 1713,
+                  "bottom": 957,
+                  "width": 115,
+                  "height": 22
                 }
               }
             ]
@@ -1901,10 +1960,10 @@
         "text": "5,999,997",
         "box": {
           "left": 1598,
-          "top": 1076,
-          "right": 1711,
-          "bottom": 1098,
-          "width": 113,
+          "top": 1075,
+          "right": 1712,
+          "bottom": 1097,
+          "width": 114,
           "height": 22
         },
         "lines": [
@@ -1913,10 +1972,10 @@
             "text": "5,999,997",
             "box": {
               "left": 1598,
-              "top": 1076,
-              "right": 1711,
-              "bottom": 1098,
-              "width": 113,
+              "top": 1075,
+              "right": 1712,
+              "bottom": 1097,
+              "width": 114,
               "height": 22
             },
             "elements": [
@@ -1925,10 +1984,10 @@
                 "text": "5,999,997",
                 "box": {
                   "left": 1598,
-                  "top": 1076,
-                  "right": 1711,
-                  "bottom": 1098,
-                  "width": 113,
+                  "top": 1075,
+                  "right": 1712,
+                  "bottom": 1097,
+                  "width": 114,
                   "height": 22
                 }
               }
@@ -1941,9 +2000,9 @@
         "text": "8,699,997",
         "box": {
           "left": 1598,
-          "top": 1220,
+          "top": 1219,
           "right": 1714,
-          "bottom": 1239,
+          "bottom": 1238,
           "width": 116,
           "height": 19
         },
@@ -1953,9 +2012,9 @@
             "text": "8,699,997",
             "box": {
               "left": 1598,
-              "top": 1220,
+              "top": 1219,
               "right": 1714,
-              "bottom": 1239,
+              "bottom": 1238,
               "width": 116,
               "height": 19
             },
@@ -1965,9 +2024,9 @@
                 "text": "8,699,997",
                 "box": {
                   "left": 1598,
-                  "top": 1220,
+                  "top": 1219,
                   "right": 1714,
-                  "bottom": 1239,
+                  "bottom": 1238,
                   "width": 116,
                   "height": 19
                 }
@@ -1978,38 +2037,50 @@
       },
       {
         "index": 34,
-        "text": "14m",
+        "text": "14 M",
         "box": {
-          "left": 1877,
-          "top": 28,
-          "right": 1971,
-          "bottom": 71,
-          "width": 94,
-          "height": 43
+          "left": 1880,
+          "top": 26,
+          "right": 1963,
+          "bottom": 67,
+          "width": 83,
+          "height": 41
         },
         "lines": [
           {
             "index": 0,
-            "text": "14m",
+            "text": "14 M",
             "box": {
-              "left": 1877,
-              "top": 28,
-              "right": 1971,
-              "bottom": 71,
-              "width": 94,
-              "height": 43
+              "left": 1880,
+              "top": 26,
+              "right": 1963,
+              "bottom": 67,
+              "width": 83,
+              "height": 41
             },
             "elements": [
               {
                 "index": 0,
-                "text": "14m",
+                "text": "14",
                 "box": {
-                  "left": 1877,
-                  "top": 28,
-                  "right": 1971,
-                  "bottom": 71,
-                  "width": 94,
-                  "height": 43
+                  "left": 1880,
+                  "top": 27,
+                  "right": 1925,
+                  "bottom": 66,
+                  "width": 45,
+                  "height": 39
+                }
+              },
+              {
+                "index": 1,
+                "text": "M",
+                "box": {
+                  "left": 1929,
+                  "top": 27,
+                  "right": 1963,
+                  "bottom": 66,
+                  "width": 34,
+                  "height": 39
                 }
               }
             ]
@@ -2060,11 +2131,11 @@
         "index": 36,
         "text": "Buy",
         "box": {
-          "left": 1897,
-          "top": 373,
+          "left": 1898,
+          "top": 372,
           "right": 1938,
-          "bottom": 398,
-          "width": 41,
+          "bottom": 397,
+          "width": 40,
           "height": 25
         },
         "lines": [
@@ -2072,11 +2143,11 @@
             "index": 0,
             "text": "Buy",
             "box": {
-              "left": 1897,
-              "top": 373,
+              "left": 1898,
+              "top": 372,
               "right": 1938,
-              "bottom": 398,
-              "width": 41,
+              "bottom": 397,
+              "width": 40,
               "height": 25
             },
             "elements": [
@@ -2084,11 +2155,11 @@
                 "index": 0,
                 "text": "Buy",
                 "box": {
-                  "left": 1897,
-                  "top": 373,
+                  "left": 1898,
+                  "top": 372,
                   "right": 1938,
-                  "bottom": 398,
-                  "width": 41,
+                  "bottom": 397,
+                  "width": 40,
                   "height": 25
                 }
               }
@@ -2101,11 +2172,11 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 514,
-          "right": 1937,
-          "bottom": 539,
-          "width": 40,
-          "height": 25
+          "top": 511,
+          "right": 1936,
+          "bottom": 538,
+          "width": 39,
+          "height": 27
         },
         "lines": [
           {
@@ -2113,11 +2184,11 @@
             "text": "Buy",
             "box": {
               "left": 1897,
-              "top": 514,
-              "right": 1937,
-              "bottom": 539,
-              "width": 40,
-              "height": 25
+              "top": 511,
+              "right": 1936,
+              "bottom": 538,
+              "width": 39,
+              "height": 27
             },
             "elements": [
               {
@@ -2125,11 +2196,11 @@
                 "text": "Buy",
                 "box": {
                   "left": 1897,
-                  "top": 514,
-                  "right": 1937,
-                  "bottom": 539,
-                  "width": 40,
-                  "height": 25
+                  "top": 511,
+                  "right": 1936,
+                  "bottom": 538,
+                  "width": 39,
+                  "height": 27
                 }
               }
             ]
@@ -2141,10 +2212,10 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 654,
-          "right": 1936,
-          "bottom": 679,
-          "width": 39,
+          "top": 652,
+          "right": 1937,
+          "bottom": 677,
+          "width": 40,
           "height": 25
         },
         "lines": [
@@ -2153,10 +2224,10 @@
             "text": "Buy",
             "box": {
               "left": 1897,
-              "top": 654,
-              "right": 1936,
-              "bottom": 679,
-              "width": 39,
+              "top": 652,
+              "right": 1937,
+              "bottom": 677,
+              "width": 40,
               "height": 25
             },
             "elements": [
@@ -2165,10 +2236,10 @@
                 "text": "Buy",
                 "box": {
                   "left": 1897,
-                  "top": 654,
-                  "right": 1936,
-                  "bottom": 679,
-                  "width": 39,
+                  "top": 652,
+                  "right": 1937,
+                  "bottom": 677,
+                  "width": 40,
                   "height": 25
                 }
               }
@@ -2180,36 +2251,36 @@
         "index": 39,
         "text": "Buy",
         "box": {
-          "left": 1898,
-          "top": 794,
+          "left": 1897,
+          "top": 793,
           "right": 1938,
           "bottom": 819,
-          "width": 40,
-          "height": 25
+          "width": 41,
+          "height": 26
         },
         "lines": [
           {
             "index": 0,
             "text": "Buy",
             "box": {
-              "left": 1898,
-              "top": 794,
+              "left": 1897,
+              "top": 793,
               "right": 1938,
               "bottom": 819,
-              "width": 40,
-              "height": 25
+              "width": 41,
+              "height": 26
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Buy",
                 "box": {
-                  "left": 1898,
-                  "top": 794,
+                  "left": 1897,
+                  "top": 793,
                   "right": 1938,
                   "bottom": 819,
-                  "width": 40,
-                  "height": 25
+                  "width": 41,
+                  "height": 26
                 }
               }
             ]
@@ -2221,9 +2292,9 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 935,
+          "top": 934,
           "right": 1938,
-          "bottom": 960,
+          "bottom": 959,
           "width": 41,
           "height": 25
         },
@@ -2233,9 +2304,9 @@
             "text": "Buy",
             "box": {
               "left": 1897,
-              "top": 935,
+              "top": 934,
               "right": 1938,
-              "bottom": 960,
+              "bottom": 959,
               "width": 41,
               "height": 25
             },
@@ -2245,9 +2316,9 @@
                 "text": "Buy",
                 "box": {
                   "left": 1897,
-                  "top": 935,
+                  "top": 934,
                   "right": 1938,
-                  "bottom": 960,
+                  "bottom": 959,
                   "width": 41,
                   "height": 25
                 }
@@ -2260,36 +2331,36 @@
         "index": 41,
         "text": "Buy",
         "box": {
-          "left": 1897,
-          "top": 1073,
+          "left": 1898,
+          "top": 1072,
           "right": 1938,
           "bottom": 1100,
-          "width": 41,
-          "height": 27
+          "width": 40,
+          "height": 28
         },
         "lines": [
           {
             "index": 0,
             "text": "Buy",
             "box": {
-              "left": 1897,
-              "top": 1073,
+              "left": 1898,
+              "top": 1072,
               "right": 1938,
               "bottom": 1100,
-              "width": 41,
-              "height": 27
+              "width": 40,
+              "height": 28
             },
             "elements": [
               {
                 "index": 0,
                 "text": "Buy",
                 "box": {
-                  "left": 1897,
-                  "top": 1073,
+                  "left": 1898,
+                  "top": 1072,
                   "right": 1938,
                   "bottom": 1100,
-                  "width": 41,
-                  "height": 27
+                  "width": 40,
+                  "height": 28
                 }
               }
             ]
@@ -2301,10 +2372,10 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 1216,
-          "right": 1935,
-          "bottom": 1241,
-          "width": 38,
+          "top": 1214,
+          "right": 1937,
+          "bottom": 1239,
+          "width": 40,
           "height": 25
         },
         "lines": [
@@ -2313,10 +2384,10 @@
             "text": "Buy",
             "box": {
               "left": 1897,
-              "top": 1216,
-              "right": 1935,
-              "bottom": 1241,
-              "width": 38,
+              "top": 1214,
+              "right": 1937,
+              "bottom": 1239,
+              "width": 40,
               "height": 25
             },
             "elements": [
@@ -2325,10 +2396,10 @@
                 "text": "Buy",
                 "box": {
                   "left": 1897,
-                  "top": 1216,
-                  "right": 1935,
-                  "bottom": 1241,
-                  "width": 38,
+                  "top": 1214,
+                  "right": 1937,
+                  "bottom": 1239,
+                  "width": 40,
                   "height": 25
                 }
               }
@@ -2338,7 +2409,7 @@
       },
       {
         "index": 43,
-        "text": "3d",
+        "text": "2d",
         "box": {
           "left": 2369,
           "top": 95,
@@ -2350,7 +2421,7 @@
         "lines": [
           {
             "index": 0,
-            "text": "3d",
+            "text": "2d",
             "box": {
               "left": 2369,
               "top": 95,
@@ -2362,7 +2433,7 @@
             "elements": [
               {
                 "index": 0,
-                "text": "3d",
+                "text": "2d",
                 "box": {
                   "left": 2369,
                   "top": 95,
@@ -2380,36 +2451,36 @@
         "index": 44,
         "text": "W",
         "box": {
-          "left": 2338,
+          "left": 2339,
           "top": 236,
-          "right": 2384,
-          "bottom": 273,
-          "width": 46,
-          "height": 37
+          "right": 2383,
+          "bottom": 272,
+          "width": 44,
+          "height": 36
         },
         "lines": [
           {
             "index": 0,
             "text": "W",
             "box": {
-              "left": 2338,
+              "left": 2339,
               "top": 236,
-              "right": 2384,
-              "bottom": 273,
-              "width": 46,
-              "height": 37
+              "right": 2383,
+              "bottom": 272,
+              "width": 44,
+              "height": 36
             },
             "elements": [
               {
                 "index": 0,
                 "text": "W",
                 "box": {
-                  "left": 2338,
+                  "left": 2339,
                   "top": 236,
-                  "right": 2384,
-                  "bottom": 273,
-                  "width": 46,
-                  "height": 37
+                  "right": 2383,
+                  "bottom": 272,
+                  "width": 44,
+                  "height": 36
                 }
               }
             ]
@@ -2418,14 +2489,14 @@
       },
       {
         "index": 45,
-        "text": "Martlock Market\n110\n20:17",
+        "text": "Martlock Market\nO50\n09:34",
         "box": {
-          "left": 2477,
+          "left": 2455,
           "top": 30,
-          "right": 2719,
-          "bottom": 92,
-          "width": 242,
-          "height": 62
+          "right": 2721,
+          "bottom": 93,
+          "width": 266,
+          "height": 63
         },
         "lines": [
           {
@@ -2468,51 +2539,51 @@
           },
           {
             "index": 1,
-            "text": "110",
+            "text": "O50",
             "box": {
-              "left": 2494,
-              "top": 70,
-              "right": 2538,
-              "bottom": 90,
-              "width": 44,
-              "height": 20
+              "left": 2455,
+              "top": 68,
+              "right": 2521,
+              "bottom": 93,
+              "width": 66,
+              "height": 25
             },
             "elements": [
               {
                 "index": 0,
-                "text": "110",
+                "text": "O50",
                 "box": {
-                  "left": 2494,
-                  "top": 70,
-                  "right": 2538,
-                  "bottom": 90,
-                  "width": 44,
-                  "height": 20
+                  "left": 2455,
+                  "top": 68,
+                  "right": 2521,
+                  "bottom": 93,
+                  "width": 66,
+                  "height": 25
                 }
               }
             ]
           },
           {
             "index": 2,
-            "text": "20:17",
+            "text": "09:34",
             "box": {
               "left": 2650,
               "top": 72,
-              "right": 2719,
+              "right": 2721,
               "bottom": 92,
-              "width": 69,
+              "width": 71,
               "height": 20
             },
             "elements": [
               {
                 "index": 0,
-                "text": "20:17",
+                "text": "09:34",
                 "box": {
                   "left": 2650,
                   "top": 72,
-                  "right": 2719,
+                  "right": 2721,
                   "bottom": 92,
-                  "width": 69,
+                  "width": 71,
                   "height": 20
                 }
               }
@@ -2524,48 +2595,48 @@
         "index": 46,
         "text": "3,222, 185",
         "box": {
-          "left": 1598,
-          "top": 377,
-          "right": 1714,
+          "left": 1607.25,
+          "top": 372,
+          "right": 1716.75,
           "bottom": 397,
-          "width": 116,
-          "height": 20
+          "width": 109.5,
+          "height": 25
         },
         "lines": [
           {
             "index": 0,
             "text": "3,222, 185",
             "box": {
-              "left": 1598,
-              "top": 377,
-              "right": 1714,
+              "left": 1607.25,
+              "top": 372,
+              "right": 1716.75,
               "bottom": 397,
-              "width": 116,
-              "height": 20
+              "width": 109.5,
+              "height": 25
             },
             "elements": [
               {
                 "index": 0,
                 "text": "3,222,",
                 "box": {
-                  "left": 1598,
-                  "top": 377,
-                  "right": 1669,
+                  "left": 1607.25,
+                  "top": 372,
+                  "right": 1670.5,
                   "bottom": 397,
-                  "width": 71,
-                  "height": 20
+                  "width": 63.25,
+                  "height": 25
                 }
               },
               {
                 "index": 1,
                 "text": "185",
                 "box": {
-                  "left": 1676,
-                  "top": 377,
-                  "right": 1714,
+                  "left": 1677.25,
+                  "top": 372,
+                  "right": 1716.75,
                   "bottom": 397,
-                  "width": 38,
-                  "height": 20
+                  "width": 39.5,
+                  "height": 25
                 }
               }
             ]
@@ -2576,48 +2647,48 @@
         "index": 47,
         "text": "4,222, 189",
         "box": {
-          "left": 1597,
-          "top": 518,
-          "right": 1715,
-          "bottom": 537,
-          "width": 118,
-          "height": 19
+          "left": 1607.25,
+          "top": 513,
+          "right": 1716.75,
+          "bottom": 538,
+          "width": 109.5,
+          "height": 25
         },
         "lines": [
           {
             "index": 0,
             "text": "4,222, 189",
             "box": {
-              "left": 1597,
-              "top": 518,
-              "right": 1715,
-              "bottom": 537,
-              "width": 118,
-              "height": 19
+              "left": 1607.25,
+              "top": 513,
+              "right": 1716.75,
+              "bottom": 538,
+              "width": 109.5,
+              "height": 25
             },
             "elements": [
               {
                 "index": 0,
                 "text": "4,222,",
                 "box": {
-                  "left": 1597,
-                  "top": 518,
-                  "right": 1669,
-                  "bottom": 537,
-                  "width": 72,
-                  "height": 19
+                  "left": 1607.25,
+                  "top": 513,
+                  "right": 1670.5,
+                  "bottom": 538,
+                  "width": 63.25,
+                  "height": 25
                 }
               },
               {
                 "index": 1,
                 "text": "189",
                 "box": {
-                  "left": 1676,
-                  "top": 518,
-                  "right": 1715,
-                  "bottom": 537,
-                  "width": 39,
-                  "height": 19
+                  "left": 1677.25,
+                  "top": 513,
+                  "right": 1716.75,
+                  "bottom": 538,
+                  "width": 39.5,
+                  "height": 25
                 }
               }
             ]
@@ -2670,10 +2741,10 @@
         "box": {
           "left": 1598,
           "top": 798,
-          "right": 1713,
-          "bottom": 818,
-          "width": 115,
-          "height": 20
+          "right": 1714,
+          "bottom": 817,
+          "width": 116,
+          "height": 19
         },
         "lines": [
           {
@@ -2682,10 +2753,10 @@
             "box": {
               "left": 1598,
               "top": 798,
-              "right": 1713,
-              "bottom": 818,
-              "width": 115,
-              "height": 20
+              "right": 1714,
+              "bottom": 817,
+              "width": 116,
+              "height": 19
             },
             "elements": [
               {
@@ -2694,10 +2765,10 @@
                 "box": {
                   "left": 1598,
                   "top": 798,
-                  "right": 1713,
-                  "bottom": 818,
-                  "width": 115,
-                  "height": 20
+                  "right": 1714,
+                  "bottom": 817,
+                  "width": 116,
+                  "height": 19
                 }
               }
             ]
@@ -2709,9 +2780,9 @@
         "text": "5,999,996",
         "box": {
           "left": 1598,
-          "top": 939,
+          "top": 938,
           "right": 1715,
-          "bottom": 958,
+          "bottom": 957,
           "width": 117,
           "height": 19
         },
@@ -2721,9 +2792,9 @@
             "text": "5,999,996",
             "box": {
               "left": 1598,
-              "top": 939,
+              "top": 938,
               "right": 1715,
-              "bottom": 958,
+              "bottom": 957,
               "width": 117,
               "height": 19
             },
@@ -2733,90 +2804,10 @@
                 "text": "5,999,996",
                 "box": {
                   "left": 1598,
-                  "top": 939,
+                  "top": 938,
                   "right": 1715,
-                  "bottom": 958,
+                  "bottom": 957,
                   "width": 117,
-                  "height": 19
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 51,
-        "text": "5,999,997",
-        "box": {
-          "left": 1598,
-          "top": 1076.5,
-          "right": 1713.75,
-          "bottom": 1099.5,
-          "width": 115.75,
-          "height": 23
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "5,999,997",
-            "box": {
-              "left": 1598,
-              "top": 1076.5,
-              "right": 1713.75,
-              "bottom": 1099.5,
-              "width": 115.75,
-              "height": 23
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "5,999,997",
-                "box": {
-                  "left": 1598,
-                  "top": 1076.5,
-                  "right": 1713.75,
-                  "bottom": 1099.5,
-                  "width": 115.75,
-                  "height": 23
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "index": 52,
-        "text": "8,699,997",
-        "box": {
-          "left": 1598,
-          "top": 1220,
-          "right": 1714,
-          "bottom": 1239,
-          "width": 116,
-          "height": 19
-        },
-        "lines": [
-          {
-            "index": 0,
-            "text": "8,699,997",
-            "box": {
-              "left": 1598,
-              "top": 1220,
-              "right": 1714,
-              "bottom": 1239,
-              "width": 116,
-              "height": 19
-            },
-            "elements": [
-              {
-                "index": 0,
-                "text": "8,699,997",
-                "box": {
-                  "left": 1598,
-                  "top": 1220,
-                  "right": 1714,
-                  "bottom": 1239,
-                  "width": 116,
                   "height": 19
                 }
               }
@@ -2831,11 +2822,11 @@
         "lineIndex": 0,
         "text": "Caerleontraderr",
         "box": {
-          "left": 127,
+          "left": 128,
           "top": 39,
           "right": 287,
           "bottom": 55,
-          "width": 160,
+          "width": 159,
           "height": 16
         }
       },
@@ -2844,11 +2835,11 @@
         "lineIndex": 1,
         "text": "12001200",
         "box": {
-          "left": 163,
-          "top": 71,
-          "right": 269,
-          "bottom": 87,
-          "width": 106,
+          "left": 164,
+          "top": 69,
+          "right": 267,
+          "bottom": 85,
+          "width": 103,
           "height": 16
         }
       },
@@ -2870,12 +2861,12 @@
         "lineIndex": 0,
         "text": "Albion Journal",
         "box": {
-          "left": 305,
+          "left": 323,
           "top": 259,
           "right": 538,
-          "bottom": 295,
-          "width": 233,
-          "height": 36
+          "bottom": 297,
+          "width": 215,
+          "height": 38
         }
       },
       {
@@ -2894,14 +2885,14 @@
       {
         "blockIndex": 3,
         "lineIndex": 1,
-        "text": "Unlock all T4 VWeapons and Ofhands",
+        "text": "Unlock all T4. Weapons and Offhands",
         "box": {
           "left": 218,
-          "top": 388,
+          "top": 386,
           "right": 670,
           "bottom": 416,
           "width": 452,
-          "height": 28
+          "height": 30
         }
       },
       {
@@ -2922,12 +2913,12 @@
         "lineIndex": 0,
         "text": "Search...",
         "box": {
-          "left": 1002,
+          "left": 1006,
           "top": 33,
           "right": 1117,
-          "bottom": 68,
-          "width": 115,
-          "height": 35
+          "bottom": 70,
+          "width": 111,
+          "height": 37
         }
       },
       {
@@ -2974,12 +2965,12 @@
         "lineIndex": 0,
         "text": "Gold Colossus Beetle",
         "box": {
-          "left": 972,
+          "left": 973,
           "top": 376,
           "right": 1201,
-          "bottom": 394,
-          "width": 229,
-          "height": 18
+          "bottom": 393,
+          "width": 228,
+          "height": 17
         }
       },
       {
@@ -2987,12 +2978,12 @@
         "lineIndex": 0,
         "text": "Gold Colossus Beetle",
         "box": {
-          "left": 973,
-          "top": 517,
-          "right": 1199,
+          "left": 972,
+          "top": 512,
+          "right": 1198,
           "bottom": 534,
           "width": 226,
-          "height": 17
+          "height": 22
         }
       },
       {
@@ -3000,11 +2991,11 @@
         "lineIndex": 0,
         "text": "Gold Juggernaut",
         "box": {
-          "left": 972,
-          "top": 655,
-          "right": 1156,
-          "bottom": 679,
-          "width": 184,
+          "left": 964,
+          "top": 653,
+          "right": 1157,
+          "bottom": 677,
+          "width": 193,
           "height": 24
         }
       },
@@ -3014,10 +3005,10 @@
         "text": "Gold Behemoth",
         "box": {
           "left": 973,
-          "top": 798,
-          "right": 1144,
-          "bottom": 815,
-          "width": 171,
+          "top": 797,
+          "right": 1145,
+          "bottom": 814,
+          "width": 172,
           "height": 17
         }
       },
@@ -3027,11 +3018,11 @@
         "text": "Gold Behemoth",
         "box": {
           "left": 973,
-          "top": 938,
-          "right": 1144,
+          "top": 937,
+          "right": 1145,
           "bottom": 955,
-          "width": 171,
-          "height": 17
+          "width": 172,
+          "height": 18
         }
       },
       {
@@ -3039,12 +3030,12 @@
         "lineIndex": 0,
         "text": "Gold Behemoth",
         "box": {
-          "left": 972,
+          "left": 973,
           "top": 1078,
-          "right": 1144,
-          "bottom": 1096,
-          "width": 172,
-          "height": 18
+          "right": 1143,
+          "bottom": 1095,
+          "width": 170,
+          "height": 17
         }
       },
       {
@@ -3053,11 +3044,11 @@
         "text": "Gold Roving Bastion",
         "box": {
           "left": 973,
-          "top": 1219,
+          "top": 1218,
           "right": 1197,
           "bottom": 1240,
           "width": 224,
-          "height": 21
+          "height": 22
         }
       },
       {
@@ -3068,9 +3059,9 @@
           "left": 1308,
           "top": 115,
           "right": 1380,
-          "bottom": 137,
+          "bottom": 138,
           "width": 72,
-          "height": 22
+          "height": 23
         }
       },
       {
@@ -3079,167 +3070,167 @@
         "text": "Duration",
         "box": {
           "left": 1355,
-          "top": 263,
+          "top": 265,
           "right": 1437,
-          "bottom": 283,
+          "bottom": 282,
           "width": 82,
-          "height": 20
+          "height": 17
         }
       },
       {
         "blockIndex": 18,
         "lineIndex": 0,
-        "text": "29 d 11h",
+        "text": "28 d 22h",
         "box": {
           "left": 1359,
-          "top": 373,
+          "top": 369,
           "right": 1455,
           "bottom": 395,
           "width": 96,
-          "height": 22
+          "height": 26
         }
       },
       {
         "blockIndex": 19,
         "lineIndex": 0,
-        "text": "22 d 1 h",
+        "text": "21d 12h",
         "box": {
           "left": 1352,
-          "top": 517,
-          "right": 1440,
-          "bottom": 534,
-          "width": 88,
-          "height": 17
+          "top": 513,
+          "right": 1453,
+          "bottom": 535,
+          "width": 101,
+          "height": 22
         }
       },
       {
         "blockIndex": 20,
         "lineIndex": 0,
-        "text": "29 d 18 h",
+        "text": "29 d 5 h",
         "box": {
-          "left": 1352,
-          "top": 657,
-          "right": 1455,
-          "bottom": 675,
-          "width": 103,
-          "height": 18
+          "left": 1351,
+          "top": 654,
+          "right": 1438,
+          "bottom": 674,
+          "width": 87,
+          "height": 20
         }
       },
       {
         "blockIndex": 21,
         "lineIndex": 0,
-        "text": "29 d 21h",
+        "text": "29 d 8 h",
         "box": {
-          "left": 1360,
-          "top": 794,
-          "right": 1455,
-          "bottom": 818,
-          "width": 95,
-          "height": 24
+          "left": 1352,
+          "top": 797,
+          "right": 1440,
+          "bottom": 814,
+          "width": 88,
+          "height": 17
         }
       },
       {
         "blockIndex": 22,
         "lineIndex": 0,
-        "text": "28 d0 h",
+        "text": "27 d i1h",
         "box": {
-          "left": 1352,
-          "top": 937,
-          "right": 1445,
-          "bottom": 959,
-          "width": 93,
-          "height": 22
+          "left": 1360,
+          "top": 934,
+          "right": 1455,
+          "bottom": 957,
+          "width": 95,
+          "height": 23
         }
       },
       {
         "blockIndex": 23,
         "lineIndex": 0,
-        "text": "26 d 18 h",
+        "text": "26 d 5 h",
         "box": {
           "left": 1352,
-          "top": 1079,
-          "right": 1455,
-          "bottom": 1096,
-          "width": 103,
+          "top": 1078,
+          "right": 1440,
+          "bottom": 1095,
+          "width": 88,
           "height": 17
         }
       },
       {
         "blockIndex": 24,
         "lineIndex": 0,
-        "text": "27 d 14h",
+        "text": "27 d i h",
         "box": {
-          "left": 1352,
-          "top": 1219,
-          "right": 1455,
-          "bottom": 1236,
-          "width": 103,
-          "height": 17
+          "left": 1351,
+          "top": 1216,
+          "right": 1439,
+          "bottom": 1235,
+          "width": 88,
+          "height": 19
         }
       },
       {
         "blockIndex": 25,
         "lineIndex": 0,
-        "text": "Enc...",
+        "text": "Enc..",
         "box": {
-          "left": 1548,
+          "left": 1547,
           "top": 116,
-          "right": 1615,
+          "right": 1616,
           "bottom": 138,
-          "width": 67,
+          "width": 69,
           "height": 22
         }
       },
       {
         "blockIndex": 26,
         "lineIndex": 0,
-        "text": "Price -Lowest",
+        "text": "Price - Lowest",
         "box": {
-          "left": 1575,
-          "top": 261,
-          "right": 1690,
+          "left": 1566,
+          "top": 263,
+          "right": 1686,
           "bottom": 285,
-          "width": 115,
-          "height": 24
+          "width": 120,
+          "height": 22
         }
       },
       {
         "blockIndex": 27,
         "lineIndex": 0,
-        "text": "3,222,185",
+        "text": "3,222, 1 85",
         "box": {
           "left": 1597,
-          "top": 374,
+          "top": 370,
           "right": 1713,
-          "bottom": 397,
+          "bottom": 398,
           "width": 116,
-          "height": 23
+          "height": 28
         }
       },
       {
         "blockIndex": 28,
         "lineIndex": 0,
-        "text": "s4,222,189",
+        "text": "4,222, 1 89",
         "box": {
-          "left": 1563,
-          "top": 510,
-          "right": 1713,
-          "bottom": 538,
-          "width": 150,
-          "height": 28
+          "left": 1597,
+          "top": 517,
+          "right": 1715,
+          "bottom": 536,
+          "width": 118,
+          "height": 19
         }
       },
       {
         "blockIndex": 29,
         "lineIndex": 0,
-        "text": "4,999,999",
+        "text": "4.999,999",
         "box": {
           "left": 1597,
-          "top": 656,
-          "right": 1714,
+          "top": 658,
+          "right": 1715,
           "bottom": 677,
-          "width": 117,
-          "height": 21
+          "width": 118,
+          "height": 19
         }
       },
       {
@@ -3248,11 +3239,11 @@
         "text": "5,999,993",
         "box": {
           "left": 1598,
-          "top": 799,
-          "right": 1714,
-          "bottom": 818,
-          "width": 116,
-          "height": 19
+          "top": 794,
+          "right": 1712,
+          "bottom": 817,
+          "width": 114,
+          "height": 23
         }
       },
       {
@@ -3261,11 +3252,11 @@
         "text": "5,999,996",
         "box": {
           "left": 1598,
-          "top": 939,
-          "right": 1715,
-          "bottom": 958,
-          "width": 117,
-          "height": 19
+          "top": 935,
+          "right": 1713,
+          "bottom": 957,
+          "width": 115,
+          "height": 22
         }
       },
       {
@@ -3274,10 +3265,10 @@
         "text": "5,999,997",
         "box": {
           "left": 1598,
-          "top": 1076,
-          "right": 1711,
-          "bottom": 1098,
-          "width": 113,
+          "top": 1075,
+          "right": 1712,
+          "bottom": 1097,
+          "width": 114,
           "height": 22
         }
       },
@@ -3287,9 +3278,9 @@
         "text": "8,699,997",
         "box": {
           "left": 1598,
-          "top": 1220,
+          "top": 1219,
           "right": 1714,
-          "bottom": 1239,
+          "bottom": 1238,
           "width": 116,
           "height": 19
         }
@@ -3297,14 +3288,14 @@
       {
         "blockIndex": 34,
         "lineIndex": 0,
-        "text": "14m",
+        "text": "14 M",
         "box": {
-          "left": 1877,
-          "top": 28,
-          "right": 1971,
-          "bottom": 71,
-          "width": 94,
-          "height": 43
+          "left": 1880,
+          "top": 26,
+          "right": 1963,
+          "bottom": 67,
+          "width": 83,
+          "height": 41
         }
       },
       {
@@ -3325,11 +3316,11 @@
         "lineIndex": 0,
         "text": "Buy",
         "box": {
-          "left": 1897,
-          "top": 373,
+          "left": 1898,
+          "top": 372,
           "right": 1938,
-          "bottom": 398,
-          "width": 41,
+          "bottom": 397,
+          "width": 40,
           "height": 25
         }
       },
@@ -3339,11 +3330,11 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 514,
-          "right": 1937,
-          "bottom": 539,
-          "width": 40,
-          "height": 25
+          "top": 511,
+          "right": 1936,
+          "bottom": 538,
+          "width": 39,
+          "height": 27
         }
       },
       {
@@ -3352,10 +3343,10 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 654,
-          "right": 1936,
-          "bottom": 679,
-          "width": 39,
+          "top": 652,
+          "right": 1937,
+          "bottom": 677,
+          "width": 40,
           "height": 25
         }
       },
@@ -3364,12 +3355,12 @@
         "lineIndex": 0,
         "text": "Buy",
         "box": {
-          "left": 1898,
-          "top": 794,
+          "left": 1897,
+          "top": 793,
           "right": 1938,
           "bottom": 819,
-          "width": 40,
-          "height": 25
+          "width": 41,
+          "height": 26
         }
       },
       {
@@ -3378,9 +3369,9 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 935,
+          "top": 934,
           "right": 1938,
-          "bottom": 960,
+          "bottom": 959,
           "width": 41,
           "height": 25
         }
@@ -3390,12 +3381,12 @@
         "lineIndex": 0,
         "text": "Buy",
         "box": {
-          "left": 1897,
-          "top": 1073,
+          "left": 1898,
+          "top": 1072,
           "right": 1938,
           "bottom": 1100,
-          "width": 41,
-          "height": 27
+          "width": 40,
+          "height": 28
         }
       },
       {
@@ -3404,17 +3395,17 @@
         "text": "Buy",
         "box": {
           "left": 1897,
-          "top": 1216,
-          "right": 1935,
-          "bottom": 1241,
-          "width": 38,
+          "top": 1214,
+          "right": 1937,
+          "bottom": 1239,
+          "width": 40,
           "height": 25
         }
       },
       {
         "blockIndex": 43,
         "lineIndex": 0,
-        "text": "3d",
+        "text": "2d",
         "box": {
           "left": 2369,
           "top": 95,
@@ -3429,12 +3420,12 @@
         "lineIndex": 0,
         "text": "W",
         "box": {
-          "left": 2338,
+          "left": 2339,
           "top": 236,
-          "right": 2384,
-          "bottom": 273,
-          "width": 46,
-          "height": 37
+          "right": 2383,
+          "bottom": 272,
+          "width": 44,
+          "height": 36
         }
       },
       {
@@ -3453,26 +3444,26 @@
       {
         "blockIndex": 45,
         "lineIndex": 1,
-        "text": "110",
+        "text": "O50",
         "box": {
-          "left": 2494,
-          "top": 70,
-          "right": 2538,
-          "bottom": 90,
-          "width": 44,
-          "height": 20
+          "left": 2455,
+          "top": 68,
+          "right": 2521,
+          "bottom": 93,
+          "width": 66,
+          "height": 25
         }
       },
       {
         "blockIndex": 45,
         "lineIndex": 2,
-        "text": "20:17",
+        "text": "09:34",
         "box": {
           "left": 2650,
           "top": 72,
-          "right": 2719,
+          "right": 2721,
           "bottom": 92,
-          "width": 69,
+          "width": 71,
           "height": 20
         }
       },
@@ -3481,12 +3472,12 @@
         "lineIndex": 0,
         "text": "3,222, 185",
         "box": {
-          "left": 1598,
-          "top": 377,
-          "right": 1714,
+          "left": 1607.25,
+          "top": 372,
+          "right": 1716.75,
           "bottom": 397,
-          "width": 116,
-          "height": 20
+          "width": 109.5,
+          "height": 25
         }
       },
       {
@@ -3494,12 +3485,12 @@
         "lineIndex": 0,
         "text": "4,222, 189",
         "box": {
-          "left": 1597,
-          "top": 518,
-          "right": 1715,
-          "bottom": 537,
-          "width": 118,
-          "height": 19
+          "left": 1607.25,
+          "top": 513,
+          "right": 1716.75,
+          "bottom": 538,
+          "width": 109.5,
+          "height": 25
         }
       },
       {
@@ -3522,10 +3513,10 @@
         "box": {
           "left": 1598,
           "top": 798,
-          "right": 1713,
-          "bottom": 818,
-          "width": 115,
-          "height": 20
+          "right": 1714,
+          "bottom": 817,
+          "width": 116,
+          "height": 19
         }
       },
       {
@@ -3534,36 +3525,10 @@
         "text": "5,999,996",
         "box": {
           "left": 1598,
-          "top": 939,
+          "top": 938,
           "right": 1715,
-          "bottom": 958,
+          "bottom": 957,
           "width": 117,
-          "height": 19
-        }
-      },
-      {
-        "blockIndex": 51,
-        "lineIndex": 0,
-        "text": "5,999,997",
-        "box": {
-          "left": 1598,
-          "top": 1076.5,
-          "right": 1713.75,
-          "bottom": 1099.5,
-          "width": 115.75,
-          "height": 23
-        }
-      },
-      {
-        "blockIndex": 52,
-        "lineIndex": 0,
-        "text": "8,699,997",
-        "box": {
-          "left": 1598,
-          "top": 1220,
-          "right": 1714,
-          "bottom": 1239,
-          "width": 116,
           "height": 19
         }
       }

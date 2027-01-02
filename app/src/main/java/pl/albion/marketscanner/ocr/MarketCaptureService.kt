@@ -733,8 +733,9 @@ class MarketCaptureService : Service() {
             return
         }
 
-        // Wycinek obejmuje kolumnę cen. OCR dla tego obszaru wykonujemy
-        // wyłącznie po konwersji do skali szarości i zwiększeniu kontrastu.
+        // Zachowujemy pełną szerokość kolumny cen. Nie przycinamy jej
+        // do szerokości pojedynczej cyfry, ponieważ ceny mogą mieć
+        // wiele cyfr i separatory tysięcy, np. 8,699,997.
         val cropLeft = (headerBox.left + 10).coerceAtLeast(0)
         val cropRight = (headerBox.right + 80).coerceAtMost(bitmap.width)
 
@@ -752,7 +753,7 @@ class MarketCaptureService : Service() {
         val additionalTexts = mutableListOf<String>()
 
         setStatus(
-            "Lista rynku | OCR cen tylko w trybie kontrastowym | " +
+            "Lista rynku | porównanie 3 wariantów OCR cen | " +
                 "wiersze: " + rowAnchors.size
         )
 
@@ -775,7 +776,7 @@ class MarketCaptureService : Service() {
                 )
 
                 setStatus(
-                    "Lista rynku | zakończono OCR kontrastowy | " +
+                    "Lista rynku | zakończono porównanie OCR | " +
                         "wiersze: " + rowAnchors.size
                 )
                 finishFrame(bitmap)
@@ -799,11 +800,13 @@ class MarketCaptureService : Service() {
                 return
             }
 
+            var sourceCrop: Bitmap? = null
             var enlargedCrop: Bitmap? = null
             var contrastCrop: Bitmap? = null
+            var thresholdCrop: Bitmap? = null
 
             try {
-                val sourceCrop = Bitmap.createBitmap(
+                sourceCrop = Bitmap.createBitmap(
                     bitmap,
                     cropRect.left,
                     cropRect.top,
@@ -813,70 +816,157 @@ class MarketCaptureService : Service() {
 
                 enlargedCrop = Bitmap.createScaledBitmap(
                     sourceCrop,
-                    (sourceCrop.width * marketPriceCropScale).toInt(),
-                    (sourceCrop.height * marketPriceCropScale).toInt(),
+                    sourceCrop.width.times(marketPriceCropScale).toInt(),
+                    sourceCrop.height.times(marketPriceCropScale).toInt(),
                     true
                 )
 
                 if (sourceCrop !== enlargedCrop) {
                     sourceCrop.recycle()
+                    sourceCrop = null
                 }
 
                 contrastCrop = createHighContrastBitmap(enlargedCrop!!)
+                thresholdCrop = createOtsuBitmap(enlargedCrop!!)
 
-                setStatus(
-                    "OCR kontrastowy | wiersz " + (index + 1) + "/" +
-                        rowAnchors.size
+                val variants = listOf(
+                    enlargedCrop!!,
+                    contrastCrop!!,
+                    thresholdCrop!!
                 )
+                val variantNames = listOf("ORYGINAL", "KONTRAST", "PROGOWANIE")
 
-                val contrastBitmap = contrastCrop
-                    ?: throw IllegalStateException("Brak obrazu kontrastowego")
+                val variantTexts = MutableList(3) { "" }
+                val variantGeometries = arrayOfNulls<String>(3)
 
-                recognizer.process(
-                    InputImage.fromBitmap(contrastBitmap, 0)
-                )
-                    .addOnSuccessListener { result ->
-                        val cropText = result.text.trim()
-                        additionalTexts.add(
-                            "WIERSZ " + (index + 1) + " KONTRAST: " +
-                                if (cropText.isBlank()) "(brak odczytu)" else cropText
-                        )
+                fun runVariant(variantIndex: Int) {
+                    if (variantIndex >= variants.size) {
+                        val candidates = variantTexts.map {
+                            extractPriceDigits(it)
+                        }
 
-                        if (cropText.isNotBlank()) {
-                            val geometry = serializeGeometry(
-                                result = result,
-                                offsetX = cropRect.left,
-                                offsetY = cropRect.top,
-                                scale = marketPriceCropScale
-                            )
+                        val validCandidates = candidates.filter { it.isNotBlank() }
+                        val majority = validCandidates
+                            .groupingBy { it }
+                            .eachCount()
+                            .entries
+                            .filter { it.value >= 2 }
+                            .maxByOrNull { it.value }
+                            ?.key
+
+                        // Przy zgodności co najmniej dwóch wariantów
+                        // wybieramy geometrię wariantu potwierdzającego
+                        // wspólną cenę. Bez większości zachowujemy dotychczasowy
+                        // wariant kontrastowy, który dobrze radził sobie
+                        // z dużymi cenami w dotychczasowych próbkach.
+                        val selectedIndex = if (majority != null) {
+                            candidates.indexOfFirst { it == majority }
+                        } else if (variantTexts[1].isNotBlank()) {
+                            1
+                        } else if (variantTexts[0].isNotBlank()) {
+                            0
+                        } else {
+                            2
+                        }
+
+                        val selectedText = variantTexts[selectedIndex].ifBlank {
+                            "(brak odczytu)"
+                        }
+
+                        val selectedGeometry = variantGeometries[selectedIndex]
+                        if (selectedGeometry != null) {
                             combinedGeometry = mergeOcrGeometries(
                                 primaryJson = combinedGeometry,
-                                additionalJson = geometry
+                                additionalJson = selectedGeometry
                             )
                         }
-                    }
-                    .addOnFailureListener { error ->
+
+                        val agreementText = when {
+                            majority != null -> {
+                                val count = candidates.count { it == majority }
+                                "zgodność potwierdzona"
+                            }
+                            validCandidates.isEmpty() -> "brak poprawnego odczytu"
+                            else -> "brak zgodności — użyto wariantu zapasowego"
+                        }
+
                         additionalTexts.add(
-                            "WIERSZ " + (index + 1) + " KONTRAST BLAD: " +
-                                (error.message ?: "nieznany błąd")
+                            "WIERSZ " + (index + 1) + " KONTRAST: " + selectedText
                         )
-                    }
-                    .addOnCompleteListener {
+                        additionalTexts.add(
+                            "WIERSZ " + (index + 1) +
+                                " DIAGNOSTYKA: " + agreementText
+                        )
+
+                        variants.forEachIndexed { i, variant ->
+                            if (variant !== enlargedCrop &&
+                                variant !== contrastCrop &&
+                                variant !== thresholdCrop &&
+                                !variant.isRecycled
+                            ) {
+                                variant.recycle()
+                            }
+                        }
+
+                        thresholdCrop?.let {
+                            if (!it.isRecycled) it.recycle()
+                        }
                         contrastCrop?.let {
                             if (!it.isRecycled) it.recycle()
                         }
                         enlargedCrop?.let {
                             if (!it.isRecycled) it.recycle()
                         }
+                        sourceCrop?.let {
+                            if (!it.isRecycled) it.recycle()
+                        }
+
                         processRow(index + 1)
+                        return
                     }
+
+                    setStatus(
+                        "OCR cen | wiersz " + (index + 1) + "/" +
+                            rowAnchors.size + " | " + variantNames[variantIndex]
+                    )
+
+                    recognizer.process(
+                        InputImage.fromBitmap(variants[variantIndex], 0)
+                    )
+                        .addOnSuccessListener { result ->
+                            variantTexts[variantIndex] = result.text.trim()
+                            if (result.text.isNotBlank()) {
+                                variantGeometries[variantIndex] = serializeGeometry(
+                                    result = result,
+                                    offsetX = cropRect.left,
+                                    offsetY = cropRect.top,
+                                    scale = marketPriceCropScale
+                                )
+                            }
+                        }
+                        .addOnFailureListener {
+                            variantTexts[variantIndex] = ""
+                        }
+                        .addOnCompleteListener {
+                            runVariant(variantIndex + 1)
+                        }
+                }
+
+                runVariant(0)
             } catch (e: Exception) {
+                thresholdCrop?.let {
+                    if (!it.isRecycled) it.recycle()
+                }
                 contrastCrop?.let {
                     if (!it.isRecycled) it.recycle()
                 }
                 enlargedCrop?.let {
                     if (!it.isRecycled) it.recycle()
                 }
+                sourceCrop?.let {
+                    if (!it.isRecycled) it.recycle()
+                }
+
                 additionalTexts.add(
                     "WIERSZ " + (index + 1) + " KONTRAST BLAD: " +
                         (e.message ?: "nieznany błąd")
@@ -889,8 +979,111 @@ class MarketCaptureService : Service() {
     }
 
     /**
-     * Tworzy drugi wariant wycinka: skala szarości i mocniejszy kontrast.
-     * Oryginalny obraz pozostaje bez zmian.
+     * Zwraca samą wartość liczbową odczytaną z wycinka ceny.
+     * Usuwa separatory, ale zachowuje wszystkie cyfry, także w dużych cenach.
+     */
+    private fun extractPriceDigits(text: String): String {
+        val matches = Regex(
+            "\\d[\\d, .]{0,24}"
+        ).findAll(text)
+
+        return matches
+            .map { match -> match.value.filter { it.isDigit() } }
+            .filter { it.length in 1..12 }
+            .maxByOrNull { it.length }
+            .orEmpty()
+    }
+
+    /**
+     * Globalne progowanie Otsu. Tworzy trzeci wariant obrazu do porównania
+     * z oryginałem po powiększeniu i dotychczasowym kontrastem.
+     */
+    private fun createOtsuBitmap(source: Bitmap): Bitmap {
+        val pixels = IntArray(source.width.times(source.height))
+        source.getPixels(
+            pixels,
+            0,
+            source.width,
+            0,
+            0,
+            source.width,
+            source.height
+        )
+
+        val histogram = IntArray(256)
+        val grayValues = IntArray(pixels.size)
+
+        for (i in pixels.indices) {
+            val pixel = pixels[i]
+            val gray = (
+                0.299 * Color.red(pixel) +
+                    0.587 * Color.green(pixel) +
+                    0.114 * Color.blue(pixel)
+                ).toInt().coerceIn(0, 255)
+            grayValues[i] = gray
+            histogram[gray]++
+        }
+
+        var totalSum = 0.0
+        for (i in histogram.indices) {
+            totalSum += i.toDouble().times(histogram[i])
+        }
+
+        var backgroundWeight = 0.0
+        var backgroundSum = 0.0
+        var maximumVariance = -1.0
+        var threshold = 128
+
+        for (i in histogram.indices) {
+            backgroundWeight += histogram[i]
+            if (backgroundWeight <= 0.0) continue
+
+            val foregroundWeight = pixels.size - backgroundWeight
+            if (foregroundWeight <= 0.0) break
+
+            backgroundSum += i.toDouble().times(histogram[i])
+
+            val backgroundMean = backgroundSum / backgroundWeight
+            val foregroundMean =
+                (totalSum - backgroundSum) / foregroundWeight
+
+            val difference = backgroundMean - foregroundMean
+            val variance = backgroundWeight *
+                foregroundWeight *
+                difference *
+                difference
+
+            if (variance > maximumVariance) {
+                maximumVariance = variance
+                threshold = i
+            }
+        }
+
+        for (i in pixels.indices) {
+            val value = if (grayValues[i] <= threshold) 0 else 255
+            pixels[i] = Color.rgb(value, value, value)
+        }
+
+        return Bitmap.createBitmap(
+            source.width,
+            source.height,
+            Bitmap.Config.ARGB_8888
+        ).also {
+            it.setPixels(
+                pixels,
+                0,
+                source.width,
+                0,
+                0,
+                source.width,
+                source.height
+            )
+        }
+    }
+
+    /**
+     * Dotychczasowy wariant kontrastowy pozostaje bez zmian,
+     * aby nie pogorszyć rozpoznawania dużych cen.
      */
     private fun createHighContrastBitmap(source: Bitmap): Bitmap {
         val result = Bitmap.createBitmap(
@@ -899,7 +1092,7 @@ class MarketCaptureService : Service() {
             Bitmap.Config.ARGB_8888
         )
 
-        val pixels = IntArray(source.width * source.height)
+        val pixels = IntArray(source.width.times(source.height))
         source.getPixels(
             pixels,
             0,
@@ -919,7 +1112,7 @@ class MarketCaptureService : Service() {
                 ).toInt()
 
             val contrasted = (
-                (luminance - 128) * 1.8 + 128
+                (luminance - 128).times(1.8) + 128
                 ).toInt().coerceIn(0, 255)
 
             pixels[i] = Color.rgb(
